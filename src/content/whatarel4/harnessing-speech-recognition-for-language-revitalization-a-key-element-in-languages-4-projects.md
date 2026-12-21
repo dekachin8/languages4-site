@@ -4,9 +4,9 @@ description: "This article discusses how Languages 4 uses speech recognition tec
 pubDate: 2024-08-30
 updatedDate: 2024-09-07
 heroImage: "/images/whatarel4/young_native_pronunciation_videostill-1.webp"
-heroImageAlt: "Harnessing Speech Recognition for Language Revitalization: A Key Element in Languages 4 Projects"
+heroImageAlt: "Girl practicing a word while a woman watches"
 cardImage: "/images/whatarel4/young_native_pronunciation_videostill-1.webp"
-cardImageAlt: "Harnessing Speech Recognition for Language Revitalization: A Key Element in Languages 4 Projects"
+cardImageAlt: "Girl practicing a word while a woman watches"
 author: "Tim O'Hagan"
 tags:
   - "Speech Recognition"
@@ -22,9 +22,9 @@ tags:
   - "Natural Fluency"
 galleryImages:
   - src: "/images/whatarel4/young_native_pronunciation_videostill-1.webp"
-    alt: "Article image"
+    alt: "Girl practicing a word while a woman watches"
   - src: "/images/whatarel4/smash_education.webp"
-    alt: "Exclusive Partner, SMASH Education"
+    alt: "SMASH Education web page: Immersing people in the beautiful world of languages, beside four team members"
   - src: "/images/whatarel4/Pitch_Line_etc1.webp"
     alt: "Image of the pronunciation feedback with pitch and intonation"
 ---
@@ -49,7 +49,7 @@ For example, our "Read Aloud" activity incorporates Indigenous storytelling, all
 
 To deliver these excellent tools, we have partnered with SMASH Education. This Edu-tech company has spent more than 15 years developing the technology and platform to support the goals of Languages 4. We chose SMASH Education as our partner because of their dedication to language education and similar vision and mission, albeit primarily focused on more commonly taught languages like English, Spanish, and French. This partnership has been instrumental in enabling us to leverage advanced speech recognition technology to benefit Indigenous language learners in a meaningful and impactful way.
 
-![Exclusive Partner, SMASH Education](/images/whatarel4/smash_education.webp)
+![SMASH Education web page: Immersing people in the beautiful world of languages, beside four team members](/images/whatarel4/smash_education.webp)
 
 ## Pedagogical Approach: Scaffolded Immersion and the Communicative Approach
 

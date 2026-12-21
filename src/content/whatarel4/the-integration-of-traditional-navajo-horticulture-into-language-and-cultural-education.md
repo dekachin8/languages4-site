@@ -4,9 +4,9 @@ description: "This article explores how traditional Navajo horticultural practic
 pubDate: 2024-04-16
 updatedDate: 2024-04-20
 heroImage: "/images/whatarel4/canyondechelly1-benjaminsullivan.webp"
-heroImageAlt: "The Integration of Traditional Navajo Horticulture into Language and Cultural Education"
+heroImageAlt: "Canyon de Chelly at sunset, red cliffs above a green valley floor"
 cardImage: "/images/whatarel4/canyondechelly1-benjaminsullivan.webp"
-cardImageAlt: "The Integration of Traditional Navajo Horticulture into Language and Cultural Education"
+cardImageAlt: "Canyon de Chelly at sunset, red cliffs above a green valley floor"
 author: "Tim O'Hagan"
 tags:
   - "Navajo horticulture"
@@ -22,7 +22,7 @@ tags:
   - "Peach Cultivation"
 ---
 
-![Beautiful Canyon De Chelly](/images/whatarel4/canyondechelly1-benjaminsullivan.webp)
+![Canyon de Chelly at sunset, red cliffs above a green valley floor](/images/whatarel4/canyondechelly1-benjaminsullivan.webp)
 
 Canyon De Chelly - Harris Shiffman
 
@@ -43,7 +43,7 @@ The revival of traditional peach orchards is deeply intertwined with Navajo cult
   
 Integrating traditional ecological knowledge into educational systems serves as a bridge between generations. For the Navajo, this includes understanding the relationships between soil types, water sources, and plant life, expressed through their language and stories. Language programs incorporating these elements teach vocabulary and connect students to their environmental heritage, promoting sustainability and respect for the land.
 
-![Canyon De Chelly](/images/whatarel4/canyondechelly2-harrisshiffman.webp) 
+![Canyon de Chelly from the rim, sandstone walls above a band of green trees](/images/whatarel4/canyondechelly2-harrisshiffman.webp) 
 *Canyon De Chelly - Harris Shiffman*
 
   

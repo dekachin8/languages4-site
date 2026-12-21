@@ -4,9 +4,9 @@ description: "This article explores how returned Indigenous lands are being used
 pubDate: 2025-04-15
 updatedDate: 2025-04-15
 heroImage: "/images/signature-collections/yurok_canoe_trinity_1923_800.webp"
-heroImageAlt: "Building the Future: Indigenous-Led Land Back Success Stories"
+heroImageAlt: "Edward S. Curtis photograph from 1923 of a Yurok man in a dugout canoe on the Trinity River"
 cardImage: "/images/signature-collections/yurok_canoe_trinity_1923_800.webp"
-cardImageAlt: "Building the Future: Indigenous-Led Land Back Success Stories"
+cardImageAlt: "Edward S. Curtis photograph from 1923 of a Yurok man in a dugout canoe on the Trinity River"
 author: "Lorelei O'Hagan"
 tags:
   - "Land Back"
@@ -26,20 +26,20 @@ seriesTitle: "Land Back Movement"
 seriesOrder: 4
 galleryImages:
   - src: "/images/signature-collections/yurok_canoe_trinity_1923_800.webp"
-    alt: "Historic photo of Yurok people in a canoe on the Trinity River, 1923"
+    alt: "Edward S. Curtis photograph from 1923 of a Yurok man in a dugout canoe on the Trinity River"
   - src: "/images/signature-collections/young_eagle_ho-chunk_c1904_600.webp"
-    alt: "Portrait of Young Eagle, a Ho-Chunk man also called Chack-Scheb-Nee-Neik-Ah, c1904, h.h.bennett"
+    alt: "H. H. Bennett portrait from about 1904 of Young Eagle (Chack-Scheb-Nee-Neik-Ah), a Ho-Chunk man in beaded dress"
     caption: "Portrait of Young Eagle, a Ho-Chunk man also called Chack-Scheb-Nee-Neik-Ah, c1904, h.h.bennett"
   - src: "/images/signature-collections/bison_1906_1200.webp"
-    alt: "A herd of buffalo, c1900-1910, location unknown, Woodruff, John, 1859-1917"
+    alt: "John Woodruff photograph of a bison herd grazing on open grassland, about 1900 to 1910"
     caption: "A herd of buffalo, c1900-1910, location unknown, Woodruff, John, 1859-1917"
   - src: "/images/signature-collections/salmon_stream_1923_800h.webp"
-    alt: "Photograph shows man holding a spear while standing on rocks by a running stream, c1923, Curtis, Edward S., 1868-1952"
+    alt: "Edward S. Curtis photograph from 1923 of a man holding a spear on the rocks beside a stream"
   - src: "/images/signature-collections/yurok_calm_waters_1923.webp"
-    alt: "Yurok man standing on rock ledge holding fishing line in one hand and pole down into the water, c1923, Curtis, Edward S., 1868-1952"
+    alt: "Edward S. Curtis photograph from 1923 of a Yurok man on a rock ledge fishing with a pole in still water"
 ---
 
-![Yurok canoe on Trinity River, c1923, Curtis, Edward S., 1868-1952](/images/signature-collections/yurok_canoe_trinity_1923_800.webp)
+![Edward S. Curtis photograph from 1923 of a Yurok man in a dugout canoe on the Trinity River](/images/signature-collections/yurok_canoe_trinity_1923_800.webp)
 
 Yurok canoe on Trinity River, c1923, Curtis, Edward S., 1868-1952
 
@@ -55,7 +55,7 @@ Across North America, tribal nations are not only reclaiming their land but usin
 
 ## Success Stories of Land Back in Action
 
-![Portrait of Young Eagle, a Ho-Chunk man also called Chack-Scheb-Nee-Neik-Ah, c1904, h.h.bennett](/images/signature-collections/young_eagle_ho-chunk_c1904_600.webp)
+![H. H. Bennett portrait from about 1904 of Young Eagle (Chack-Scheb-Nee-Neik-Ah), a Ho-Chunk man in beaded dress](/images/signature-collections/young_eagle_ho-chunk_c1904_600.webp)
 
 Portrait of Young Eagle, a Ho-Chunk man also called Chack-Scheb-Nee-Neik-Ah, c1904, h.h.bennett
 
@@ -72,7 +72,7 @@ In 2004, the Winnebago Tribe of Nebraska set out to redefine education for their
 
 _“We are giving our children a head start—not just in education, but in their identity as Ho-Chunk people.”_ – Educare Winnebago Leader
 
-![A herd of buffalo, c1900-1910, location unknown, Woodruff, John, 1859-1917](/images/signature-collections/bison_1906_1200.webp)
+![John Woodruff photograph of a bison herd grazing on open grassland, about 1900 to 1910](/images/signature-collections/bison_1906_1200.webp)
 
 A herd of buffalo, c1900-1910, location unknown, Woodruff, John, 1859-1917
 
@@ -90,7 +90,7 @@ For over a century, the U.S. government managed the 18,800-acre bison range, des
 
 _“The return of this land means we can teach our children about our language, our culture, and our responsibilities as stewards of the buffalo.”_ – CSKT Council Member
 
-![A yurok man in his canoe on the Trinity River, c1923, Curtis, Edward S., 1868-1952](/images/signature-collections/yurok_canoe_trinity_1923_800.webp)
+![Edward S. Curtis photograph from 1923 of a Yurok man in a dugout canoe on the Trinity River](/images/signature-collections/yurok_canoe_trinity_1923_800.webp)
 
 A yurok man in his canoe on the Trinity River, c1923, Curtis, Edward S., 1868-1952
 
@@ -120,7 +120,7 @@ The return of Indigenous lands is not just about legal ownership—it is about c
 
 Each of these success stories shows how Land Back is about more than land—it’s about rebuilding language, culture, and Indigenous governance.
 
-![Photograph shows man holding a spear while standing on rocks by a running stream, c1923, Curtis, Edward S., 1868-1952](/images/signature-collections/salmon_stream_1923_800h.webp) ![Yurok man standing on rock ledge holding fishing line in one hand and pole down into the water, c1923, Curtis, Edward S., 1868-1952](/images/signature-collections/yurok_calm_waters_1923.webp)
+![Edward S. Curtis photograph from 1923 of a man holding a spear on the rocks beside a stream](/images/signature-collections/salmon_stream_1923_800h.webp) ![Edward S. Curtis photograph from 1923 of a Yurok man on a rock ledge fishing with a pole in still water](/images/signature-collections/yurok_calm_waters_1923.webp)
 
 ## Challenges & Lessons Learned
 

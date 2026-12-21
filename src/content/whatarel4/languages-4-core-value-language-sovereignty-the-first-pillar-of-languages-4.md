@@ -4,9 +4,9 @@ description: "Discover the essence of language sovereignty in Indigenous communi
 pubDate: 2023-06-15
 updatedDate: 2023-06-15
 heroImage: "/images/whatarel4/coreValues.gif"
-heroImageAlt: "Languages 4 Core Value - Language Sovereignty |  The First Pillar of Languages 4"
+heroImageAlt: "Word cloud of business terms around the words core values"
 cardImage: "/images/whatarel4/coreValues.gif"
-cardImageAlt: "Languages 4 Core Value - Language Sovereignty |  The First Pillar of Languages 4"
+cardImageAlt: "Word cloud of business terms around the words core values"
 author: "Tim O'Hagan"
 tags:
   - "Trademark"

@@ -4,9 +4,9 @@ description: "Explore our guide to Indigenous holiday gifts! Find authentic bead
 pubDate: 2023-12-11
 updatedDate: 2023-12-11
 heroImage: "/images/whatarel4/haipazaza_header1.webp"
-heroImageAlt: "Celebrate the Holidays with Indigenous Flair: Unique Finds from Indigenous Businesses"
+heroImageAlt: "Haipažaža Pȟežuta soaps and body products on a plate in front of holiday lights"
 cardImage: "/images/whatarel4/haipazaza_header1.webp"
-cardImageAlt: "Celebrate the Holidays with Indigenous Flair: Unique Finds from Indigenous Businesses"
+cardImageAlt: "Haipažaža Pȟežuta soaps and body products on a plate in front of holiday lights"
 author: "Tim O'Hagan"
 tags:
   - "Heritage"
@@ -22,18 +22,18 @@ tags:
   - "Holiday Shopping"
 galleryImages:
   - src: "/images/whatarel4/haipazaza_header1.webp"
-    alt: "Haipažaža Pȟežuta Soaps & Body Goods"
+    alt: "Haipažaža Pȟežuta soaps and body products on a plate in front of holiday lights"
   - src: "/images/whatarel4/haipazaza_header_frame.webp"
-    alt: "Luxury Soaps from Haipazaza Phezuta"
+    alt: "Haipažaža Pȟežuta soaps and body products on a plate in front of holiday lights"
   - src: "/images/whatarel4/cards1.webp"
     alt: "Beautiful Painted Card of Hummingbird from Mackenzie Brown"
   - src: "/images/whatarel4/beadsandbeans.webp"
-    alt: "Indigenous Jewelry from Beans and Beads"
+    alt: "Beaded bracelets and a Beads x Beans sticker with a bison skull design"
   - src: "/images/whatarel4/Shirt_RezLife.webp"
-    alt: "the Rez Life T-Shirt"
+    alt: "Green T-shirt printed Burn Sage, Sweetgrass & the Indian Act, from The Rez Life"
 ---
 
-![Luxury Soaps from Haipazaza Phezuta](/images/whatarel4/haipazaza_header_frame.webp)
+![Haipažaža Pȟežuta soaps and body products on a plate in front of holiday lights](/images/whatarel4/haipazaza_header_frame.webp)
 
 ## 🌿 <span lang="lkt">Haipažaža Pȟežuta</span>: Nature's Bounty, Lakota Style
 
@@ -79,7 +79,7 @@ galleryImages:
 
   
   
-![Indigenous Jewelry from Beans and Beads](/images/whatarel4/beadsandbeans.webp)  
+![Beaded bracelets and a Beads x Beans sticker with a bison skull design](/images/whatarel4/beadsandbeans.webp)  
 
 ##   
 💎 Beads and Beans (Lakota Bead Maker): Beadwork with a Heart
@@ -101,7 +101,7 @@ galleryImages:
 
   
   
-![the Rez Life T-Shirt](/images/whatarel4/Shirt_RezLife.webp)  
+![Green T-shirt printed Burn Sage, Sweetgrass & the Indian Act, from The Rez Life](/images/whatarel4/Shirt_RezLife.webp)  
 
 ##   
 The REZ LIFE: Wear Your Pride

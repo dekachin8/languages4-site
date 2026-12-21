@@ -4,9 +4,9 @@ description: "This article explores the significance of Indigenous representatio
 pubDate: 2024-05-01
 updatedDate: 2024-05-10
 heroImage: "/images/whatarel4/Sheep_MonumentValley800.450.webp"
-heroImageAlt: "Languages 4 - Embracing Culture in Language | The Role of Indigenous Representation in Language Revitalization"
+heroImageAlt: "Long-haired sheep grazing in Monument Valley below red buttes"
 cardImage: "/images/whatarel4/Sheep_MonumentValley800.450.webp"
-cardImageAlt: "Languages 4 - Embracing Culture in Language | The Role of Indigenous Representation in Language Revitalization"
+cardImageAlt: "Long-haired sheep grazing in Monument Valley below red buttes"
 author: "Tim O'Hagan"
 tags:
   - "Language Keepers"
@@ -22,14 +22,14 @@ tags:
   - "Story-Telling"
 ---
 
-![Native Bighorn Sheep in Monument Valley](/images/whatarel4/Sheep_MonumentValley800.450.webp)
+![Long-haired sheep grazing in Monument Valley below red buttes](/images/whatarel4/Sheep_MonumentValley800.450.webp)
 
 ## The Elephant in the Room
 
   
 The global approach to language teaching brings diverse vocabulary, often irrelevant to the local Indigenous culture. A Diné child, surrounded by the vast landscapes of the American Southwest, might question the relevance of learning about elephants and tigers, especially when horses, wolves, and coyotes have a direct cultural and ecological resonance. It's a subtle yet profound misalignment, akin to teaching a fish about tree climbing. But the ramifications go deeper than just inefficacy. The absence of cultural context in the curriculum can be belittling, even demeaning. It signals a more significant problem: the erasure of their unique identity.
 
-![Horse in the Navajo desert](/images/whatarel4/horse_desert.webp)
+![Horse grazing in desert scrub below a red rock butte](/images/whatarel4/horse_desert.webp)
 
 ##   
 The Intertwining of Language, Culture, and Identity

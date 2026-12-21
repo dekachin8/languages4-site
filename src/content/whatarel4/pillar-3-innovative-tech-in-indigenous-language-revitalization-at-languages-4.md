@@ -4,9 +4,9 @@ description: "Languages 4 harnesses cutting-edge tech like Advanced Speech Recog
 pubDate: 2023-06-15
 updatedDate: 2023-06-15
 heroImage: "/images/whatarel4/Smash_VirtualReality.webp"
-heroImageAlt: "Pillar 3 | Innovative Tech in Indigenous Language Revitalization at Languages 4"
+heroImageAlt: "Two cartoon characters talking in a Languages 4 lesson, shown on a floating glass screen"
 cardImage: "/images/whatarel4/Smash_VirtualReality.webp"
-cardImageAlt: "Pillar 3 | Innovative Tech in Indigenous Language Revitalization at Languages 4"
+cardImageAlt: "Two cartoon characters talking in a Languages 4 lesson, shown on a floating glass screen"
 author: "Tim O'Hagan"
 tags:
   - "Heritage"
@@ -22,7 +22,7 @@ tags:
   - "Technology in Education"
 ---
 
-![Innovation like Virtual Reality](/images/whatarel4/Smash_VirtualReality.webp)
+![Two cartoon characters talking in a Languages 4 lesson, shown on a floating glass screen](/images/whatarel4/Smash_VirtualReality.webp)
 
 We're super excited about how technology can transform language learning. With advancements like Advanced Speech Recognition, Augmented Reality, and cross-platform cloud-based delivery systems, we're equipping language learners with tools that make learning more fun, practical, and accessible.
 
@@ -30,7 +30,7 @@ For example, our Advanced Speech Recognition technology is like having a persona
 
 And then there's Augmented Reality. We use this tech to include familiar, local, and culturally significant locations in our curriculum. Learning feels like an exciting adventure while deepening the connection to cultural heritage.
 
-![Advanced Speech Recognition in L4 projects](/images/whatarel4/speech_recognition.webp)
+![Languages 4 speech recognition activity: a character says akhtsì:'a and the learner records their own voice](/images/whatarel4/speech_recognition.webp)
 
   
 But innovation isn't just about the latest tech – it's also about ensuring everyone can use it. Our curriculum is designed for learners at different stages so that everyone can benefit, no matter their proficiency level.

@@ -4,9 +4,9 @@ description: "Explore how Indigenous communities reclaim language as identity, g
 pubDate: 2025-04-02
 updatedDate: 2025-04-02
 heroImage: "/images/signature-collections/firstnations_leaders1919_800.webp"
-heroImageAlt: "Land Back and Reclamation: Language Sovereignty"
+heroImageAlt: "Archival photo from 1919 of a group of men in suits and uniforms meeting outdoors, some in traditional dress"
 cardImage: "/images/signature-collections/firstnations_leaders1919_800.webp"
-cardImageAlt: "Land Back and Reclamation: Language Sovereignty"
+cardImageAlt: "Archival photo from 1919 of a group of men in suits and uniforms meeting outdoors, some in traditional dress"
 author: "Tim O'Hagan"
 tags:
   - "Land Back Movement"
@@ -50,7 +50,7 @@ Language sovereignty means that Indigenous nations hold full authority over how 
 
 Language sovereignty ensures that Indigenous languages remain in the hands of the people who have spoken them for generations. It is about autonomy, dignity, and the survival of cultural knowledge.
 
-![Young Native American men in metalworking workshop with pails, washtubs, watering cans, and other metal items. c1904](/images/signature-collections/carlisle_men_shop600.webp)
+![Photo from 1904 of young men in aprons in a metalworking shop, with pails, tubs and watering cans](/images/signature-collections/carlisle_men_shop600.webp)
 
 Young Native American men in metalworking workshop with pails, washtubs, watering cans, and other metal items. c1904
 

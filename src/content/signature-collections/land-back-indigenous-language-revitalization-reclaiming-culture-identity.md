@@ -4,9 +4,9 @@ description: "Explore how the Land Back movement empowers Indigenous language re
 pubDate: 2024-03-22
 updatedDate: 2024-03-22
 heroImage: "/images/signature-collections/tetons_buffalo1200.webp"
-heroImageAlt: "Land Back & Indigenous Language Revitalization | Reclaiming Culture & Identity"
+heroImageAlt: "Bison grazing on a plain below the snow-capped Teton mountains"
 cardImage: "/images/signature-collections/tetons_buffalo1200.webp"
-cardImageAlt: "Land Back & Indigenous Language Revitalization | Reclaiming Culture & Identity"
+cardImageAlt: "Bison grazing on a plain below the snow-capped Teton mountains"
 author: "Lorelei O'Hagan"
 tags:
   - "Land Back Movement"
@@ -26,7 +26,7 @@ seriesTitle: "Land Back Movement"
 seriesOrder: 1
 ---
 
-![An image of a buffalo at the base of the Tetons](/images/signature-collections/tetons_buffalo1200.webp)
+![Bison grazing on a plain below the snow-capped Teton mountains](/images/signature-collections/tetons_buffalo1200.webp)
 
 A family of bison moves across the plain under the Grand Teton Mountain Range, By Damerfie
 
@@ -69,7 +69,7 @@ In Canada:
 
 This dispossession of land isn’t just a historical injustice—it’s an ongoing reality that continues to impact Indigenous economies, governance, and cultural survival today.
 
-![A First Nations woman smoking a pipe, taken close to what is currently Manitoba, CA.  c1900-1910](/images/signature-collections/FNWoman_Smokingpipe800.webp)
+![Archival photo of a woman seated outdoors smoking a pipe, near present-day Manitoba, about 1900 to 1910](/images/signature-collections/FNWoman_Smokingpipe800.webp)
 
 A First Nations woman smoking a pipe, taken close to what is currently Manitoba, CA. c1900-1910
 

@@ -3,9 +3,9 @@ title: "Languages 4 - Stories that Shape Us | Narratives in Indigenous Language 
 description: "This article explores the narratives and significance of Indigenous languages, focusing on their impact during World War I and II through the code talkers. It highlights the importance of Indigenous language revitalization, weaving in cultural identity, and the challenges faced by these communities."
 pubDate: 2023-08-10
 heroImage: "/images/whatarel4/code_talkers.webp"
-heroImageAlt: "Languages 4 - Stories that Shape Us | Narratives in Indigenous Language Revival"
+heroImageAlt: "Archival World War II photo of two Navajo Code Talkers with a radio in the jungle"
 cardImage: "/images/whatarel4/code_talkers.webp"
-cardImageAlt: "Languages 4 - Stories that Shape Us | Narratives in Indigenous Language Revival"
+cardImageAlt: "Archival World War II photo of two Navajo Code Talkers with a radio in the jungle"
 author: "Tim O'Hagan"
 tags:
   - "Heritage"
@@ -19,12 +19,12 @@ tags:
   - "Articulation"
 galleryImages:
   - src: "/images/whatarel4/code_talkers.webp"
-    alt: "Article image"
+    alt: "Archival World War II photo of two Navajo Code Talkers with a radio in the jungle"
   - src: "/images/whatarel4/code_talkers_frame.webp"
     alt: "Navajo Code Talkers, WWII"
     caption: "One of the most poignant examples of the power and significance of Indigenous languages comes from the valiant efforts of the code talkers during World Wars I and II. These servicemen hailed from multiple Native American tribes, including the Diné (Navajo), Comanche, Meskwaki, Chippewa (Ojibwe), Oneida, and Hopi. They utilized their Indigenous languages to craft unbreakable codes, which were indispensable in assisting the U.S. in its most crucial military campaigns. The impact of their contribution can't be understated. As William McCabe, a Diné (Navajo) Marine Corps code talker, shared:"
   - src: "/images/whatarel4/choctaw-telephone-squad@600w.webp"
-    alt: ""
+    alt: "Archival photo of the Choctaw telephone squad, soldiers in World War I uniforms standing in a row"
     caption: "What's so striking about this is the innovative use of age-old Indigenous languages in shaping modern history. While enemies eavesdropped, trying desperately to decipher messages, they heard ancestral languages used in contemporary and groundbreaking ways."
 ---
 
@@ -32,7 +32,7 @@ galleryImages:
 
 One of the most poignant examples of the power and significance of Indigenous languages comes from the valiant efforts of the code talkers during World Wars I and II. These servicemen hailed from multiple Native American tribes, including the Diné (Navajo), Comanche, Meskwaki, Chippewa (Ojibwe), Oneida, and Hopi. They utilized their Indigenous languages to craft unbreakable codes, which were indispensable in assisting the U.S. in its most crucial military campaigns. The impact of their contribution can't be understated. As William McCabe, a Diné (Navajo) Marine Corps code talker, shared:
 
-![](/images/whatarel4/choctaw-telephone-squad@600w.webp)
+![Archival photo of the Choctaw telephone squad, soldiers in World War I uniforms standing in a row](/images/whatarel4/choctaw-telephone-squad@600w.webp)
 
   
 What's so striking about this is the innovative use of age-old Indigenous languages in shaping modern history. While enemies eavesdropped, trying desperately to decipher messages, they heard ancestral languages used in contemporary and groundbreaking ways.

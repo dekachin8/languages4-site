@@ -4,9 +4,9 @@ description: "Explore how food sovereignty is leading a cultural resurgence and 
 pubDate: 2023-10-23
 updatedDate: 2023-10-23
 heroImage: "/images/whatarel4/Indigenous_Corns_1000.webp"
-heroImageAlt: "Revitalizing Culture: The Role of Food Sovereignty in Indigenous Communities"
+heroImageAlt: "Baskets of corn in many colors, from white and yellow to deep purple"
 cardImage: "/images/whatarel4/Indigenous_Corns_1000.webp"
-cardImageAlt: "Revitalizing Culture: The Role of Food Sovereignty in Indigenous Communities"
+cardImageAlt: "Baskets of corn in many colors, from white and yellow to deep purple"
 author: "Tim O'Hagan"
 tags:
   - "Heritage"
@@ -22,15 +22,15 @@ tags:
   - "Native Foods"
 galleryImages:
   - src: "/images/whatarel4/Indigenous_Corns_1000.webp"
-    alt: "Indigenous Corns, assorted varieties and colors"
+    alt: "Baskets of corn in many colors, from white and yellow to deep purple"
   - src: "/images/whatarel4/Indigenous_Corns.webp"
-    alt: "Indigenous Corns, assorted varieties and colors"
+    alt: "Baskets of corn in many colors, from white and yellow to deep purple"
   - src: "/images/whatarel4/Intermediate_Vocabulary.webp"
-    alt: "Intermediate Vocabulary List - Healthy Eating"
+    alt: "Languages 4 vocabulary list for healthy eating: water, vegetables, fruits, whole grains and more"
     caption: "Vocabulary Group From an L4 Intermediate Lesson - Healthy (Native) Eating"
 ---
 
-![Indigenous Corns, assorted varieties and colors](/images/whatarel4/Indigenous_Corns.webp)
+![Baskets of corn in many colors, from white and yellow to deep purple](/images/whatarel4/Indigenous_Corns.webp)
 
 ## Reclaiming Control, Restoring Health
 
@@ -58,7 +58,7 @@ Critical to this journey is the support from educational institutions and govern
 Languages 4™ aspires to play a role in this transformative journey by embedding the principles of food sovereignty into our language learning materials. While L4 focuses on language revitalization, we recognize the intrinsic connection between language and culture. By incorporating discussions and vocabulary around traditional foods and agricultural practices, we contribute to the broader effort of cultural preservation and community empowerment.
 
   
-![Intermediate Vocabulary List - Healthy Eating](/images/whatarel4/Intermediate_Vocabulary.webp)
+![Languages 4 vocabulary list for healthy eating: water, vegetables, fruits, whole grains and more](/images/whatarel4/Intermediate_Vocabulary.webp)
 
 _Vocabulary Group From an L4 Intermediate Lesson - Healthy (Native) Eating_
 

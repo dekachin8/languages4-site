@@ -140,7 +140,7 @@ function getImagePath(post: any) {
                 <div class="relative h-64 md:h-72 overflow-hidden">
                   <img
                     src={imagePath}
-                    alt={title}
+                    alt={post.data.heroImageAlt || ""}
                     class="w-full h-full object-cover"
                     loading="lazy"
                   />

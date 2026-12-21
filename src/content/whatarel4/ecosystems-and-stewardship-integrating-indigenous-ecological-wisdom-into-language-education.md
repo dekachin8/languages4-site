@@ -4,9 +4,9 @@ description: "This article explores how Indigenous ecological wisdom, such as tr
 pubDate: 2024-04-15
 updatedDate: 2024-04-18
 heroImage: "/images/whatarel4/Mountainous_Village.webp"
-heroImageAlt: "Ecosystems and Stewardship: Integrating Indigenous Ecological Wisdom into Language Education"
+heroImageAlt: "Painting of a village of thatched huts in a green valley below mountains"
 cardImage: "/images/whatarel4/Mountainous_Village.webp"
-cardImageAlt: "Ecosystems and Stewardship: Integrating Indigenous Ecological Wisdom into Language Education"
+cardImageAlt: "Painting of a village of thatched huts in a green valley below mountains"
 author: "Tim O'Hagan"
 tags:
   - "Ecosystems"
@@ -22,7 +22,7 @@ tags:
   - "Land Management"
 ---
 
-![An Indigenous Village in a Mountainous Valley](/images/whatarel4/Mountainous_Village.webp)
+![Painting of a village of thatched huts in a green valley below mountains](/images/whatarel4/Mountainous_Village.webp)
 
 ## Examples of Tribes in Different Ecosystems:
 
@@ -34,7 +34,7 @@ The Iroquois traditionally utilized the abundant elm trees of the Northeastern f
 
   
 
-![Indigenous Man in the Swamp of the Southeastern US](/images/whatarel4/Indigenous_Man_Swamp.webp)
+![Man in a patterned coat and feathered turban standing by a swamp](/images/whatarel4/Indigenous_Man_Swamp.webp)
 
   
 

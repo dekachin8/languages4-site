@@ -4,9 +4,9 @@ description: "Explore the deep connections between Indigenous languages and ecol
 pubDate: 2025-04-08
 updatedDate: 2025-04-08
 heroImage: "/images/signature-collections/fn_canoefishing_c1900_1200.webp"
-heroImageAlt: "Land as the First Classroom: How Language and Ecology Are One"
+heroImageAlt: "Archival photo of three people fishing from a canoe on a calm lake, about 1900"
 cardImage: "/images/signature-collections/fn_canoefishing_c1900_1200.webp"
-cardImageAlt: "Land as the First Classroom: How Language and Ecology Are One"
+cardImageAlt: "Archival photo of three people fishing from a canoe on a calm lake, about 1900"
 author: "Lorelei O'Hagan"
 tags:
   - "Land-Based Learning"
@@ -26,14 +26,14 @@ seriesTitle: "Land Back Movement"
 seriesOrder: 3
 galleryImages:
   - src: "/images/signature-collections/fn_canoefishing_c1900_1200.webp"
-    alt: "Historic photo of First Nations individuals canoe fishing, circa 1900"
+    alt: "Archival photo of three people fishing from a canoe on a calm lake, about 1900"
   - src: "/images/signature-collections/caribou_woodside1900_1200.webp"
-    alt: "Image taken of a caribou somwhere in the northwest territory of Canada around 1900, Photographer: Woodside, H.J., 1858-1929"
+    alt: "H. J. Woodside photograph of a caribou on a hillside in the Northwest Territories, about 1900"
   - src: "/images/signature-collections/Vuntut_Gwitchin_Men_ca1937_800.webp"
-    alt: "Three Gwitch'in Men, ca 1937, photographer, Keefer"
+    alt: "Photo from about 1937 of three Gwich'in men standing outside log buildings"
 ---
 
-![Historic photo of First Nations individuals canoe fishing, circa 1900](/images/signature-collections/fn_canoefishing_c1900_1200.webp)
+![Archival photo of three people fishing from a canoe on a calm lake, about 1900](/images/signature-collections/fn_canoefishing_c1900_1200.webp)
 
 Historic photo of First Nations individuals canoe fishing, circa 1900
 
@@ -49,7 +49,7 @@ That’s why land-based learning is crucial to language revitalization. It’s n
 
 ## The Gwich’in Nation: Learning Language Through Caribou
 
-![Image taken of a caribou somwhere in the northwest territory of Canada around 1900, Photographer: Woodside, H.J., 1858-1929](/images/signature-collections/caribou_woodside1900_1200.webp)
+![H. J. Woodside photograph of a caribou on a hillside in the Northwest Territories, about 1900](/images/signature-collections/caribou_woodside1900_1200.webp)
 
 Image of a caribou, taken during the Klondike Gold Rush, Photographer: Woodside, H.J., 1858-1929
 
@@ -79,7 +79,7 @@ For the Gwich’in, protecting the Porcupine caribou herd isn’t just an enviro
 
 Land loss = language loss. Reclaiming land supports language revitalization.
 
-![Three Gwitch'in Men, ca 1937, photographer, Keefer](/images/signature-collections/Vuntut_Gwitchin_Men_ca1937_800.webp)
+![Photo from about 1937 of three Gwich'in men standing outside log buildings](/images/signature-collections/Vuntut_Gwitchin_Men_ca1937_800.webp)
 
 Three Gwitch'in Men, ca 1937, photographer, Keefer
 

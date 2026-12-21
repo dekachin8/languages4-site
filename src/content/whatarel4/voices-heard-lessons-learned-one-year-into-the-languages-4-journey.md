@@ -4,9 +4,9 @@ description: "Reflecting on a year of language reclamation efforts, Languages 4 
 pubDate: 2024-02-29
 updatedDate: 2024-03-02
 heroImage: "/images/whatarel4/reflection800.400.webp"
-heroImageAlt: "Voices Heard, Lessons Learned: One Year Into the Languages 4 Journey"
+heroImageAlt: "Person sitting on a rock in a still lake below mountains"
 cardImage: "/images/whatarel4/reflection800.400.webp"
-cardImageAlt: "Voices Heard, Lessons Learned: One Year Into the Languages 4 Journey"
+cardImageAlt: "Person sitting on a rock in a still lake below mountains"
 author: "Tim O'Hagan"
 tags:
   - "Representation"
@@ -22,16 +22,16 @@ tags:
   - "Contemporary Language"
 galleryImages:
   - src: "/images/whatarel4/reflection800.400.webp"
-    alt: "A Person Sitting Cross-legged on a Gorgeous Pond"
+    alt: "Person sitting on a rock in a still lake below mountains"
   - src: "/images/whatarel4/indigenous_beans_hands.webp"
-    alt: "Rough Hands Holding Indigenous Beans"
+    alt: "Weathered hands holding a pile of beans"
     caption: "Representing Indigenous Traditions in Education"
   - src: "/images/whatarel4/indigenous_teachers.webp"
-    alt: "Rough Hands Holding Indigenous Beans"
+    alt: "Two women in a doorway reading from a notebook together"
     caption: "Irreplaceable and Priceless, the Human Element of Language Revitalization"
 ---
 
-![Reflecting In Nature](/images/whatarel4/reflection800.400.webp)
+![Person sitting on a rock in a still lake below mountains](/images/whatarel4/reflection800.400.webp)
 
 ## Representation Matters
 
@@ -40,7 +40,7 @@ At the core of Languages 4's mission is the conviction that accurate representat
 
   
 
-![Rough Hands Holding Indigenous Beans](/images/whatarel4/indigenous_beans_hands.webp)
+![Weathered hands holding a pile of beans](/images/whatarel4/indigenous_beans_hands.webp)
 
 Representing Indigenous Traditions in Education
 
@@ -71,7 +71,7 @@ The intersection of technology and human insight has been pivotal. While technol
 
   
 
-![Rough Hands Holding Indigenous Beans](/images/whatarel4/indigenous_teachers.webp)
+![Two women in a doorway reading from a notebook together](/images/whatarel4/indigenous_teachers.webp)
 
 Irreplaceable and Priceless, the Human Element of Language Revitalization
 

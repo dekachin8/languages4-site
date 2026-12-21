@@ -4,9 +4,9 @@ description: "In 2028, lacrosse returns to the Olympics, a momentous event for s
 pubDate: 2024-05-13
 updatedDate: 2024-05-13
 heroImage: "/images/whatarel4/native_lacrosse_game.webp"
-heroImageAlt: "Celebrating the Spirit of the Creator’s Game: The Indigenous Roots and Olympic Future of Lacrosse"
+heroImageAlt: "Vintage painting of a large lacrosse game on an open field"
 cardImage: "/images/whatarel4/native_lacrosse_game.webp"
-cardImageAlt: "Celebrating the Spirit of the Creator’s Game: The Indigenous Roots and Olympic Future of Lacrosse"
+cardImageAlt: "Vintage painting of a large lacrosse game on an open field"
 author: "Tim O'Hagan"
 tags:
   - "Lacrosse Olympics 2028"
@@ -23,7 +23,7 @@ tags:
   - "Spiritual significance of lacrosse"
 ---
 
-![Vintage Illustration of Indigenous Lacrosse](/images/whatarel4/native_lacrosse_game.webp)  
+![Vintage painting of a large lacrosse game on an open field](/images/whatarel4/native_lacrosse_game.webp)  
 
 Vintage Illustration of Indigenous Lacrosse - Circa 1830
 
@@ -33,7 +33,7 @@ The story of lacrosse is not one that begins in the modern sports arenas of the 
 
 As noted by Seth Wolpowitz and Marcus Peng, "Most Indigenous nations believe that the game of lacrosse is a gift from the Creator," highlighting its esteemed origin. This deep respect for lacrosse as a divine gift permeates its practice, rendering it a ritualistic expression of gratitude to higher powers, where players engage in a symbolic battle on the field as an act of honor and prayer.
 
-![Vintage Illustration of a Choctaw Lacrosse Player](/images/whatarel4/choctaw_lacrosse_player.webp)
+![Vintage painting of a Choctaw lacrosse player holding two sticks](/images/whatarel4/choctaw_lacrosse_player.webp)
 
 Vintage Illustration of Choctaw Lacross Player - Circa 1830
 

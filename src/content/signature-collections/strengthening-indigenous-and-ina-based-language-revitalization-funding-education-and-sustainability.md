@@ -4,9 +4,9 @@ description: "Learn about funding opportunities, key resources, and sustainable 
 pubDate: 2025-03-14
 updatedDate: 2025-03-14
 heroImage: "/images/signature-collections/polynesian_patchwork1200.webp"
-heroImageAlt: "🌴 Strengthening Indigenous and ʻĀina-Based Language Revitalization: Funding, Education, and Sustainability"
+heroImageAlt: "Bright illustration of stylized dancers in feathered headdresses under a sun"
 cardImage: "/images/signature-collections/polynesian_patchwork1200.webp"
-cardImageAlt: "🌴 Strengthening Indigenous and ʻĀina-Based Language Revitalization: Funding, Education, and Sustainability"
+cardImageAlt: "Bright illustration of stylized dancers in feathered headdresses under a sun"
 author: "Tim O'Hagan"
 tags:
   - "Indigenous Language Revitalization"
@@ -25,14 +25,14 @@ seriesTitle: "Aina-Based Education"
 seriesOrder: 4
 galleryImages:
   - src: "/images/signature-collections/polynesian_patchwork1200.webp"
-    alt: "Article image"
+    alt: "Bright illustration of stylized dancers in feathered headdresses under a sun"
   - src: "/images/signature-collections/Indigenous_patchwork1200.webp"
-    alt: "A beautiful Indigenous inspired colorful artwork"
+    alt: "Colorful patchwork illustration of stylized figures in patterned dress"
   - src: "/images/signature-collections/smash_virtualreality.webp"
-    alt: "An Innovative representation of a Languages 4 indigenous project"
+    alt: "Two cartoon characters talking in a Languages 4 lesson, shown on a floating glass screen"
 ---
 
-![A beautiful Hawaiian inspired colorful artwork](/images/signature-collections/polynesian_patchwork1200.webp)
+![Bright illustration of stylized dancers in feathered headdresses under a sun](/images/signature-collections/polynesian_patchwork1200.webp)
 
 This article is the fourth and final installment in our series on <span lang="haw">ʻĀina</span>-Based Education and Indigenous language revitalization. In our previous articles, we explored:
 
@@ -63,7 +63,7 @@ Many Indigenous language programs receive support from federal and tribal govern
 
 • Develop detailed proposals highlighting community needs, expected impact, and sustainability plans. For instance, the successful application for the Esther Martinez Immersion (EMI) Grants emphasized the unique cultural and linguistic needs of the community, the potential impact on language preservation, and the long-term sustainability plan. Partner with schools, cultural organizations, and non-profits to strengthen applications.
 
-![A beautiful Indigenous inspired colorful artwork](/images/signature-collections/Indigenous_patchwork1200.webp)
+![Colorful patchwork illustration of stylized figures in patterned dress](/images/signature-collections/Indigenous_patchwork1200.webp)
 
 ## 2️⃣ Philanthropic and Private Foundation Grants
 
@@ -107,7 +107,7 @@ The role of communities in establishing sustainable funding models for language 
 
 Beyond funding, successful <span lang="haw">ʻĀina</span>-Based Education initiatives require educational resources, technology, and training. Below are a few examples of resources that support the development of language programs in different ways.
 
-![An Innovative representation of a Languages 4 indigenous project](/images/signature-collections/smash_virtualreality.webp)
+![Two cartoon characters talking in a Languages 4 lesson, shown on a floating glass screen](/images/signature-collections/smash_virtualreality.webp)
 
 ## 1️⃣ Online Language Learning Tools & Curriculum Support
 

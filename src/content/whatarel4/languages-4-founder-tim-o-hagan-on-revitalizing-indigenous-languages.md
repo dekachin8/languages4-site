@@ -3,9 +3,9 @@ title: "Languages 4 Founder Tim O'Hagan on Revitalizing Indigenous Languages"
 description: "In this candid Q&A, Languages 4 founder Tim O’Hagan shares his personal journey in Indigenous language revitalization. From his experiences with the Dakota people to the creation of the Languages 4 platform, Tim discusses the challenges and triumphs of supporting endangered Indigenous languages."
 pubDate: 2023-07-13
 heroImage: "/images/whatarel4/founder_tim_white_shirt1000.webp"
-heroImageAlt: "Languages 4 Founder Tim O'Hagan on Revitalizing Indigenous Languages"
+heroImageAlt: "Tim O'Hagan, founder of Languages 4, smiling in a white shirt"
 cardImage: "/images/whatarel4/founder_tim_white_shirt1000.webp"
-cardImageAlt: "Languages 4 Founder Tim O'Hagan on Revitalizing Indigenous Languages"
+cardImageAlt: "Tim O'Hagan, founder of Languages 4, smiling in a white shirt"
 author: "Languages 4 Marketing"
 tags:
   - "Heritage"
@@ -21,7 +21,7 @@ tags:
   - "Story-Telling"
 ---
 
-![Langauges 4 Founder, Tim O'Hagan in a white shirt](/images/whatarel4/founder_tim_white_shirt1000.webp)
+![Tim O'Hagan, founder of Languages 4, smiling in a white shirt](/images/whatarel4/founder_tim_white_shirt1000.webp)
 
 Languages 4 founder Tim O'Hagan, in a white button-up shirt, smiling.
 

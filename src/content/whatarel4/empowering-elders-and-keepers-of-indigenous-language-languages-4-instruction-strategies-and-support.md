@@ -3,9 +3,9 @@ title: "Empowering Elders and Keepers of Indigenous Language: Languages 4™ Ins
 description: "This article highlights the strategies and resources provided by Languages 4™ to support Indigenous Elders and native speakers in transferring their linguistic heritage. It covers structured lesson sequencing, pre-teaching tools, printable resources, gamified learning, and tailored support for empowering these invaluable community members."
 pubDate: 2023-09-21
 heroImage: "/images/whatarel4/Elder_Nativewoman_Smiling800.450.webp"
-heroImageAlt: "Empowering Elders and Keepers of Indigenous Language: Languages 4™ Instruction Strategies and Support"
+heroImageAlt: "Smiling older woman with gray hair and beaded earrings"
 cardImage: "/images/whatarel4/Elder_Nativewoman_Smiling800.450.webp"
-cardImageAlt: "Empowering Elders and Keepers of Indigenous Language: Languages 4™ Instruction Strategies and Support"
+cardImageAlt: "Smiling older woman with gray hair and beaded earrings"
 author: "Tim O'Hagan"
 tags:
   - "Heritage"
@@ -21,7 +21,7 @@ tags:
   - "Story-Telling"
 ---
 
-![Elderly Indigenous Woman Smiling](/images/whatarel4/Elder_Nativewoman_Smiling800.450.webp)
+![Smiling older woman with gray hair and beaded earrings](/images/whatarel4/Elder_Nativewoman_Smiling800.450.webp)
 
 ## Sequencing Language Lessons:
 
@@ -35,7 +35,7 @@ The platform's course management tools make it easy to deliver instruction and c
 
 ## Resource-Rich Support:
 
-![Flashcards and Printable Resources](/images/whatarel4/Woman_Teaching_Boy_Language.webp)
+![Woman showing a picture card to a young boy](/images/whatarel4/Woman_Teaching_Boy_Language.webp)
 
   
 Speakers feel supported with an array of printable materials available through Languages 4™. The platform equips the Language Keepers with tools that enhance the teaching and learning experience, from flashcards and push-button quizzes to tests and additional physical resources.

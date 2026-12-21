@@ -4,9 +4,9 @@ description: "This article explores the revival of traditional agricultural prac
 pubDate: 2024-07-23
 updatedDate: 2024-07-23
 heroImage: "/images/whatarel4/kwetlal_restoration.webp"
-heroImageAlt: "Revitalizing Kwetlal: Integrating Traditional Lekwungen Agricultural Practices Through Language and Cultural Education"
+heroImageAlt: "Close-up of purple-blue camas flowers in bloom"
 cardImage: "/images/whatarel4/kwetlal_restoration.webp"
-cardImageAlt: "Revitalizing Kwetlal: Integrating Traditional Lekwungen Agricultural Practices Through Language and Cultural Education"
+cardImageAlt: "Close-up of purple-blue camas flowers in bloom"
 author: "Tim O'Hagan"
 tags:
   - "Lekwungen agriculture"
@@ -22,7 +22,7 @@ tags:
   - "Indigenous cultural heritage"
 ---
 
-![A beautiful scene of the Kwetlal in bloom](/images/whatarel4/kwetlal_restoration.webp)
+![Close-up of purple-blue camas flowers in bloom](/images/whatarel4/kwetlal_restoration.webp)
 
 ## Traditional <span lang="str">Kwetlal</span> Cultivation
 

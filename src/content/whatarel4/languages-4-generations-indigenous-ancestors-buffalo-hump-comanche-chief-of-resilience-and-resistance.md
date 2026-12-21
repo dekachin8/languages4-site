@@ -4,9 +4,9 @@ description: "Discover the legacy of Comanche Chief Buffalo Hump in 'Languages 4
 pubDate: 2024-05-15
 updatedDate: 2024-05-15
 heroImage: "/images/whatarel4/Comanche_loc.webp"
-heroImageAlt: "Languages 4 Generations | Indigenous Ancestors: Buffalo Hump-Comanche Chief of Resilience and Resistance"
+heroImageAlt: "Engraving of Comanche riders on the way to the Great Council on Medicine Lodge Creek, 1867"
 cardImage: "/images/whatarel4/Comanche_loc.webp"
-cardImageAlt: "Languages 4 Generations | Indigenous Ancestors: Buffalo Hump-Comanche Chief of Resilience and Resistance"
+cardImageAlt: "Engraving of Comanche riders on the way to the Great Council on Medicine Lodge Creek, 1867"
 author: "Tim O'Hagan"
 tags:
   - "Comanche Legacy"
@@ -22,14 +22,14 @@ tags:
   - "Story-Telling"
 galleryImages:
   - src: "/images/whatarel4/Comanche_loc.webp"
-    alt: "Article image"
+    alt: "Engraving of Comanche riders on the way to the Great Council on Medicine Lodge Creek, 1867"
   - src: "/images/whatarel4/buffalo_hump.webp"
-    alt: ""
+    alt: "Painted portrait of Buffalo Hump in a feathered headdress, by George Catlin"
   - src: "/images/whatarel4/Comanche_Camp_c.1873.webp"
-    alt: ""
+    alt: "William S. Soule photograph of a Comanche camp near Fort Sill, about 1873: a tipi with people seated in front"
 ---
 
-![Comanche Indians on the way to the Great Council on Medicine Lodge Creek, Monday, Oct. 16](/images/whatarel4/Comanche_loc.webp)
+![Engraving of Comanche riders on the way to the Great Council on Medicine Lodge Creek, 1867](/images/whatarel4/Comanche_loc.webp)
 
 Comanche on the way to the Great Council on Medicine Lodge Creek, Monday, Oct. 1867
 
@@ -46,7 +46,7 @@ Comanche on the way to the Great Council on Medicine Lodge Creek, Monday, Oct. 1
 -   **Representation of Comanche Interests:** Regarding the broader impact of his actions, it is implied that leaders like Buffalo Hump were strategic in their approach to peace and war, recognizing how security and market connections facilitated by various peace treaties would enable more effective raiding into Mexico. (2)
   
 
-![](/images/whatarel4/buffalo_hump.webp)  
+![Painted portrait of Buffalo Hump in a feathered headdress, by George Catlin](/images/whatarel4/buffalo_hump.webp)  
 A Painting of Buffalo Hump - George Carlin - c. 1832  
 
   
@@ -77,7 +77,7 @@ Buffalo Hump's legacy reaches beyond historical texts into the realm of popular 
 
 _"..as it proceeds Buffalo Hump sees his future all too clearly. The buffaloes are vanishing as quickly as the whites are multiplying, and noble warriors are reluctantly moving to the reservations. But Buffalo Hump believes that a great Comanche war chief does not go gently. "(1)_
 
-![](/images/whatarel4/Comanche_Camp_c.1873.webp)  
+![William S. Soule photograph of a Comanche camp near Fort Sill, about 1873: a tipi with people seated in front](/images/whatarel4/Comanche_Camp_c.1873.webp)  
 An Image of a Comanche Tee Pee In Camp, 1830
 
   

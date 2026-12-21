@@ -4,9 +4,9 @@ description: "Dive into Languages 4™, where the Communicative Approach brings 
 pubDate: 2023-08-24
 updatedDate: 2023-08-24
 heroImage: "/images/whatarel4/Indigenous_Dudes.webp"
-heroImageAlt: "Communicative Approach In Focus | The Instructional Backbone of the Languages 4™ Mission"
+heroImageAlt: "Two smiling older men in knit hats and bead necklaces"
 cardImage: "/images/whatarel4/Indigenous_Dudes.webp"
-cardImageAlt: "Communicative Approach In Focus | The Instructional Backbone of the Languages 4™ Mission"
+cardImageAlt: "Two smiling older men in knit hats and bead necklaces"
 author: "Tim O'Hagan"
 tags:
   - "Language Keepers"
@@ -23,7 +23,7 @@ tags:
   - "Phonology"
 ---
 
-![Two Indigenous Men in a Marketplace](/images/whatarel4/Indigenous_Dudes.webp)
+![Two smiling older men in knit hats and bead necklaces](/images/whatarel4/Indigenous_Dudes.webp)
 
 ## A Deeper Dive into the Communicative Approach
 

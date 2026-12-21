@@ -4,9 +4,9 @@ description: "This article explores how the traditional fishing practices of nat
 pubDate: 2024-07-23
 updatedDate: 2024-07-23
 heroImage: "/images/whatarel4/sea_turtle-800.webp"
-heroImageAlt: "Restoring Reciprocity in Hawaiian Fishing Practices"
+heroImageAlt: "Sea turtle swimming over coral in clear blue water"
 cardImage: "/images/whatarel4/sea_turtle-800.webp"
-cardImageAlt: "Restoring Reciprocity in Hawaiian Fishing Practices"
+cardImageAlt: "Sea turtle swimming over coral in clear blue water"
 author: "Lorelei O'Hagan"
 tags:
   - "Indigenous Hawaii"
@@ -22,7 +22,7 @@ tags:
   - "Restoring Reciprocity"
 ---
 
-![A beautiful scene of a sea turtle in the surf of Hawaii](/images/whatarel4/sea_turtle-800.webp)
+![Sea turtle swimming over coral in clear blue water](/images/whatarel4/sea_turtle-800.webp)
 
 ## Traditional Hawaiian Fishing Practices
 

@@ -4,9 +4,9 @@ description: "This article discusses how land-based education serves as a powerf
 pubDate: 2024-04-15
 updatedDate: 2024-04-18
 heroImage: "/images/whatarel4/Indigenous_Lady_Gardening.webp"
-heroImageAlt: "Land-Based Education: Integrating Indigenous Knowledge and Language Revitalization"
+heroImageAlt: "Woman picking tomatoes in a leafy garden"
 cardImage: "/images/whatarel4/Indigenous_Lady_Gardening.webp"
-cardImageAlt: "Land-Based Education: Integrating Indigenous Knowledge and Language Revitalization"
+cardImageAlt: "Woman picking tomatoes in a leafy garden"
 author: "Lorelei O'Hagan"
 tags:
   - "Land Based Education"
@@ -22,7 +22,7 @@ tags:
   - "Contemporary Language"
 ---
 
-![Indigenous Elder Contemplating](/images/whatarel4/Indigenous_Lady_Gardening.webp)
+![Woman picking tomatoes in a leafy garden](/images/whatarel4/Indigenous_Lady_Gardening.webp)
 
 “Indigenous land-based education is its own paradigm based on Indigenous worldviews and beliefs and the passing on of knowledge to one another and to the next generation,” Dr Alex Wilson, Opaskwayak Cree Nation says. “It is also a form of understanding our place within, and our responsibility to, the wider universe.” [Land as teacher: understanding Indigenous land-based education](https://en.ccunesco.ca/idealab/indigenous-land-based-education)
 
@@ -31,7 +31,7 @@ Within this framework, the intersections of land, culture, and language provide 
 
   
 
-![Cycle of Different Types of Cultural Representation](/images/whatarel4/LandBasedCycle.gif)
+![Languages 4 land-based curriculum cycle: agriculture, plant life, animal life, courtesies and protocol, ethnicity and identity, soil and landforms, climate and geography, ecosystems and services](/images/whatarel4/LandBasedCycle.gif)
 
   
 The scaffolded immersion pedagogy used in Languages 4 projects provides a supportive structure for students to acquire new skills and knowledge gradually. We break down complex language concepts into manageable segments, making learning more effective and engaging. Each lesson focuses on a functional element, starting with vocabulary acquisition followed by applied grammar practice, where students learn to form sentences. From there, they progress further to controlled dialogues culminating in action-oriented activities.

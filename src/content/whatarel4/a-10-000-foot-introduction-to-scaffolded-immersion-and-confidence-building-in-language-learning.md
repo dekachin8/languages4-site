@@ -4,9 +4,9 @@ description: "This article introduces Scaffolded Immersion™, a step-by-step la
 pubDate: 2024-08-27
 updatedDate: 2024-08-27
 heroImage: "/images/whatarel4/indigenous_language_learner_computer.webp"
-heroImageAlt: "A 10,000-Foot Introduction to Scaffolded Immersion™ and Confidence Building in Language Learning"
+heroImageAlt: "Smiling woman in a striped sweater working on a laptop"
 cardImage: "/images/whatarel4/indigenous_language_learner_computer.webp"
-cardImageAlt: "A 10,000-Foot Introduction to Scaffolded Immersion™ and Confidence Building in Language Learning"
+cardImageAlt: "Smiling woman in a striped sweater working on a laptop"
 author: "Tim O'Hagan"
 tags:
   - "Speech Recognition"
@@ -22,7 +22,7 @@ tags:
   - "Natural Fluency"
 ---
 
-![Young Indigenous Women Learning with a Computer](/images/whatarel4/indigenous_language_learner_computer.webp)  
+![Smiling woman in a striped sweater working on a laptop](/images/whatarel4/indigenous_language_learner_computer.webp)  
 
 So, what exactly is Scaffolded Immersion™, and why is it so effective? Imagine learning a new language as building a complex LEGO set. If you were to dive right in without any guidance or understanding of how each piece fits together, you'd likely feel overwhelmed and frustrated. Scaffolded Immersion™ serves as a friendly guide who introduces each piece one at a time, ensuring you understand how it all connects before moving on to the next level.
 

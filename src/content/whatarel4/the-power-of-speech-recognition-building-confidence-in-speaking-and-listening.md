@@ -4,9 +4,9 @@ description: "Discover how speech recognition technology builds confidence in sp
 pubDate: 2024-10-30
 updatedDate: 2024-10-30
 heroImage: "/images/whatarel4/father_daughter_chatting.webp"
-heroImageAlt: "The Power of Speech Recognition: Building Confidence in Speaking and Listening"
+heroImageAlt: "Man and young girl sitting apart on a white ledge, talking"
 cardImage: "/images/whatarel4/father_daughter_chatting.webp"
-cardImageAlt: "The Power of Speech Recognition: Building Confidence in Speaking and Listening"
+cardImageAlt: "Man and young girl sitting apart on a white ledge, talking"
 author: "Tim O'Hagan"
 tags:
   - "'Aina-based Education'"
@@ -21,11 +21,11 @@ tags:
   - "Languages Revitalization"
 galleryImages:
   - src: "/images/whatarel4/father_daughter_chatting.webp"
-    alt: "Article image"
+    alt: "Man and young girl sitting apart on a white ledge, talking"
   - src: "/images/whatarel4/mother_daughter_800x500.webp"
-    alt: "Image of the pronunciation feedback with pitch and intonation"
+    alt: "Woman and young girl doing schoolwork together at a table"
   - src: "/images/whatarel4/karate_duo800x500.webp"
-    alt: "adule and child practicing martial arts"
+    alt: "Man and small boy in martial arts uniforms bowing to each other"
 ---
 
   
@@ -38,7 +38,7 @@ My journey in language acquisition was shaped by two powerful experiences of “
 
 Maria José and I would spend hours together, playing and speaking. She introduced me to the sounds of Spanish with a lighthearted spirit, allowing me to listen and repeat her words without fear of making mistakes. Jephte offered me the same experience in Haiti, with Haitian Creole. Through playing, he encouraged me to repeat phrases until they felt natural without making me feel self-conscious. In these moments, I learned the structure and sounds of each language and felt the freedom to engage and experiment, building confidence through speaking.
 
-![Image of the pronunciation feedback with pitch and intonation](/images/whatarel4/mother_daughter_800x500.webp)
+![Woman and young girl doing schoolwork together at a table](/images/whatarel4/mother_daughter_800x500.webp)
 
   
 
@@ -50,7 +50,7 @@ These structured, private spaces encourage learners to refine their speaking ski
 
 where words can be spoken, repeated, and explored freely. Speech recognition technology makes this possible for learners worldwide, supporting their journey to connect with new languages with confidence and, most importantly, enjoyment. It brings a sense of freedom and excitement to the learning process, making it more engaging and rewarding.
 
-![adule and child practicing martial arts](/images/whatarel4/karate_duo800x500.webp)
+![Man and small boy in martial arts uniforms bowing to each other](/images/whatarel4/karate_duo800x500.webp)
 
   
 

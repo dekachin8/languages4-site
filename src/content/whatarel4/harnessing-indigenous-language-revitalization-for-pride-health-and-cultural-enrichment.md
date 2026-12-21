@@ -4,9 +4,9 @@ description: "This article explores the role of Indigenous language revitalizati
 pubDate: 2024-05-02
 updatedDate: 2024-09-18
 heroImage: "/images/whatarel4/jingle_dresses.webp"
-heroImageAlt: "Harnessing Indigenous Language Revitalization for Pride, Health, and Cultural Enrichment"
+heroImageAlt: "Row of colorful jingle dresses with rows of metal cones"
 cardImage: "/images/whatarel4/jingle_dresses.webp"
-cardImageAlt: "Harnessing Indigenous Language Revitalization for Pride, Health, and Cultural Enrichment"
+cardImageAlt: "Row of colorful jingle dresses with rows of metal cones"
 author: "Tim O'Hagan"
 tags:
   - "Language Keepers"
@@ -22,7 +22,7 @@ tags:
   - "Story-Telling"
 ---
 
-![Beautiful and Colorful Native American Jingle Dresses](/images/whatarel4/jingle_dresses.webp)
+![Row of colorful jingle dresses with rows of metal cones](/images/whatarel4/jingle_dresses.webp)
 
 Each Indigenous community carries a unique legacy filled with rich history and traditions. Therefore, our language projects are carefully tailored to the specific needs, priorities, and cultural values of each community we partner with. This bespoke approach allows us to provide an immersive learning experience that fosters a deep sense of cultural pride, connection, and well-being.
 
