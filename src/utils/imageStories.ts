@@ -27,11 +27,11 @@ export const heroImageStories: ImageStory[] = [
     link: "/whatarel4/languages-4-core-value-language-sovereignty-the-first-pillar-of-languages-4/",
   },
   {
-    imageFilename: "Indigenous_woman_inHat_sofware.webp",
+    imageFilename: "05-guidedconversation.webp",
     title: "Learning Without Borders",
     category: "Language Learning",
     description:
-      "Digital and hybrid learning tools are connecting Indigenous language learners in remote and underserved communities to their heritage languages. Cloud-based platforms make it possible to access culturally grounded lessons from anywhere, removing geographic barriers that have long limited language education. When learners can study on their own terms and schedule, revitalization becomes part of daily life.",
+      "Digital and hybrid learning tools are connecting Indigenous language learners in remote and underserved communities to their heritage languages. Cloud-based platforms make it possible to access culturally grounded lessons from anywhere, removing geographic barriers that have long limited language education. When learners can study on their own terms and schedule, revitalization becomes part of daily life. In a guided conversation like this one, the learner takes a part in the dialogue and reads it aloud into the microphone.",
     link: "/signature-collections/ina-based-education-scaling-indigenous-language-revival/#2%EF%B8%8F%E2%83%A3-digital-and-hybrid-learning-to-connect-remote-communities",
   },
   {
