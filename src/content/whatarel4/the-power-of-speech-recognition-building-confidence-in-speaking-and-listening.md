@@ -3,10 +3,10 @@ title: "The Power of Speech Recognition: Building Confidence in Speaking and Lis
 description: "Discover how speech recognition technology builds confidence in speaking and listening, creating a safe space for language learners to practice without fear of mistakes."
 pubDate: 2024-10-30
 updatedDate: 2024-10-30
-heroImage: "/images/whatarel4/father_daughter_chatting.webp"
-heroImageAlt: "Man and young girl sitting apart on a white ledge, talking"
-cardImage: "/images/whatarel4/father_daughter_chatting.webp"
-cardImageAlt: "Man and young girl sitting apart on a white ledge, talking"
+heroImage: "/images/whatarel4/speech_recognition.webp"
+heroImageAlt: "Languages 4 speech recognition activity: a character says akhtsì:'a and the learner records their own voice"
+cardImage: "/images/whatarel4/speech_recognition.webp"
+cardImageAlt: "Languages 4 speech recognition activity: a character says akhtsì:'a and the learner records their own voice"
 author: "Tim O'Hagan"
 tags:
   - "'Aina-based Education'"
@@ -20,8 +20,8 @@ tags:
   - "Ecological Knowledge"
   - "Languages Revitalization"
 galleryImages:
-  - src: "/images/whatarel4/father_daughter_chatting.webp"
-    alt: "Man and young girl sitting apart on a white ledge, talking"
+  - src: "/images/whatarel4/speech_recognition.webp"
+    alt: "Languages 4 speech recognition activity: a character says akhtsì:'a and the learner records their own voice"
   - src: "/images/whatarel4/mother_daughter_800x500.webp"
     alt: "Woman and young girl doing schoolwork together at a table"
   - src: "/images/whatarel4/karate_duo800x500.webp"

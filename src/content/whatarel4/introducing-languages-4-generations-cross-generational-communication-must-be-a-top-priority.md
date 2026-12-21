@@ -3,10 +3,10 @@ title: "Introducing Languages 4 Generations™ | Cross-generational Communicatio
 description: "Languages 4 Generations™, fostering intergenerational learning and storytelling to revitalize and preserve Indigenous languages for future generations."
 pubDate: 2023-05-08
 updatedDate: 2023-05-08
-heroImage: "/images/whatarel4/grandpa_grandson1200.webp"
-heroImageAlt: "Grandfather and young boy reading a book together by lamplight"
-cardImage: "/images/whatarel4/grandpa_grandson1200.webp"
-cardImageAlt: "Grandfather and young boy reading a book together by lamplight"
+heroImage: "/images/platform/03-storytelling.webp"
+heroImageAlt: "Languages 4 story lesson: a painted bison beside the text of The Buffalo's Hump and its quiz questions"
+cardImage: "/images/platform/03-storytelling.webp"
+cardImageAlt: "Languages 4 story lesson: a painted bison beside the text of The Buffalo's Hump and its quiz questions"
 author: "Tim O'Hagan"
 tags:
   - "Cross-Generational Learning"
@@ -22,7 +22,7 @@ tags:
   - "Indigenous Representation"
 ---
 
-![Grandfather and young boy reading a book together by lamplight](/images/whatarel4/grandpa_grandson1200.webp)
+![Languages 4 story lesson: a painted bison beside the text of The Buffalo's Hump and its quiz questions](/images/platform/03-storytelling.webp)
 
 ## Discrete yet harmonized curriculum for kids and adults:
 
