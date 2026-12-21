@@ -57,7 +57,7 @@ Many Indigenous language programs receive support from federal and tribal govern
 - **Indigenous Languages Component (Canadian Heritage Fund)** – Funds projects that promote Indigenous language learning.
 - **First Nations Language Revitalization Projects (Assembly of First Nations)** – Funds language revitalization projects through the Administration for Native Americans (ANA).
 
-**🌱 How to Access These Funds:**
+**How to Access These Funds:**
 
 • Collaborate with tribal councils, grant writers, and educators to identify the best opportunities.
 
@@ -77,7 +77,7 @@ Many foundations actively support Indigenous language and cultural revitalizatio
 - **The W.K. Kellogg Foundation** – Funds early childhood education and intergenerational language programs.
 - **Native American Rights Fund (NARF)** – Provides financial and legal support for language rights initiatives.
 
-**🌱 How to Secure Philanthropic Funding:**
+**How to Secure Philanthropic Funding:**
 
 • Research foundations that align with language, Education, and cultural preservation.
 
@@ -95,7 +95,7 @@ The role of communities in establishing sustainable funding models for language 
 - **Subscription-Based Online Learning Programs** – Some Indigenous language programs generate revenue through monthly online course membership.
 - **Tribal and Regional Tax Allocation** – Some tribes allocate casino, tourism, or land-use revenue to fund language and education programs.
 
-**🌱 How to Develop Community-Based Funding Models:**
+**How to Develop Community-Based Funding Models:**
 
 • Start with small, locally-driven projects that engage community members.
 
@@ -123,7 +123,7 @@ Beyond funding, successful <span lang="haw">ʻĀina</span>-Based Education initi
 - Train educators and community members on technology-enhanced language learning.
 - Work with companies and institutions to adapt and customize technology, led by cultural and land-based menthods.
 
-**🌱 How to Access These Funds:**
+**How to Access These Funds:**
 
 • Collaborate with tribal councils, grant writers, and educators to identify the best opportunities.
 
@@ -137,7 +137,7 @@ Beyond funding, successful <span lang="haw">ʻĀina</span>-Based Education initi
 - **Local Tribal Colleges and University Partnerships** – Collaborate with local collages and Universities to build and strengthen Indigenous language teacher programs.
 - **Native American Rights Fund (NARF)** – Provides financial and legal support for language rights initiatives.
 
-**🌱 How to Develop Strong Educators:**
+**How to Develop Strong Educators:**
 
 • Offer language immersion training for teachers to ensure fluency and confidence.
 

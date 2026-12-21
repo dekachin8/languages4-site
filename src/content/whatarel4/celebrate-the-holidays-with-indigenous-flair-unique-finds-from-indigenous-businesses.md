@@ -59,7 +59,7 @@ galleryImages:
 ![Beautiful Painted Card of Hummingbird from Mackenzie Brown](/images/whatarel4/Cards1.webp)
 
 ##   
-🌿 🎨 Kamamak (Mackenzie Brown Art): A Tapestry of Indigenous Art and Culture
+Kamamak (Mackenzie Brown Art): A Tapestry of Indigenous Art and Culture
 
   
 
@@ -82,7 +82,7 @@ galleryImages:
 ![Beaded bracelets and a Beads x Beans sticker with a bison skull design](/images/whatarel4/beadsandbeans.webp)  
 
 ##   
-💎 Beads and Beans (Lakota Bead Maker): Beadwork with a Heart
+Beads and Beans (Lakota Bead Maker): Beadwork with a Heart
 
   
 
