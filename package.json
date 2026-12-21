@@ -17,7 +17,8 @@
     "format:check": "prettier --check .",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
-    "test:redirects": "playwright test"
+    "test:redirects": "playwright test",
+    "slop-check": "node scripts/slop-check.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.14",
