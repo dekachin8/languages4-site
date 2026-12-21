@@ -55,7 +55,7 @@ Many Indigenous language programs receive support from federal and tribal govern
 
 - **First Nations and Inuit Cultural Education Centers Program** – Supports Indigenous-led Education and cultural preservation.
 - **Indigenous Languages Component (Canadian Heritage Fund)** – Funds projects that promote Indigenous language learning.
-- **First Nations Language Revitalization Projects (Assembly of First Nations)** – Funds language revitalization projects through the Administration for Native Americans (ANA).
+- **First Nations Language Revitalization Projects (Assembly of First Nations)** – Funds language revitalization projects.
 
 **How to Access These Funds:**
 
