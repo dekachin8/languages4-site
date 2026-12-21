@@ -65,7 +65,7 @@ const {
   dateLabel = '',
 } = Astro.props;
 
-const { Content } = await post.render();
+const { Content, headings } = await post.render();
 
 const formattedDate = new Intl.DateTimeFormat('en-US', {
   year: 'numeric',
@@ -209,7 +209,7 @@ const formattedDate = new Intl.DateTimeFormat('en-US', {
       <!-- Sidebar (1 column) -->
       <div class="hidden lg:block lg:col-span-1 space-y-8">
         <div class="sticky top-8">
-          <TableOfContents content={post.body} />
+          <TableOfContents headings={headings} />
         </div>
 
         <Sidebar
