@@ -7,7 +7,8 @@ import { readdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const RAW_BLOCK = /<(script|style|pre|textarea)\b[^>]*>[\s\S]*?<\/\1\s*>/gi;
+// Raw-text blocks, plus every start tag so a "<!--" inside an attribute value is never touched.
+const RAW_BLOCK = /<(script|style|pre|textarea)(?=[\s>])[^>]*>[\s\S]*?<\/\1\s*>|<[a-zA-Z][^<>]*>/gi;
 const COMMENT = /<!--(?!\[if)[\s\S]*?-->/g;
 
 export function stripComments(html) {
