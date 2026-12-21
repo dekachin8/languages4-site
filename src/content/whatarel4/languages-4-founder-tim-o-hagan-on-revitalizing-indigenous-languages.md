@@ -11,7 +11,7 @@ tags:
   - "Heritage"
   - "Indigenous"
   - "Native American"
-  - "Indigenous Langauges"
+  - "Indigenous Languages"
   - "Language Preservation"
   - "Languages 4 Generations"
   - "Instruction"

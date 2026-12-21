@@ -12,7 +12,7 @@ tags:
   - "Language Keepers"
   - "Elders"
   - "Native American"
-  - "Indigenous Langauges"
+  - "Indigenous Languages"
   - "Language Preservation"
   - "Languages 4 Generations"
   - "Linguistic"

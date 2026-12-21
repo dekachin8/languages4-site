@@ -12,7 +12,7 @@ tags:
   - "Speech Recognition"
   - "Language Reclamation"
   - "grammar and structure"
-  - "Indigenous Langauges"
+  - "Indigenous Languages"
   - "real-world context"
   - "accent reduction"
   - "confident communication"

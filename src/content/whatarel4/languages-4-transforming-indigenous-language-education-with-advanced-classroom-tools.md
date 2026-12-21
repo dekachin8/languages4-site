@@ -12,7 +12,7 @@ tags:
   - "Heritage"
   - "Indigenous"
   - "Native American"
-  - "Indigenous Langauges"
+  - "Indigenous Languages"
   - "Language Preservation"
   - "Classroom Management"
   - "Skill Mapping"

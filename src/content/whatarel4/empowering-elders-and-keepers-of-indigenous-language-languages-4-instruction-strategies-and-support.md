@@ -11,7 +11,7 @@ tags:
   - "Heritage"
   - "Language Keeper"
   - "Native American"
-  - "Indigenous Langauges"
+  - "Indigenous Languages"
   - "Language Preservation"
   - "Languages 4 Generations"
   - "Advanced Speech Recognition"

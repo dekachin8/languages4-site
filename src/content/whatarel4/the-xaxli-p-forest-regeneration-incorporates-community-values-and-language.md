@@ -12,7 +12,7 @@ tags:
   - "Xaxli'p forest management"
   - "Language Reclamation"
   - "St'át'imc Nation"
-  - "Indigenous Langauges"
+  - "Indigenous Languages"
   - "Language Preservation"
   - "traditional forest practices"
   - "Indigenous ecological knowledge"

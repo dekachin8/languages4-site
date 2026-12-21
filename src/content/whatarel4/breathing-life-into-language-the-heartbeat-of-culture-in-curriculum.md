@@ -12,7 +12,7 @@ tags:
   - "community engagement"
   - "cultural curriculum"
   - "Native American"
-  - "Indigenous Langauges"
+  - "Indigenous Languages"
   - "Language Preservation"
   - "augmented reality"
   - "Skill Mapping"

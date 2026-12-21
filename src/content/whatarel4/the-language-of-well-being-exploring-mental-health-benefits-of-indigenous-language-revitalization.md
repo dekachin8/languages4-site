@@ -12,7 +12,7 @@ tags:
   - "storytelling healing"
   - "mental health benefits"
   - "Native American"
-  - "Indigenous Langauges"
+  - "Indigenous Languages"
   - "Language Preservation"
   - "augmented reality"
   - "community well-being"

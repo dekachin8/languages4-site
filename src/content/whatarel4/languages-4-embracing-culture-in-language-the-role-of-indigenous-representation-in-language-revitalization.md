@@ -12,7 +12,7 @@ tags:
   - "Language Keepers"
   - "History"
   - "Native American"
-  - "Indigenous Langauges"
+  - "Indigenous Languages"
   - "Language Preservation"
   - "Languages 4 Generations"
   - "Cultural Identity"

@@ -12,7 +12,7 @@ tags:
   - "Speech Recognition"
   - "Language Reclamation"
   - "language learning tools"
-  - "Indigenous Langauges"
+  - "Indigenous Languages"
   - "Language Preservation"
   - "accent reduction"
   - "confident communication"

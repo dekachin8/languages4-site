@@ -12,7 +12,7 @@ tags:
   - "Heritage"
   - "Indigenous"
   - "Native American"
-  - "Langauge Sovereignty"
+  - "Language Sovereignty"
   - "Trustworthiness"
   - "Languages 4 Generations"
   - "Innovation"

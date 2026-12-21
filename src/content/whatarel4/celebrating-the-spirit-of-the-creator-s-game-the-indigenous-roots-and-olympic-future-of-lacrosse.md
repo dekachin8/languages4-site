@@ -12,7 +12,7 @@ tags:
   - "Lacrosse Olympics 2028"
   - "Indigenous origins of lacrosse"
   - "Native American"
-  - "Indigenous Langauges"
+  - "Indigenous Languages"
   - "Language Preservation"
   - "Haudenosaunee lacrosse tradition"
   - "community well-being"

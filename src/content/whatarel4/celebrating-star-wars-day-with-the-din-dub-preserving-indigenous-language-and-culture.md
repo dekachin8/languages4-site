@@ -12,7 +12,7 @@ tags:
   - "Star Wars Day"
   - "Language Reclamation"
   - "Native American"
-  - "Indigenous Langauges"
+  - "Indigenous Languages"
   - "Language Preservation"
   - "Languages 4 Generations"
   - "Navajo Nation"

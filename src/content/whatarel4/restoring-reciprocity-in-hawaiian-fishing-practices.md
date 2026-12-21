@@ -12,7 +12,7 @@ tags:
   - "Indigenous Hawaii"
   - "Language Reclamation"
   - "Native American"
-  - "Indigenous Langauges"
+  - "Indigenous Languages"
   - "Language Preservation"
   - "sustainable fishing"
   - "Hawaii"
