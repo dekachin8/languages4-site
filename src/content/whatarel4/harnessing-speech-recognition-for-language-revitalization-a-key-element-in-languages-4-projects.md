@@ -25,7 +25,7 @@ galleryImages:
     alt: "Girl practicing a word while a woman watches"
   - src: "/images/whatarel4/smash_education.webp"
     alt: "SMASH Education web page: Immersing people in the beautiful world of languages, beside four team members"
-  - src: "/images/whatarel4/Pitch_Line_etc1.webp"
+  - src: "/images/whatarel4/Pitch_Line_etc.webp"
     alt: "Image of the pronunciation feedback with pitch and intonation"
 ---
 
@@ -69,7 +69,7 @@ We utilize speech recognition technology across various activities, each designe
 -   **Interview (Team Work):** A more free-form activity where learners respond to conversation prompts in a team setting. Where available, feedback is provided through speech recognition and live human scoring to simulate real-world conversational dynamics. The Interview activity first uses speech recognition to help the students prove success before engaging other students to collaborate in an interview asynchronously.
   
 
-![Image of the pronunciation feedback with pitch and intonation](/images/whatarel4/Pitch_Line_etc1.webp)
+![Image of the pronunciation feedback with pitch and intonation](/images/whatarel4/Pitch_Line_etc.webp)
 
 ## Technological Impact: Evidence of Effectiveness
 

@@ -25,7 +25,7 @@ galleryImages:
     alt: "Haipažaža Pȟežuta soaps and body products on a plate in front of holiday lights"
   - src: "/images/whatarel4/haipazaza_header_frame.webp"
     alt: "Haipažaža Pȟežuta soaps and body products on a plate in front of holiday lights"
-  - src: "/images/whatarel4/cards1.webp"
+  - src: "/images/whatarel4/Cards1.webp"
     alt: "Beautiful Painted Card of Hummingbird from Mackenzie Brown"
   - src: "/images/whatarel4/beadsandbeans.webp"
     alt: "Beaded bracelets and a Beads x Beans sticker with a bison skull design"
@@ -35,7 +35,7 @@ galleryImages:
 
 ![Haipažaža Pȟežuta soaps and body products on a plate in front of holiday lights](/images/whatarel4/haipazaza_header_frame.webp)
 
-## 🌿 <span lang="lkt">Haipažaža Pȟežuta</span>: Nature's Bounty, Lakota Style
+## <span lang="lkt">Haipažaža Pȟežuta</span>: Nature's Bounty, Lakota Style
 
   
 
@@ -56,7 +56,7 @@ galleryImages:
 
   
   
-![Beautiful Painted Card of Hummingbird from Mackenzie Brown](/images/whatarel4/cards1.webp)
+![Beautiful Painted Card of Hummingbird from Mackenzie Brown](/images/whatarel4/Cards1.webp)
 
 ##   
 🌿 🎨 Kamamak (Mackenzie Brown Art): A Tapestry of Indigenous Art and Culture
