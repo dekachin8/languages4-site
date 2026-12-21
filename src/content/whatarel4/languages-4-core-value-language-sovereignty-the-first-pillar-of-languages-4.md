@@ -5,8 +5,8 @@ pubDate: 2023-06-15
 updatedDate: 2023-06-15
 heroImage: "/images/whatarel4/coreValues.gif"
 heroImageAlt: "Word cloud of business terms around the words core values"
-cardImage: "/images/whatarel4/coreValues.gif"
-cardImageAlt: "Word cloud of business terms around the words core values"
+cardImage: "/images/whatarel4/Laptop_Mobile_Mohawk_1000.webp"
+cardImageAlt: "Languages 4 lesson open on a laptop and a phone, with two cartoon characters by a lake"
 author: "Tim O'Hagan"
 tags:
   - "Trademark"
