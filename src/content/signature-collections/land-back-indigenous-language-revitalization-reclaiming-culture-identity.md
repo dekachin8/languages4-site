@@ -48,7 +48,7 @@ The Yellowhead Institute’s Red Paper lays out what Land Back means: reclaiming
 
 This also means dismantling the legal and political frameworks that enabled land theft in the first place—things like the Doctrine of Discovery (a colonial-era claim that Indigenous lands were “empty” and free for the taking), forced assimilation policies, and economic systems that put profit over people.
 
-**Put simply,**Land Back challenges the structures that allowed Indigenous dispossession in the first place. It’s about respect, equity, and justice.
+**Put simply,** Land Back challenges the structures that allowed Indigenous dispossession in the first place. It’s about respect, equity, and justice.
 
 ## How Unequal Is Land Ownership? A Reality Check 
 

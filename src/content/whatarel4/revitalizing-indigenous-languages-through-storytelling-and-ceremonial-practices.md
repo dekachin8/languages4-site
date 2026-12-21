@@ -60,13 +60,13 @@ Traditional narratives and rituals significantly strengthen community identity a
 Languages 4™ addresses the challenges of preserving these traditions through innovative educational frameworks that integrate cultural identity and heritage into language instruction, For instance:
 
 -   **Imagery and Iconography:** Visual learning materials are imbued with cultural symbols and imagery that reflect the community's heritage, making the language learning experience visually rich and culturally grounded.
--   **Storytelling:**Traditional stories are woven into lesson plans to ensure that language learning is simultaneously an act of cultural transmission.
+-   **Storytelling:** Traditional stories are woven into lesson plans to ensure that language learning is simultaneously an act of cultural transmission.
   
 
 ## Multi-Generational Curriculum (Languages 4 Generations)
 
 -   **Inclusive Learning:** Designed to cater to learners from various age groups, ensuring that families can learn together, strengthening ties within the community and across generations.
--   **Community Involvement:**Community members create and deliver the curriculum, ensuring that the educational content is authentic and respectful of the community's linguistic and cultural nuances.
+-   **Community Involvement:** Community members create and deliver the curriculum, ensuring that the educational content is authentic and respectful of the community's linguistic and cultural nuances.
   
 
 ## Adaptive Learning Methods
