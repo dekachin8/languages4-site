@@ -42,7 +42,7 @@ Suppose we are to replicate and scale this success for other Indigenous language
 
 ![Colorful globe on a desk in front of a world map](/images/signature-collections/global_languages1200.webp)
 
-## 🌿 <span lang="haw">ʻĀina</span>-Based Education is Built for Scalability
+## <span lang="haw">ʻĀina</span>-Based Education is Built for Scalability
 
 Scalability doesn't just mean expansion—it means ensuring long-term sustainability while adapting to different communities' needs.
 
@@ -58,17 +58,17 @@ Here's how <span lang="haw">ʻĀina</span>-Based Education is a scalable model f
 
 This combination of flexibility, cultural alignment, and real-world application makes <span lang="haw">ʻĀina</span>-Based Education one of the most promising large-scale models for Indigenous language revival.
 
-## 📍 How <span lang="haw">ʻĀina</span>-Based Education Can Be Scaled Across Different Communities
+## How <span lang="haw">ʻĀina</span>-Based Education Can Be Scaled Across Different Communities
 
 Scaling doesn't mean copying and pasting a single approach across different cultures. Instead, it means identifying key principles that communities can adapt to fit their unique languages, environments, and traditions.
 
-## 1️⃣ Community-Led Language and Land Programs
+## 1. Community-Led Language and Land Programs
 
 Language revitalization works best when it is community-driven. Rather than relying solely on formal schooling, a scalable model must empower tribal leaders, educators, and families to integrate language into their daily lives and cultural practices.
 
 ✅ Example: In <span lang="haw">Hawaiʻi</span>, community members organize land-based language camps where students live and breathe Hawaiian while learning traditional agriculture, navigation, and sustainability.
 
-🌱 How to Scale It:
+How to Scale It:
 
 - Establish land-based immersion programs in different Indigenous communities.
 - Train local educators and knowledge keepers to lead these programs.
@@ -76,7 +76,7 @@ Language revitalization works best when it is community-driven. Rather than rely
 
 ![Smiling woman in a striped sweater working on a laptop](/images/signature-collections/indigenous_language_learner_computer.webp)
 
-## 2️⃣ Digital and Hybrid Learning to Connect Remote Communities
+## 2. Digital and Hybrid Learning to Connect Remote Communities
 
 Not all Indigenous learners live in close-knit, land-based communities. Many are urban, displaced, or geographically spread out, making in-person immersion difficult.
 
@@ -84,38 +84,38 @@ Not all Indigenous learners live in close-knit, land-based communities. Many are
 
 ✅ Example: The Wahta Mohawk Community and Languages 4 collaborated to develop a digital language curriculum that integrates augmented reality, representation, culture and storytelling​. Learners—whether local or distant—can access cross-platform lessons and engage with the Mohawk language.
 
-🌱 How to Scale It:
+How to Scale It:
 
 - Develop cross-platform educational tools that blend land-based learning with digital access (e.g., augmented reality, mobile language apps, video storytelling).
 - Use virtual mentorship programs where elders can remotely teach language and traditional knowledge.
 - Provide community funding for travel and in-person language camps to reconnect urban Indigenous people with their ancestral lands.
 
-## 3️⃣ Economic Integration: Language and Land as Sustainable Livelihoods
+## 3. Economic Integration: Language and Land as Sustainable Livelihoods
 
 Indigenous language revitalization must be tied to economic sustainability for it to be sustainable. Communities need opportunities to use their language in work, business, and daily transactions—not just in schools.
 
 ✅ Example: The Mohawk community in Akwesasne integrates language into agriculture and tourism-based businesses, ensuring that the language is used in markets, signage, and community life.
 
-🌱 How to Scale It:
+How to Scale It:
 
 - Develop language-based farming, fishing, and tourism initiatives incorporating Indigenous language fluency into daily work.
 - Create policy incentives that encourage Indigenous businesses to operate in their languages.
 - Train young entrepreneurs to use their ancestral language in modern industries.
 
-## 🌍 Success Stories: Scaling Indigenous Language Learning Through Land-Based Models
+## Success Stories: Scaling Indigenous Language Learning Through Land-Based Models
 
-🌾 Ojibwe Language & Wild Rice Harvesting (U.S. & Canada)
+Ojibwe Language & Wild Rice Harvesting (U.S. & Canada)
 
 - Wild rice (<span lang="oj">manoomin</span>) is central to Ojibwe identity, history, and language.
 - Language programs now include harvesting and cooking <span lang="oj">manoomin</span> while using Ojibwe terms.
 - Students learn by paddling canoes, drying rice, and preparing meals while immersed in the language.
 
-🦌 <span lang="iu">Inuit</span> Hunting & Language Programs (Canada & Greenland)
+<span lang="iu">Inuit</span> Hunting & Language Programs (Canada & Greenland)
 
 - <span lang="iu">Inuit</span> communities teach hunting, fishing, and survival skills in <span lang="iu">Inuktitut</span>, preserving cultural and ecological knowledge.
 - Youth participate in language-based survival expeditions, strengthening language fluency and self-sufficiency.
 
-🔥 Lakota Star Knowledge & Land-Based Learning (South Dakota, U.S.)
+Lakota Star Knowledge & Land-Based Learning (South Dakota, U.S.)
 
 - Lakota students learn astronomy, weather patterns, and navigation using traditional star knowledge.
 - Classes are taught entirely in Lakota, connecting language with land and sky.
@@ -124,7 +124,7 @@ These models show that scaling land-based Education is not just possible—it is
 
 ![Man in fur clothing walking through deep snow carrying a spear](/images/signature-collections/inuit_hunter1200.webp)
 
-## 🚀 The Future of Indigenous Language Revitalization is Scalable
+## The Future of Indigenous Language Revitalization is Scalable
 
 <span lang="haw">ʻĀina</span>-Based Education is not just a method—it's a movement. A movement that recognizes that land, language, and identity are inseparable and that learning must happen outside of classrooms and in the places where language truly lives.
 
@@ -136,9 +136,9 @@ These models show that scaling land-based Education is not just possible—it is
 
 The future of Indigenous language learning is not one-size-fits-all—it is place-based, community-driven, and adaptable.
 
-## 🚀 Want to learn more? Stay tuned for our next article:
+## Want to learn more? Stay tuned for our next article:
 
-## (Coming Soon)🔜 "Funding and Resources for <span lang="haw">ʻĀina</span>-Based Language Programs"
+## (Coming Soon) "Funding and Resources for <span lang="haw">ʻĀina</span>-Based Language Programs"
 
 ---
 

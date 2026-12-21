@@ -23,11 +23,7 @@ tags:
 galleryImages:
   - src: "/images/whatarel4/High-Tech-Teacher.webp"
     alt: "Woman in a VR headset reaching toward floating holographic screens"
-  - src: "/images/whatarel4/CM_Tools_Lesson_Tailoring.webp"
-    alt: "Learning Path Tailoring"
-  - src: "/images/whatarel4/CM_Tools_Student_grades_tracking.webp"
-    alt: "Languages 4 Student Command Center"
-  - src: "/images/whatarel4/Laptop+Mobile+Mohawk+1000.webp"
+  - src: "/images/whatarel4/Laptop_Mobile_Mohawk_1000.webp"
     alt: "Mutli-Platform Computer and Mobile Device"
 ---
 
@@ -44,8 +40,6 @@ With Languages 4™, tracking student progress in language acquisition becomes i
 
   
 
-![Learning Path Tailoring](/images/whatarel4/CM_Tools_Lesson_Tailoring.webp)
-
   
 The platform takes the complexity out of lesson planning. Teachers save valuable time with access to culturally relevant, ready-to-use lesson plans, allowing them to focus more on direct student engagement, as Stephanie S. from College Saint Bernard highlights.
 
@@ -59,8 +53,6 @@ Effective communication is at the heart of language learning. Languages 4™ int
 ## Streamlined Classroom Command Center
 
   
-
-![Languages 4 Student Command Center](/images/whatarel4/CM_Tools_Student_grades_tracking.webp)
 
   
 Managing an Indigenous language class is made easier with the Classroom Command Center. This feature simplifies the organization and dynamics of language teaching, helping educators focus on delivering rich, immersive language experiences.
@@ -83,7 +75,7 @@ Educators like Cynthia G. from Seminaire Saint-Francois and Andrea B. from Colle
 
 Languages 4™ is more than a tool; it's a partner in the mission of preserving and revitalizing Indigenous languages. We invite reach out to us explore how our platform can support your language teaching goals. [\[Join the Conversation 📩 Subscribe to our Newsletter \]](https://lp.constantcontactpages.com/su/mXGZMZK) and take a step towards sustaining the rich heritage of Indigenous languages.
 
-![Mutli-Platform Computer and Mobile Device](/images/whatarel4/Laptop+Mobile+Mohawk+1000.webp)
+![Mutli-Platform Computer and Mobile Device](/images/whatarel4/Laptop_Mobile_Mohawk_1000.webp)
 
   
 

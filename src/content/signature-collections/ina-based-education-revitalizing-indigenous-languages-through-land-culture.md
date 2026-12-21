@@ -42,7 +42,7 @@ For language to thrive, it must exist in the land where it was born. This is why
 
 ![Row of carved and painted wooden paddles](/images/signature-collections/hawaiian_canoe_paddles1200.webp)
 
-## 🌿 Learning Through <span lang="haw">ʻĀina</span>: The Power of Place-Based Education
+## Learning Through <span lang="haw">ʻĀina</span>: The Power of Place-Based Education
 
 ## **Fluency Grows Stronger When Language is Lived, Not Just Learned**
 
@@ -100,7 +100,7 @@ Language is deeply rooted in place, and Indigenous place names hold environmenta
 
 • Environmental knowledge is restored, ensuring sustainability practices continue.
 
-## 🌎 A Model for Indigenous Language Reclamation Worldwide
+## A Model for Indigenous Language Reclamation Worldwide
 
 <span lang="haw">ʻĀina</span>-Based Education is more than just an approach—it’s a movement that can be adapted to Indigenous language revitalization efforts across the globe.
 
@@ -112,7 +112,7 @@ Other Indigenous communities are already embracing land-based learning as a powe
 
 **The message is clear—when land and language are reunited, language flourishes.**
 
-## 🌟 The Future of Indigenous Language Learning is Rooted in the Land
+## The Future of Indigenous Language Learning is Rooted in the Land
 
 Hawaiian language revitalization proves that Indigenous languages can be saved. But true revitalization doesn’t just happen in classrooms—it happens on the land, in the homes, and through the voices of generations.
 
@@ -122,7 +122,7 @@ Hawaiian language revitalization proves that Indigenous languages can be saved. 
 - ✅ It creates immersive fluency opportunities beyond the classroom.
 - ✅ It ensures that cultural and ecological knowledge are passed down alongside language.
 
-## 🚀 Want to learn more? Click below for Part 3:
+## Want to learn more? Click below for Part 3:
 
 ## [(Part 3) "<span lang="haw">ʻĀina</span>-Based Education as a Scalable Model for Language Revitalization"](https://languages4.com/collections/l4_signature_3.5.25_scalable_aina.php)
 

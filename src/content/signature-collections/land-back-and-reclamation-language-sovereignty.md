@@ -109,7 +109,7 @@ Language sovereignty is not just about preserving words—it's about ensuring th
 
 Language is more than words. It is identity, land, and power. And Indigenous nations are reclaiming all three.
 
-## 📚 References
+## References
 
 1.  **United Nations**  
     _Indigenous Languages – Vitality, Endangerment, and Revitalization._  

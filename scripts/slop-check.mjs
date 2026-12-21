@@ -10,9 +10,12 @@
 //   3. Emoji inside headings (h1-h6).
 //   4. Whether the brand fonts named in DESIGN_SYSTEM.md are applied in the
 //      built CSS, and whether anything loads them.
+//   5. Broken local image paths: every <img src>, srcset and CSS url() in
+//      dist/ that does not resolve to a file in dist/ (case-sensitive, as on
+//      Netlify's Linux servers).
 import { readdir, readFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
-import { join, relative, extname } from "node:path";
+import { join, relative, extname, dirname, posix } from "node:path";
 import { spawnSync } from "node:child_process";
 
 const ROOT = process.cwd();
@@ -139,6 +142,48 @@ async function checkFonts(files, htmlByFile) {
   }
 }
 
+const URL_IN_CSS = /url\(\s*(?:"([^"]*)"|'([^']*)'|([^)'"]*))\s*\)/gi;
+
+async function checkBrokenImages(files, htmlByFile) {
+  const present = new Set(files.map((f) => "/" + relative(DIST, f).split("\\").join("/")));
+  const broken = new Map(); // ref -> Set of pages that use it
+  const check = (raw, fromFile, imagesOnly = false) => {
+    const ref = (raw || "").trim().replace(/&amp;/g, "&");
+    if (!ref || /^(?:[a-z][a-z0-9+.-]*:|\/\/|#)/i.test(ref)) return; // external, data:, protocol-relative
+    let path = ref.split(/[?#]/)[0];
+    if (imagesOnly && !IMAGE_EXT.has(extname(path).toLowerCase())) return;
+    try { path = decodeURI(path); } catch { /* keep raw */ }
+    const base = "/" + relative(DIST, dirname(fromFile)).split("\\").join("/");
+    const abs = path.startsWith("/") ? posix.normalize(path) : posix.normalize(posix.join(base, path));
+    if (present.has(abs) || present.has(posix.join(abs, "index.html"))) return;
+    if (!broken.has(ref)) broken.set(ref, new Set());
+    broken.get(ref).add(rel(fromFile));
+  };
+  const attr = (tag, name) => {
+    const m = tag.match(new RegExp(`\\s${name}\\s*=\\s*(?:"([^"]*)"|'([^']*)')`, "i"));
+    return m ? (m[1] ?? m[2]) : null;
+  };
+  for (const [f, html] of htmlByFile) {
+    for (const [tag] of html.matchAll(/<(?:img|source)\b[^>]*>/gi)) {
+      const src = attr(tag, "src");
+      if (src !== null) check(src, f);
+      const srcset = attr(tag, "srcset");
+      if (srcset) for (const part of srcset.split(/,\s+/)) check(part.trim().split(/\s+/)[0], f);
+    }
+    for (const m of html.matchAll(URL_IN_CSS)) check(m[1] ?? m[2] ?? m[3], f, true);
+  }
+  for (const f of files.filter((x) => x.endsWith(".css"))) {
+    const css = await readFile(f, "utf8");
+    for (const m of css.matchAll(URL_IN_CSS)) check(m[1] ?? m[2] ?? m[3], f, true);
+  }
+  const total = [...broken.values()].reduce((n, s) => n + s.size, 0);
+  line(`5. Broken local image paths: ${broken.size} (${total} page references)`);
+  for (const [ref, pages] of [...broken].sort()) {
+    const list = [...pages].sort();
+    line(`     - ${ref}  <- ${list.slice(0, 3).join(", ")}${list.length > 3 ? ` (+${list.length - 3} more)` : ""}`);
+  }
+}
+
 async function main() {
   line("slop-check (report only; never blocks the build)");
   line("");
@@ -156,6 +201,8 @@ async function main() {
   checkHeadingEmoji(htmlByFile);
   line("");
   await checkFonts(files, htmlByFile);
+  line("");
+  await checkBrokenImages(files, htmlByFile);
 }
 
 main().catch((err) => {

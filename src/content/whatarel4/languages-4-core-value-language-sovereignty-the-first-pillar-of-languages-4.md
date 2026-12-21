@@ -22,7 +22,7 @@ tags:
   - "Tribal Soveriegnty"
 ---
 
-![Languages 4 Core Values Word Cloud](/images/whatarel4/CoreValues.gif)
+![Languages 4 Core Values Word Cloud](/images/whatarel4/coreValues.gif)
 
 The semantics and context for this discussion must be clearly defined. Simply put, language sovereignty is the right of Indigenous peoples to control and manage their ancestral languages and to determine how their language is used, preserved, and revitalized. Historically and tragically, this has not been the case. The terms of ownership, proprietary, and scholarship have been used as weapons against indigenous communities by governments, religious organizations, and even “support” foundations. These efforts have had devastating consequences.
 
