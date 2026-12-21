@@ -160,7 +160,7 @@ This is the final article in the series, but the conversation must continue. The
 
 Let’s keep talking, sharing, and pushing for real change. 🚀
 
-## 📚 References
+## References
 
 1.  **National Congress of American Indians.**  
     "Tribal Nations and the United States: An Introduction."  

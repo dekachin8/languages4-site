@@ -36,7 +36,7 @@ Yet, true revitalization means ensuring the language thrives beyond the classroo
 
 ![Grid of painted tiles showing palm trees, fruit and dancing figures](/images/signature-collections/vintage_hawaiian_art_share.webp)
 
-## 🌿 Three Things We Love About <span lang="haw">ʻĀina</span>-Based Education
+## Three Things We Love About <span lang="haw">ʻĀina</span>-Based Education
 
 ## **\-1- Language Comes to Life Through Hands-On Learning.**
 
@@ -94,7 +94,7 @@ A single Hawaiian word can carry centuries of history, genealogy, and environmen
 
 • Students gain a stronger sense of belonging—to their land, their ancestors, and their future.
 
-## ✨ A Model for Indigenous Language Revitalization Worldwide
+## A Model for Indigenous Language Revitalization Worldwide
 
 Hawaiian language revitalization is a global inspiration. It has proven that even languages once thought to be on the brink of extinction can thrive again.
 
@@ -108,9 +108,9 @@ That is why <span lang="haw">ʻĀina</span>-Based Education is not just a method
 - **✅ It connects generations,** ensuring knowledge is passed down.
 - **✅ It roots language in land,** reinforcing identity and ecological knowledge.
 
-## 🚀 Want to learn more? Stay tuned for our next article:
+## Want to learn more? Stay tuned for our next article:
 
-## (Coming Soon)🔜 "Land is Our Teacher: How <span lang="haw">ʻĀina</span>-Based Education Supports Indigenous Language Reclamation"
+## (Coming Soon) "Land is Our Teacher: How <span lang="haw">ʻĀina</span>-Based Education Supports Indigenous Language Reclamation"
 
 ---
 

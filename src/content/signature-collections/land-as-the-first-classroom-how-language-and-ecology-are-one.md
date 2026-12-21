@@ -129,7 +129,7 @@ When Indigenous people return to their lands, they return to their languages.
 
 **🚀 Next in the series: "Building the Future: Indigenous-Led Land Back Success Stories."**
 
-## 📚 References
+## References
 
 1.  **First Nations History**  
     _Land, Language, and Culture: Historical Contexts for Indigenous Reclamation._  

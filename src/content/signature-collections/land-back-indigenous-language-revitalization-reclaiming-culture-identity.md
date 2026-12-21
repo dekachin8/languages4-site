@@ -102,7 +102,7 @@ For Indigenous peoples, land is more than soil and trees—it’s language, cult
 
 ## Key Resources and Research on Land Back & Language Revitalization
 
-## 1️⃣Government Policies & Land Reclamation Reports
+## 1. Government Policies & Land Reclamation Reports
 
 - [📌 Yellowhead Institute Red Paper Report](https://redpaper.yellowheadinstitute.org/wp-content/uploads/2019/10/red-paper-report-final.pdf) – Analyzes land dispossession and Indigenous governance.
 - [📌 Congressional Research Report on Indigenous Land Rights](https://crsreports.congress.gov/product/pdf/R/R46647) – U.S. federal policies on land restitution.
@@ -110,7 +110,7 @@ For Indigenous peoples, land is more than soil and trees—it’s language, cult
 - [📌 Dawes Act - Wikipedia](https://en.wikipedia.org/wiki/Dawes_Act) – Overview of the U.S. policy that divided Indigenous lands and sold off "surplus" lands.
 - [📌 Indian Act - Wikipedia](https://en.wikipedia.org/wiki/Indian_Act) – Overview of the Canadian law governing Indigenous lands and sovereignty.
 
-## 2️⃣ Historical & Legal Analysis
+## 2. Historical & Legal Analysis
 
 - **Stuart, Paul.** “United States Indian Policy: From the Dawes Act to the American Indian Policy Review Commission.” Social Service Review, vol. 51, no. 3, 1977, pp. 451–63. JSTOR (📌 http://www.jstor.org/stable/30015511)
 - **Neville, Alan L., and Alyssa Kaye Anderson.** “The Diminishment of the Great Sioux Reservation: Treaties, Tricks, and Time.” Great Plains Quarterly, vol. 33, no. 4, 2013, pp. 237–51. JSTOR. (📌 http://www.jstor.org/stable/24467580)

@@ -24,17 +24,17 @@ tags:
 
 ![Teacher leaning over a table to help a group of adult students](/images/whatarel4/GroupEducation.webp)
 
-## 🔍 What Does Successful Communication Mean? 🔍
+## What Does Successful Communication Mean?
 
 It’s more than a list of words. It’s the art of expression, discourse, conveying ideas, and reciprocally understanding what’s being said. Languages 4™ reiterates that you don’t need to be letter-perfect; it's better to focus on clarity and confidence and to improve with appropriate proficiency. And L4 will help you get there! 
 
-## 🌐 A Proven Track Record: From Commonly Taught to Indigenous Languages 🌐
+## A Proven Track Record: From Commonly Taught to Indigenous Languages
 
 Anchored firmly in the reliable and time-tested platform of partner SMASH Education, the Languages 4 projects stand as a testament to our comprehensive methodology. Initially forged for the K-12 landscape, the platform was designed to immerse students in the nuances of major languages such as English, Spanish, and French. Over the years, its success has spanned classrooms across North America.
 
 Recognizing the urgent need for preserving and nurturing Indigenous languages, we adapted this set of tools. Adapting our core methodologies to Indigenous communities, languages like Mohawk now have an effective and scalable avenue for learning and preservation. With custom lesson plans, culturally relevant content, and tech-driven pedagogy, we’re not just teaching languages but supporting future generations.
 
-## 🔧 Marrying Tech Innovations with Cultural Insights 🔧
+## Marrying Tech Innovations with Cultural Insights
 
 Languages 4™ boasts advanced technological tools married with a reverence for cultural nuances. Whether it’s a documentary on local ceremonies or songs echoing communal traditions, we offer a multimedia-rich learning environment.
 
@@ -45,7 +45,7 @@ A standout feature? Advanced Speech Recognition technology that isn’t merely c
   
 Yet, our strength isn’t just in tech. Every lesson encapsulates cultural richness, immersing learners in a deeper understanding of the community’s heart and soul
 
-## 🎨 In Closing... 🎨
+## In Closing...
 
 Language paints the canvas of our past, colors our present, and sketches our future. Through Languages 4™, we’re preserving this vibrant artwork and adding more strokes of understanding and authenticity. Languages 4™ isn’t just a platform—a movement, a cause, a journey to a goal.
 
