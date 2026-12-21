@@ -64,7 +64,7 @@ Language thrives when elders, adults, and children learn together.
 
 - **🌺 A <span lang="haw">kupuna</span> teaches children the Hawaiian names for plants** as they walk through the forest.
 - **🌊 A grandfather and grandchild fish together** while speaking Hawaiian about ocean tides.
-- **🌱 A family gardens together,**reviving agricultural terms that were once nearly lost.
+- **🌱 A family gardens together,** reviving agricultural terms that were once nearly lost.
 
 **Why it works:**
 

@@ -50,10 +50,12 @@ The core of the communicative approach lies in its name: communication. Learners
 
 Languages 4™’s mission to revitalize and reclaim endangered languages isn’t merely a linguistic endeavor; it’s a cultural one. The platform recognizes that the heartbeats of these languages lie in the stories, traditions, and daily interactions of the Indigenous communities.
 
-**By leveraging the communicative approach, Languages 4™:**2.  **Empowers Authentic Communication:** The platform emphasizes real-world language use, encouraging learners to use the language as a tool for interaction, much as they would their native tongue.
-3.  **Ensures Cultural Relevance:** By placing equal emphasis on the linguistic and pragmatic aspects of language learning, Languages 4™ ensures that the cultural essence of the language isn’t lost in the learning process.
-4.  **Facilitates Active Learning:** With a focus on oral expression, role plays, simulations, and interactive activities, learners are constantly engaged, ensuring better retention and application.
-5.  **Embraces Modern Pedagogies:**While the communicative approach is rooted in time-tested principles, its implementation on the Languages 4™ platform seamlessly integrates modern teaching methods and technologies, making learning accessible and practical.
+**By leveraging the communicative approach, Languages 4™:**
+
+1.  **Empowers Authentic Communication:** The platform emphasizes real-world language use, encouraging learners to use the language as a tool for interaction, much as they would their native tongue.
+2.  **Ensures Cultural Relevance:** By placing equal emphasis on the linguistic and pragmatic aspects of language learning, Languages 4™ ensures that the cultural essence of the language isn’t lost in the learning process.
+3.  **Facilitates Active Learning:** With a focus on oral expression, role plays, simulations, and interactive activities, learners are constantly engaged, ensuring better retention and application.
+4.  **Embraces Modern Pedagogies:** While the communicative approach is rooted in time-tested principles, its implementation on the Languages 4™ platform seamlessly integrates modern teaching methods and technologies, making learning accessible and practical.
 
 ## Concluding Thoughts
 
