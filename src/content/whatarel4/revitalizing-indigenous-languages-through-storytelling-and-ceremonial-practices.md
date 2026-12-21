@@ -4,9 +4,9 @@ description: "This article explores how Indigenous storytelling and ceremonial p
 pubDate: 2024-04-15
 updatedDate: 2024-04-18
 heroImage: "/images/whatarel4/ladies_haka.webp"
-heroImageAlt: "Revitalizing Indigenous Languages Through Storytelling and Ceremonial Practices"
+heroImageAlt: "Women with painted faces and chest tattoos performing a haka"
 cardImage: "/images/whatarel4/ladies_haka.webp"
-cardImageAlt: "Revitalizing Indigenous Languages Through Storytelling and Ceremonial Practices"
+cardImageAlt: "Women with painted faces and chest tattoos performing a haka"
 author: "Tim O'Hagan"
 tags:
   - "Community Identity"
@@ -22,7 +22,7 @@ tags:
   - "Heritage Continuity"
 ---
 
-![Indigenous Elder Contemplating](/images/whatarel4/ladies_haka.webp)
+![Women with painted faces and chest tattoos performing a haka](/images/whatarel4/ladies_haka.webp)
 
 ## Case Studies of Indigenous Communities
 
@@ -45,7 +45,7 @@ Songs, myths, and ceremonies are critical in maintaining language fluency and tr
   
 These practices are pivotal in fostering a living connection to the language, making it relevant and vibrant for younger generations.
 
-![Haka on a dictionary page](/images/whatarel4/haka_type.webp)
+![Dictionary entry for the word haka](/images/whatarel4/haka_type.webp)
 
   
 

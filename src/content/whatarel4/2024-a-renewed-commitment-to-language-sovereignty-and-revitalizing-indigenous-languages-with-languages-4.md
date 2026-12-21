@@ -4,9 +4,9 @@ description: "Join Languages 4 in embracing Indigenous language sovereignty for 
 pubDate: 2024-02-28
 updatedDate: 2024-02-28
 heroImage: "/images/whatarel4/Elderly_Indigenous_Man_Tapestry.webp"
-heroImageAlt: "2024: A Renewed Commitment to Language Sovereignty and Revitalizing Indigenous Languages with Languages 4™"
+heroImageAlt: "Older man with long gray hair in profile beside a striped woven tapestry"
 cardImage: "/images/whatarel4/Elderly_Indigenous_Man_Tapestry.webp"
-cardImageAlt: "2024: A Renewed Commitment to Language Sovereignty and Revitalizing Indigenous Languages with Languages 4™"
+cardImageAlt: "Older man with long gray hair in profile beside a striped woven tapestry"
 author: "Tim O'Hagan"
 tags:
   - "2024 Mission"
@@ -22,7 +22,7 @@ tags:
   - "Contemporary Language"
 ---
 
-![Indigenous Elder Contemplating](/images/whatarel4/Elderly_Indigenous_Man_Tapestry.webp)
+![Older man with long gray hair in profile beside a striped woven tapestry](/images/whatarel4/Elderly_Indigenous_Man_Tapestry.webp)
 
 ## Understanding Language Sovereignty
 
@@ -41,7 +41,7 @@ Innovation drives our efforts. We leverage cutting-edge technology to create imm
 
   
 
-![Young Girl with Indigenous Statue](/images/whatarel4/Young_Girl_IndigenousStatue.webp)
+![Young girl with a backpack looking up at a carved wooden head with a feathered headdress in a museum](/images/whatarel4/Young_Girl_IndigenousStatue.webp)
 
 ## Culture and representation matter, but so too does contemporary language and usability.
 

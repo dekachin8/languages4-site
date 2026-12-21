@@ -4,15 +4,15 @@ description: "This article explores how Indigenous language revitalization stren
 pubDate: 2024-05-01
 updatedDate: 2024-05-10
 heroImage: "/images/whatarel4/family_outdoors800.450.webp"
-heroImageAlt: "The Language of Well-being: Exploring Mental Health Benefits of Indigenous Language Revitalization"
+heroImageAlt: "Mother, father and toddler smiling together in a pine forest"
 cardImage: "/images/whatarel4/family_outdoors800.450.webp"
-cardImageAlt: "The Language of Well-being: Exploring Mental Health Benefits of Indigenous Language Revitalization"
+cardImageAlt: "Mother, father and toddler smiling together in a pine forest"
 author: "Tim O'Hagan"
 tags:
   - "storytelling healing"
   - "mental health benefits"
   - "Native American"
-  - "Indigenous Langauges"
+  - "Indigenous Languages"
   - "Language Preservation"
   - "augmented reality"
   - "community well-being"
@@ -23,7 +23,7 @@ tags:
   - "Indigenous"
 ---
 
-![Family enjoying the outdoors](/images/whatarel4/family_outdoors800.450.webp)
+![Mother, father and toddler smiling together in a pine forest](/images/whatarel4/family_outdoors800.450.webp)
 
 ## Language: A Bond to Cultural Identity
 

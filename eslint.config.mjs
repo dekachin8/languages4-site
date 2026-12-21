@@ -64,7 +64,7 @@ export default tseslint.config(
 
   // Config files run in Node, use Node globals only
   {
-    files: ['*.config.{js,mjs,ts}', 'scripts/**/*.{js,mjs,ts}'],
+    files: ['*.config.{js,mjs,ts}', 'scripts/**/*.{js,mjs,ts}', 'integrations/**/*.{js,mjs,ts}'],
     languageOptions: {
       globals: { ...globals.node },
     },

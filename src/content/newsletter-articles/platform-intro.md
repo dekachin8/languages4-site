@@ -7,7 +7,7 @@ pubDate: 2024-01-14
 section: "Feature"
 sectionOrder: 1
 heroImage: "/images/newsletters/articles/platform-overview.webp"
-heroImageAlt: "Languages 4 platform interface showing language learning tools"
+heroImageAlt: "Older woman wearing flower lei talking with two listeners outdoors"
 author: "Tim O'Hagan"
 tags: ["Platform", "Technology", "Language Reclamation", "Indigenous Education"]
 featured: true

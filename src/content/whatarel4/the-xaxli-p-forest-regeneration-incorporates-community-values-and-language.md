@@ -4,15 +4,15 @@ description: "This article explores how the Xaxli'p First Nation integrates trad
 pubDate: 2024-07-24
 updatedDate: 2024-07-24
 heroImage: "/images/whatarel4/forest_revitalization-800.webp"
-heroImageAlt: "The Xaxli’p Forest Regeneration Incorporates Community Values and Language"
+heroImageAlt: "Hands planting a seedling in dark soil"
 cardImage: "/images/whatarel4/forest_revitalization-800.webp"
-cardImageAlt: "The Xaxli’p Forest Regeneration Incorporates Community Values and Language"
+cardImageAlt: "Hands planting a seedling in dark soil"
 author: "Lorelei O'Hagan"
 tags:
   - "Xaxli'p forest management"
   - "Language Reclamation"
   - "St'át'imc Nation"
-  - "Indigenous Langauges"
+  - "Indigenous Languages"
   - "Language Preservation"
   - "traditional forest practices"
   - "Indigenous ecological knowledge"
@@ -22,7 +22,7 @@ tags:
   - "sustainable forestry"
 ---
 
-![A beautiful scene of a sea turtle in the surf of Hawaii](/images/whatarel4/forest_revitalization.webp)
+![Hands planting a seedling in dark soil](/images/whatarel4/forest_revitalization.webp)
 
 ## Traditional <span lang="lil">Xaxli'p</span> Forest Regeneration
 

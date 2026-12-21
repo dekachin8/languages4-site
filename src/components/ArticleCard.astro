@@ -34,7 +34,7 @@ const articleUrl = `/${collection}/${slug}`;
 
 // Use cardImage if available, otherwise fallback to heroImage
 const displayImage = cardImage || heroImage;
-const displayImageAlt = cardImageAlt || heroImageAlt || title;
+const displayImageAlt = cardImageAlt || heroImageAlt || '';
 ---
 
 <article class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-brand border border-neutral-200">

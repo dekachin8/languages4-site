@@ -4,15 +4,15 @@ description: "Revitalize Indigenous languages with Languages 4™ - Empowering e
 pubDate: 2023-11-27
 updatedDate: 2023-11-27
 heroImage: "/images/whatarel4/High-Tech-Teacher.webp"
-heroImageAlt: "Languages 4™ | Transforming Indigenous Language Education with Advanced Classroom Tools"
+heroImageAlt: "Woman in a VR headset reaching toward floating holographic screens"
 cardImage: "/images/whatarel4/High-Tech-Teacher.webp"
-cardImageAlt: "Languages 4™ | Transforming Indigenous Language Education with Advanced Classroom Tools"
+cardImageAlt: "Woman in a VR headset reaching toward floating holographic screens"
 author: "Tim O'Hagan"
 tags:
   - "Heritage"
   - "Indigenous"
   - "Native American"
-  - "Indigenous Langauges"
+  - "Indigenous Languages"
   - "Language Preservation"
   - "Classroom Management"
   - "Skill Mapping"
@@ -22,7 +22,7 @@ tags:
   - "Story-Telling"
 galleryImages:
   - src: "/images/whatarel4/High-Tech-Teacher.webp"
-    alt: "A high-tech teacher ready to support Indigenous learners"
+    alt: "Woman in a VR headset reaching toward floating holographic screens"
   - src: "/images/whatarel4/CM_Tools_Lesson_Tailoring.webp"
     alt: "Learning Path Tailoring"
   - src: "/images/whatarel4/CM_Tools_Student_grades_tracking.webp"
@@ -31,7 +31,7 @@ galleryImages:
     alt: "Mutli-Platform Computer and Mobile Device"
 ---
 
-![High Tech Teacher Image](/images/whatarel4/High-Tech-Teacher.webp)
+![Woman in a VR headset reaching toward floating holographic screens](/images/whatarel4/High-Tech-Teacher.webp)
 
 ## Empowering Educators with Progress Monitoring and Adaptive Learning
 

@@ -36,7 +36,7 @@ const formattedDate = pubDate.toLocaleDateString('en-US', {
     {coverImage ? (
       <img 
         src={coverImage}
-        alt={coverImageAlt || `${title} cover`}
+        alt={coverImageAlt || ""}
         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-brand"
       />
     ) : (

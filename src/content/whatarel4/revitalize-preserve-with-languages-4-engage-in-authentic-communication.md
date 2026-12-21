@@ -4,15 +4,15 @@ description: "Empower communities with Languages 4™! Dive into authentic conve
 pubDate: 2023-08-24
 updatedDate: 2023-08-24
 heroImage: "/images/whatarel4/GroupEducation.webp"
-heroImageAlt: "Revitalize & Preserve with Languages 4™ | Engage In Authentic Communication"
+heroImageAlt: "Teacher leaning over a table to help a group of adult students"
 cardImage: "/images/whatarel4/GroupEducation.webp"
-cardImageAlt: "Revitalize & Preserve with Languages 4™ | Engage In Authentic Communication"
+cardImageAlt: "Teacher leaning over a table to help a group of adult students"
 author: "Tim O'Hagan"
 tags:
   - "Heritage"
   - "Indigenous"
   - "Native American"
-  - "Indigenous Langauges"
+  - "Indigenous Languages"
   - "Language Preservation"
   - "Languages 4 Generations"
   - "Advanced Speech Recognition"
@@ -22,7 +22,7 @@ tags:
   - "Story-Telling"
 ---
 
-![Grandfather reading to Grandson - Cross-Generational Learning](/images/whatarel4/GroupEducation.webp)
+![Teacher leaning over a table to help a group of adult students](/images/whatarel4/GroupEducation.webp)
 
 ## 🔍 What Does Successful Communication Mean? 🔍
 
@@ -40,7 +40,7 @@ Languages 4™ boasts advanced technological tools married with a reverence for 
 
 A standout feature? Advanced Speech Recognition technology that isn’t merely catching errors but appreciating each language’s distinct phonetic beauty, steering learners towards organic, authentic speech.
 
-![Speech Recognition from Mohawk](/images/whatarel4/speech_recognition.webp)
+![Languages 4 speech recognition activity: a character says akhtsì:'a and the learner records their own voice](/images/whatarel4/speech_recognition.webp)
 
   
 Yet, our strength isn’t just in tech. Every lesson encapsulates cultural richness, immersing learners in a deeper understanding of the community’s heart and soul

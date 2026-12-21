@@ -4,15 +4,15 @@ description: "This article celebrates Star Wars Day by highlighting the Navajo-l
 pubDate: 2024-05-04
 updatedDate: 2024-05-10
 heroImage: "/images/whatarel4/Leah_R2D2_Navajo.webp"
-heroImageAlt: "Celebrating Star Wars Day with the Diné Dub: Preserving Indigenous Language and Culture"
+heroImageAlt: "Still from the Navajo-language dub of Star Wars: Princess Leia with R2-D2 and the Navajo title on screen"
 cardImage: "/images/whatarel4/Leah_R2D2_Navajo.webp"
-cardImageAlt: "Celebrating Star Wars Day with the Diné Dub: Preserving Indigenous Language and Culture"
+cardImageAlt: "Still from the Navajo-language dub of Star Wars: Princess Leia with R2-D2 and the Navajo title on screen"
 author: "Tim O'Hagan"
 tags:
   - "Star Wars Day"
   - "Language Reclamation"
   - "Native American"
-  - "Indigenous Langauges"
+  - "Indigenous Languages"
   - "Language Preservation"
   - "Languages 4 Generations"
   - "Navajo Nation"
@@ -22,14 +22,14 @@ tags:
   - "Story-Telling"
 galleryImages:
   - src: "/images/whatarel4/Leah_R2D2_Navajo.webp"
-    alt: "Article image"
+    alt: "Still from the Navajo-language dub of Star Wars: Princess Leia with R2-D2 and the Navajo title on screen"
   - src: "/images/whatarel4/Manuelito_Bobafet.webp"
-    alt: ""
+    alt: "Manuelito Wheeler in front of a shelf of Star Wars figures"
   - src: "/images/whatarel4/Navajo_starwars_poster.webp"
-    alt: ""
+    alt: "Poster for the Navajo-language premiere of Star Wars Episode IV in Window Rock, July 2013"
 ---
 
-![Princess Leah and R2D2 with Dine Language](/images/whatarel4/Leah_R2D2_Navajo.webp)
+![Still from the Navajo-language dub of Star Wars: Princess Leia with R2-D2 and the Navajo title on screen](/images/whatarel4/Leah_R2D2_Navajo.webp)
 
 ## May the Fourth Be With You: Celebrating Star Wars Day with Navajo Culture
 
@@ -41,7 +41,7 @@ One of the most inspiring stories of cultural preservation and creativity comes 
 
 Wheeler's journey began in 1996 with the simple idea of bringing the beloved film into the Navajo language. For years, he reached out to Lucasfilm, determined to make his dream a reality. It took sixteen years of persistence, but in 2012, Lucasfilm finally responded, and the project took off. Wheeler's dedication and perseverance resulted in a culturally significant and globally impactful translation that continues to inspire today.
 
-![](/images/whatarel4/Manuelito_Bobafet.webp)  
+![Manuelito Wheeler in front of a shelf of Star Wars figures](/images/whatarel4/Manuelito_Bobafet.webp)  
 (1)Manuelito Wheeler, fan of a certain bounty hunter, in his office.  
   
 
@@ -57,7 +57,7 @@ The Navajo dub of "A New Hope" achieved something incredible: it shattered stere
 
 The founder of Languages 4, Tim O'Hagan, has a deep love and connection with Star Wars, which makes the connection to Indigenous language revitalization even more special. O'Hagan's passion for both the iconic franchise and Indigenous cultures highlights the unique role that pop culture can play in preserving and celebrating Indigenous languages.
 
-![](/images/whatarel4/Navajo_starwars_poster.webp)  
+![Poster for the Navajo-language premiere of Star Wars Episode IV in Window Rock, July 2013](/images/whatarel4/Navajo_starwars_poster.webp)  
 (1)Star Wars Movie Poster in Navajo  
   
 

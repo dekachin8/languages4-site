@@ -4,9 +4,9 @@ description: "Discover how ʻĀina-Based Education provides a scalable model for
 pubDate: 2025-03-05
 updatedDate: 2025-03-20
 heroImage: "/images/signature-collections/wild_ricing1200.webp"
-heroImageAlt: "ʻĀina-Based Education: Scaling Indigenous Language Revival"
+heroImageAlt: "Close-up of a basket of freshly harvested wild rice on the water"
 cardImage: "/images/signature-collections/wild_ricing1200.webp"
-cardImageAlt: "ʻĀina-Based Education: Scaling Indigenous Language Revival"
+cardImageAlt: "Close-up of a basket of freshly harvested wild rice on the water"
 author: "Tim O'Hagan"
 tags:
   - "ʻĀina-Based Education"
@@ -23,16 +23,16 @@ seriesTitle: "Aina-Based Education"
 seriesOrder: 3
 galleryImages:
   - src: "/images/signature-collections/wild_ricing1200.webp"
-    alt: "An Indigenous person collecting wild rice on a canoe."
+    alt: "Close-up of a basket of freshly harvested wild rice on the water"
   - src: "/images/signature-collections/global_languages1200.webp"
-    alt: "colorful map / globe image signifying the need for scalable resources"
+    alt: "Colorful globe on a desk in front of a world map"
   - src: "/images/signature-collections/indigenous_language_learner_computer.webp"
-    alt: "colorful map / globe image signifying the need for scalable resources"
+    alt: "Smiling woman in a striped sweater working on a laptop"
   - src: "/images/signature-collections/inuit_hunter1200.webp"
-    alt: "Indigenous man hunting in the snow with traditional tools"
+    alt: "Man in fur clothing walking through deep snow carrying a spear"
 ---
 
-![An indigenous person collecting wild rice on a canoe](/images/signature-collections/wild_ricing1200.webp)
+![Close-up of a basket of freshly harvested wild rice on the water](/images/signature-collections/wild_ricing1200.webp)
 
 ## Scaling Language Revitalization: A Challenge and an Opportunity
 
@@ -40,7 +40,7 @@ The Hawaiian language movement stands as a beacon of hope, demonstrating that th
 
 Suppose we are to replicate and scale this success for other Indigenous languages. In that case, we must look at <span lang="haw">ʻĀina</span>-Based Education not as a niche method but as a scalable, adaptable model that can work across Indigenous communities worldwide.
 
-![colorful map / globe image signifying the need for scalable resources](/images/signature-collections/global_languages1200.webp)
+![Colorful globe on a desk in front of a world map](/images/signature-collections/global_languages1200.webp)
 
 ## 🌿 <span lang="haw">ʻĀina</span>-Based Education is Built for Scalability
 
@@ -74,7 +74,7 @@ Language revitalization works best when it is community-driven. Rather than rely
 - Train local educators and knowledge keepers to lead these programs.
 - Provide funding and support for hands-on cultural learning experiences.
 
-![colorful map / globe image signifying the need for scalable resources](/images/signature-collections/indigenous_language_learner_computer.webp)
+![Smiling woman in a striped sweater working on a laptop](/images/signature-collections/indigenous_language_learner_computer.webp)
 
 ## 2️⃣ Digital and Hybrid Learning to Connect Remote Communities
 
@@ -122,7 +122,7 @@ Indigenous language revitalization must be tied to economic sustainability for i
 
 These models show that scaling land-based Education is not just possible—it is already happening.
 
-![Indigenous man hunting in the snow with traditional tools](/images/signature-collections/inuit_hunter1200.webp)
+![Man in fur clothing walking through deep snow carrying a spear](/images/signature-collections/inuit_hunter1200.webp)
 
 ## 🚀 The Future of Indigenous Language Revitalization is Scalable
 

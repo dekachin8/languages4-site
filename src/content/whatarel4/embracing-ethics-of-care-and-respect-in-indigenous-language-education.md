@@ -4,9 +4,9 @@ description: "This article explores how integrating traditional courtesies and c
 pubDate: 2024-04-15
 updatedDate: 2024-04-18
 heroImage: "/images/whatarel4/Indigenous_Family_Circle-800.400.webp"
-heroImageAlt: "Embracing Ethics of Care and Respect in Indigenous Language Education"
+heroImageAlt: "Family in fringed clothing sitting in a circle around a fire"
 cardImage: "/images/whatarel4/Indigenous_Family_Circle-800.400.webp"
-cardImageAlt: "Embracing Ethics of Care and Respect in Indigenous Language Education"
+cardImageAlt: "Family in fringed clothing sitting in a circle around a fire"
 author: "Tim O'Hagan"
 tags:
   - "Care and Respect"
@@ -22,7 +22,7 @@ tags:
   - "Ethics of care"
 ---
 
-![Indigenous Family in a Circle](/images/whatarel4/family_eating800.400.webp)
+![Family sharing a meal by candlelight](/images/whatarel4/family_eating800.400.webp)
 
 ## Historical Context and Cultural Representation
 
@@ -34,7 +34,7 @@ Leaning into land-based education methodologies, integrating traditional courtes
 
   
 
-![Family Enjoying a Festive Meal](/images/whatarel4/Indigenous_Family_Circle-800.400.webp)
+![Family in fringed clothing sitting in a circle around a fire](/images/whatarel4/Indigenous_Family_Circle-800.400.webp)
 
   
 

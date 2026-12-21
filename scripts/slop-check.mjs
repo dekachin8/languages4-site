@@ -1,0 +1,163 @@
+#!/usr/bin/env node
+// slop-check: a report-only scan of the built site (dist/) for AI-made tells.
+// It never fails the build: it always exits 0. Run after `npm run build`.
+//
+// Reports:
+//   1. Shipped images with an AI DigitalSourceType, a C2PA pointer,
+//      a stock credit, or an embedded caption (uses exiftool when installed,
+//      otherwise a byte scan that finds less).
+//   2. HTML comments left in dist/**/*.html.
+//   3. Emoji inside headings (h1-h6).
+//   4. Whether the brand fonts named in DESIGN_SYSTEM.md are applied in the
+//      built CSS, and whether anything loads them.
+import { readdir, readFile } from "node:fs/promises";
+import { existsSync } from "node:fs";
+import { join, relative, extname } from "node:path";
+import { spawnSync } from "node:child_process";
+
+const ROOT = process.cwd();
+const DIST = join(ROOT, "dist");
+const IMAGE_EXT = new Set([".jpg", ".jpeg", ".png", ".webp", ".gif", ".avif", ".tif", ".tiff"]);
+// Pictographs, flags and keycaps. The text symbols (c) (r) and TM count only
+// when followed by the emoji variation selector (U+FE0F).
+const EMOJI = /(?![\u00A9\u00AE\u2122](?!\uFE0F))(?:\p{Extended_Pictographic}|[\u{1F1E6}-\u{1F1FF}]|\u20E3)/u;
+
+async function walk(dir) {
+  const out = [];
+  for (const entry of await readdir(dir, { withFileTypes: true })) {
+    const p = join(dir, entry.name);
+    if (entry.isDirectory()) out.push(...(await walk(p)));
+    else out.push(p);
+  }
+  return out;
+}
+
+const rel = (p) => relative(DIST, p);
+const line = (s = "") => console.log(s);
+
+async function checkImages(files) {
+  const images = files.filter((f) => IMAGE_EXT.has(extname(f).toLowerCase()));
+  const findings = { ai: [], c2pa: [], stock: [], caption: [] };
+  const hasExiftool = spawnSync("exiftool", ["-ver"], { encoding: "utf8" }).status === 0;
+
+  if (hasExiftool && images.length) {
+    const res = spawnSync(
+      "exiftool",
+      ["-j", "-q", "-DigitalSourceType", "-Provenance", "-JUMBF:all", "-Credit", "-CreditLine",
+       "-Source", "-Description", "-Caption-Abstract", "-UserComment", "-ImageDescription", ...images],
+      { encoding: "utf8", maxBuffer: 64 * 1024 * 1024 },
+    );
+    const rows = res.stdout.trim() ? JSON.parse(res.stdout) : [];
+    for (const r of rows) {
+      const f = rel(r.SourceFile);
+      const dst = String(r.DigitalSourceType || "");
+      if (/algorithmic|trainedAlgorithmicMedia|compositeSynthetic/i.test(dst)) findings.ai.push(`${f}  (${dst.split("/").pop()})`);
+      const jumbf = Object.keys(r).some((k) => /^JUMBF|C2PA/i.test(k));
+      if (r.Provenance || jumbf) findings.c2pa.push(`${f}  (${r.Provenance || "JUMBF/C2PA block"})`);
+      const credit = r.Credit || r.CreditLine;
+      if (credit) findings.stock.push(`${f}  (${credit}${r.Source ? `, id ${r.Source}` : ""})`);
+      const caption = r.Description || r["Caption-Abstract"] || r.UserComment || r.ImageDescription;
+      if (caption) findings.caption.push(`${f}  ("${String(caption).slice(0, 60)}")`);
+    }
+  } else {
+    for (const img of images) {
+      const buf = (await readFile(img)).toString("latin1");
+      const f = rel(img);
+      if (/trainedAlgorithmicMedia|compositeSynthetic/i.test(buf)) findings.ai.push(f);
+      if (/c2pa|jumb/i.test(buf)) findings.c2pa.push(f);
+      if (/photoshop:Credit|stock\.adobe\.com|Getty Images|Shutterstock/i.test(buf)) findings.stock.push(f);
+      if (/dc:description|UserComment/i.test(buf)) findings.caption.push(f);
+    }
+  }
+
+  line(`1. Images (${images.length} shipped; ${hasExiftool ? "exiftool" : "byte scan, exiftool not found"})`);
+  const show = (label, list) => {
+    line(`   ${label}: ${list.length}`);
+    for (const x of list) line(`     - ${x}`);
+  };
+  show("AI DigitalSourceType", findings.ai);
+  show("C2PA / Content Credentials pointer", findings.c2pa);
+  show("Stock credit", findings.stock);
+  show("Embedded caption", findings.caption);
+}
+
+function checkComments(htmlByFile) {
+  let total = 0;
+  const perFile = [];
+  for (const [f, html] of htmlByFile) {
+    const n = (html.match(/<!--/g) || []).length;
+    if (n) perFile.push([rel(f), n]);
+    total += n;
+  }
+  const index = htmlByFile.get(join(DIST, "index.html"));
+  line(`2. HTML comments: ${total} across ${perFile.length} of ${htmlByFile.size} pages` +
+    (index !== undefined ? ` (dist/index.html: ${(index.match(/<!--/g) || []).length})` : ""));
+  for (const [f, n] of perFile.sort((a, b) => b[1] - a[1]).slice(0, 10)) line(`     - ${f}: ${n}`);
+}
+
+function checkHeadingEmoji(htmlByFile) {
+  const hits = [];
+  for (const [f, html] of htmlByFile) {
+    for (const m of html.matchAll(/<h([1-6])\b[^>]*>([\s\S]*?)<\/h\1>/gi)) {
+      const text = m[2].replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
+      if (EMOJI.test(text)) hits.push(`${rel(f)}  <h${m[1]}> ${text.slice(0, 80)}`);
+    }
+  }
+  const pages = new Set(hits.map((h) => h.split("  ")[0]));
+  line(`3. Emoji in headings: ${hits.length} headings on ${pages.size} pages`);
+  for (const h of hits.slice(0, 25)) line(`     - ${h}`);
+  if (hits.length > 25) line(`     ... and ${hits.length - 25} more`);
+}
+
+async function checkFonts(files, htmlByFile) {
+  line("4. Brand fonts");
+  const dsPath = join(ROOT, "DESIGN_SYSTEM.md");
+  if (!existsSync(dsPath)) {
+    line("   DESIGN_SYSTEM.md not found; skipped");
+    return;
+  }
+  const ds = await readFile(dsPath, "utf8");
+  const declared = [...ds.matchAll(/\*\*(\w+) Font: "([^"]+)"\*\*/g)].map((m) => ({ role: m[1], name: m[2] }));
+  const css = (await Promise.all(files.filter((f) => f.endsWith(".css")).map((f) => readFile(f, "utf8")))).join("\n");
+  const anyHtml = [...htmlByFile.values()].join("\n");
+  const families = [...css.matchAll(/font-family:\s*([^;}]+)/g)].map((m) => m[1].toLowerCase());
+  const bodyRule = css.match(/(?:^|[},])\s*(?:html|body)[^{]*\{[^}]*font-family:\s*([^;}]+)/i);
+  const firstFamilyOf = (list) => (list || "").split(",")[0].replace(/["']/g, "").trim().toLowerCase();
+
+  for (const { role, name } of declared) {
+    const keys = [name.toLowerCase(), name.toLowerCase().replace(/\s+/g, "-")];
+    const used = families.filter((fam) => keys.some((k) => fam.includes(k)));
+    const firstChoice = used.filter((fam) => keys.includes(firstFamilyOf(fam)));
+    const fontFace = keys.some((k) => new RegExp(`@font-face\\s*\\{[^}]*font-family:\\s*["']?${k}`, "i").test(css));
+    const typekit = /use\.typekit\.net/.test(anyHtml);
+    const onBody = bodyRule && keys.includes(firstFamilyOf(bodyRule[1]));
+    const loaded = fontFace ? "@font-face in built CSS" : typekit ? "not in built CSS; an Adobe Fonts (Typekit) kit is linked, which may supply it" : "nothing loads it (works only where it is installed locally)";
+    line(`   ${role}: "${name}"`);
+    line(`     - font-family rules naming it: ${used.length} (${firstChoice.length} as first choice)`);
+    line(`     - set on html/body: ${onBody ? "yes" : "no"}${bodyRule ? ` (body stack starts with ${firstFamilyOf(bodyRule[1])})` : ""}`);
+    line(`     - loaded by: ${loaded}`);
+  }
+}
+
+async function main() {
+  line("slop-check (report only; never blocks the build)");
+  line("");
+  if (!existsSync(DIST)) {
+    line("dist/ not found. Run `npm run build` first.");
+    return;
+  }
+  const files = await walk(DIST);
+  const htmlFiles = files.filter((f) => f.endsWith(".html"));
+  const htmlByFile = new Map(await Promise.all(htmlFiles.map(async (f) => [f, await readFile(f, "utf8")])));
+  await checkImages(files);
+  line("");
+  checkComments(htmlByFile);
+  line("");
+  checkHeadingEmoji(htmlByFile);
+  line("");
+  await checkFonts(files, htmlByFile);
+}
+
+main().catch((err) => {
+  console.log(`slop-check could not finish: ${err.message}`);
+}).finally(() => process.exit(0));

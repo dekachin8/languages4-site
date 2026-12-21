@@ -4,9 +4,9 @@ description: "This article explores the origins of the word 'moose,' tracing it 
 pubDate: 2024-01-23
 updatedDate: 2024-01-28
 heroImage: "/images/whatarel4/Moose_Etymology.webp"
-heroImageAlt: "From 'Moosh' to 'Moose': The Algonquian Legacy in North American English Lexicon"
+heroImageAlt: "Bull moose in a snowy meadow, with a Languages 4 banner"
 cardImage: "/images/whatarel4/Moose_Etymology.webp"
-cardImageAlt: "From 'Moosh' to 'Moose': The Algonquian Legacy in North American English Lexicon"
+cardImageAlt: "Bull moose in a snowy meadow, with a Languages 4 banner"
 author: "Tim O'Hagan"
 tags:
   - "Heritage"
@@ -22,7 +22,7 @@ tags:
   - "Language is Cool"
 ---
 
-![Languages 4 Moose](/images/whatarel4/Moose_Etymology.webp)
+![Bull moose in a snowy meadow, with a Languages 4 banner](/images/whatarel4/Moose_Etymology.webp)
 
 Now, let's tackle a quirky linguistic twist! Ever wondered why the plural of "goose" is "geese," but "moose" stays "moose"? The word "goose" comes from an ancient Germanic language, which had a pattern of changing 'oo' to 'ee' in plurals—think "foot" to "feet" or "tooth" to "teeth." However, since "moose" is a much newer addition to English and doesn't share this Germanic etymology, it doesn't follow the same pluralization rule.
 

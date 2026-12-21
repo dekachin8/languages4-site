@@ -4,9 +4,9 @@ description: "Explore the legacy of Chief Joseph, a leader of resistance and dip
 pubDate: 2025-03-06
 updatedDate: 2025-03-06
 heroImage: "/images/ancestors/chief_Joseph500w.webp"
-heroImageAlt: "Chief Joseph of the Nez Perce: A Leader for His People, An Example for All"
+heroImageAlt: "Archival portrait of Chief Joseph in a feathered headdress and bead necklaces"
 cardImage: "/images/ancestors/chief_Joseph500w.webp"
-cardImageAlt: "Chief Joseph of the Nez Perce: A Leader for His People, An Example for All"
+cardImageAlt: "Archival portrait of Chief Joseph in a feathered headdress and bead necklaces"
 author: "Tim O'Hagan"
 ancestorName: Chief Joseph (Hin-mah-too-yah-lat-kekt)
 tribe: Nez Perce
@@ -25,16 +25,16 @@ tags:
   - "Historical Betrayals"
 galleryImages:
   - src: "/images/ancestors/chief_Joseph500w.webp"
-    alt: "Article image"
+    alt: "Archival portrait of Chief Joseph in a feathered headdress and bead necklaces"
   - src: "/images/ancestors/chief_Joseph600h.webp"
-    alt: "Chief Joseph of the Nez Perce"
+    alt: "Archival portrait of Chief Joseph in a feathered headdress and bead necklaces"
   - src: "/images/ancestors/nez_perce_warrioronhorse600h.webp"
-    alt: ""
+    alt: "Archival photo of a man on horseback on a hillside"
   - src: "/images/ancestors/nez_perce_man600h.webp"
-    alt: ""
+    alt: "Archival sepia portrait of a man in profile with long hair and a shell necklace"
 ---
 
-![Chief Joseph of the Nez Perce](/images/ancestors/chief_Joseph600h.webp)  
+![Archival portrait of Chief Joseph in a feathered headdress and bead necklaces](/images/ancestors/chief_Joseph600h.webp)  
 Chief Joseph, half-length portrait, seated, facing slightly left, wearing headdress. (De Lancey, 1900)
 
 Chief Joseph, known in his language as Hinmatóowyalahtq̓it ("Thunder Traveling to Loftier Heights"), stands as one of the most influencial voices against the systematic erasure of Indigenous sovereignty. A leader of the Wallowa band of the Nez Perce, he was a strategist in war and an uncompromising diplomat in peace. His name is etched in the annals of history for his resistance during the Nez Perce War of 1877 and his tireless advocacy for his people's dignity and rights in the face of U.S. government betrayal.
@@ -53,7 +53,7 @@ In 1863, the U.S. government, eager to open the region to settlers, forced a new
 
 With these words, Joseph inherited the chieftaincy and the responsibility of resistance.
 
-![](/images/ancestors/nez_perce_warrioronhorse600h.webp)  
+![Archival photo of a man on horseback on a hillside](/images/ancestors/nez_perce_warrioronhorse600h.webp)  
 A Nez Percé man on horseback (Curtis, 1905)
 
 ## The 1877 War: A Betrayal, A Fight for Survival
@@ -92,7 +92,7 @@ _I claim a right to live on my land, and accord you the privilege to return to y
 
 Today, Chief Joseph's legacy is recorded in the history books and in the voices of those who continue to fight for Indigenous sovereignty. He remains a towering figure—a reminder that the fight for justice is never in vain, no matter how long.
 
-![](/images/ancestors/nez_perce_man600h.webp)  
+![Archival sepia portrait of a man in profile with long hair and a shell necklace](/images/ancestors/nez_perce_man600h.webp)  
 Head-and-shoulders portrait profile of Nez Percé man. (Curtis, 1905)
 
 ## References:

@@ -4,9 +4,9 @@ description: "Explore how ʻĀina-Based Education empowers Indigenous language r
 pubDate: 2025-02-28
 updatedDate: 2025-03-20
 heroImage: "/images/signature-collections/sunset_canoe1200.webp"
-heroImageAlt: "ʻĀina-Based Education: Revitalizing Indigenous Languages Through Land & Culture"
+heroImageAlt: "Carved wooden canoe pulled up on a beach at sunset"
 cardImage: "/images/signature-collections/sunset_canoe1200.webp"
-cardImageAlt: "ʻĀina-Based Education: Revitalizing Indigenous Languages Through Land & Culture"
+cardImageAlt: "Carved wooden canoe pulled up on a beach at sunset"
 author: "Tim O'Hagan"
 tags:
   - "ʻĀina-Based Education"
@@ -25,14 +25,14 @@ seriesTitle: "Aina-Based Education"
 seriesOrder: 2
 galleryImages:
   - src: "/images/signature-collections/sunset_canoe1200.webp"
-    alt: "Canoe on the ocean at sunset, symbolizing Indigenous knowledge and ʻĀina-Based Learning."
+    alt: "Carved wooden canoe pulled up on a beach at sunset"
   - src: "/images/signature-collections/hawaiian_canoe_paddles1200.webp"
-    alt: "Traditional Hawaiian Paddles"
+    alt: "Row of carved and painted wooden paddles"
   - src: "/images/signature-collections/man_outrigger_1200.webp"
-    alt: "Native Hawaiian Elder, teaching"
+    alt: "Person paddling a small white boat along a green, grassy river bank"
 ---
 
-![A traditional Hawaiian Canoe at sunset](/images/signature-collections/sunset_canoe1200.webp)
+![Carved wooden canoe pulled up on a beach at sunset](/images/signature-collections/sunset_canoe1200.webp)
 
 ## Language and Land Are Inseparable
 
@@ -40,7 +40,7 @@ Hawaiian place names hold generations of ecological knowledge. Winds, rains, and
 
 For language to thrive, it must exist in the land where it was born. This is why <span lang="haw">ʻĀina</span>-Based Education is a vital tool for Indigenous language reclamation—it creates immersive, place-based learning environments that root language in its cultural and ecological context.
 
-![Traditional Hawaiian Paddles](/images/signature-collections/hawaiian_canoe_paddles1200.webp)
+![Row of carved and painted wooden paddles](/images/signature-collections/hawaiian_canoe_paddles1200.webp)
 
 ## 🌿 Learning Through <span lang="haw">ʻĀina</span>: The Power of Place-Based Education
 
@@ -80,7 +80,7 @@ Indigenous language loss is often intertwined with the displacement of knowledge
 
 • Children influence their families, bringing Hawaiian back into homes.
 
-![Native Hawaiian Elder, teaching](/images/signature-collections/man_outrigger_1200.webp)
+![Person paddling a small white boat along a green, grassy river bank](/images/signature-collections/man_outrigger_1200.webp)
 
 ## Reclaiming Language Through Place Names and Ecological Knowledge
 

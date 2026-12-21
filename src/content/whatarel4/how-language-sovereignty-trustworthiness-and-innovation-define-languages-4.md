@@ -4,15 +4,15 @@ description: "Discover Tim O'Hagan's journey with Languages 4, from ESL to Indig
 pubDate: 2023-06-15
 updatedDate: 2023-06-15
 heroImage: "/images/whatarel4/CoreValues_Trustworthiness.webp"
-heroImageAlt: "How Language Sovereignty, Trustworthiness, and Innovation Define Languages 4"
+heroImageAlt: "Stacked wooden blocks with value icons, a hand placing the top block labeled core values"
 cardImage: "/images/whatarel4/CoreValues_Trustworthiness.webp"
-cardImageAlt: "How Language Sovereignty, Trustworthiness, and Innovation Define Languages 4"
+cardImageAlt: "Stacked wooden blocks with value icons, a hand placing the top block labeled core values"
 author: "Tim O'Hagan"
 tags:
   - "Heritage"
   - "Indigenous"
   - "Native American"
-  - "Langauge Sovereignty"
+  - "Language Sovereignty"
   - "Trustworthiness"
   - "Languages 4 Generations"
   - "Innovation"
@@ -22,7 +22,7 @@ tags:
   - "Core Values"
 ---
 
-![Langauges 4 Founder, Tim O'Hagan](/images/whatarel4/Smiley_Tim.webp)
+![Tim O'Hagan, founder of Languages 4, smiling outdoors](/images/whatarel4/Smiley_Tim.webp)
 
 ## Language Sovereignty | Respect, Empowerment, and Partnership
 

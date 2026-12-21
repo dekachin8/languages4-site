@@ -4,9 +4,9 @@ description: "This article explores how speech recognition engines like Apple's 
 pubDate: 2024-09-10
 updatedDate: 2024-09-10
 heroImage: "/images/whatarel4/mobile_devices_1000-1.webp"
-heroImageAlt: "Platform-Specific Speech Recognition Engines for Language Learning"
+heroImageAlt: "Hands holding a glowing cluster of phones, tablets and laptops"
 cardImage: "/images/whatarel4/mobile_devices_1000-1.webp"
-cardImageAlt: "Platform-Specific Speech Recognition Engines for Language Learning"
+cardImageAlt: "Hands holding a glowing cluster of phones, tablets and laptops"
 author: "Tim O'Hagan"
 tags:
   - "Speech Recognition"
@@ -22,7 +22,7 @@ tags:
   - "Kaldi Speech Recognition Toolkit"
 ---
 
-![An image of multiple devices](/images/whatarel4/mobile_devices_1000-1.webp)  
+![Hands holding a glowing cluster of phones, tablets and laptops](/images/whatarel4/mobile_devices_1000-1.webp)  
 
 ## Section 1: Overview of Apple's Speech Engine for iOS Devices
 

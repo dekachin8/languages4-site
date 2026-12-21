@@ -4,15 +4,15 @@ description: "Discover how ʻĀina-Based Education is revitalizing the Hawaiian 
 pubDate: 2025-02-20
 updatedDate: 2025-02-20
 heroImage: "/images/signature-collections/vintage_hawaiian_art_share.webp"
-heroImageAlt: "Hawaiian Language Revitalization: How ʻĀina-Based Education is Reconnecting Language, Land, and Culture"
+heroImageAlt: "Grid of painted tiles showing palm trees, fruit and dancing figures"
 cardImage: "/images/signature-collections/vintage_hawaiian_art_share.webp"
-cardImageAlt: "Hawaiian Language Revitalization: How ʻĀina-Based Education is Reconnecting Language, Land, and Culture"
+cardImageAlt: "Grid of painted tiles showing palm trees, fruit and dancing figures"
 author: "Tim O'Hagan"
 tags:
   - "Speech Recognition"
   - "Language Reclamation"
   - "language learning tools"
-  - "Indigenous Langauges"
+  - "Indigenous Languages"
   - "Language Preservation"
   - "accent reduction"
   - "confident communication"
@@ -34,7 +34,7 @@ Through grassroots efforts, language immersion programs like <span lang="haw">ʻ
 
 Yet, true revitalization means ensuring the language thrives beyond the classroom—in the land, in daily life, and in the wisdom of ancestors. This is where <span lang="haw">ʻĀina</span>-Based Education plays a vital role in sustaining and deepening language learning for future generations.
 
-![Native Hawaiian Elder, teaching](/images/signature-collections/vintage_hawaiian_art_share.webp)
+![Grid of painted tiles showing palm trees, fruit and dancing figures](/images/signature-collections/vintage_hawaiian_art_share.webp)
 
 ## 🌿 Three Things We Love About <span lang="haw">ʻĀina</span>-Based Education
 
@@ -74,7 +74,7 @@ Language thrives when elders, adults, and children learn together.
 
 • The language is used naturally—not just in classrooms, but in daily interactions.
 
-![Native Hawaiian Elder, teaching](/images/signature-collections/native_hawaiian_elder.webp)
+![Older woman wearing flower lei talking with two listeners outdoors](/images/signature-collections/native_hawaiian_elder.webp)
 
 ## **\-3- Rooting Identity in Place Through Cultural and Ecological Knowledge**
 

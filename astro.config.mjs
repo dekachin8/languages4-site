@@ -3,6 +3,7 @@ import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
 import tailwind from "@astrojs/tailwind";
 import rehypeSlug from "rehype-slug";
+import stripHtmlComments from "./integrations/strip-html-comments.mjs";
 
 // https://astro.build/config
 export default defineConfig({
@@ -10,6 +11,7 @@ export default defineConfig({
   integrations: [
     sitemap(),
     tailwind(),
+    stripHtmlComments(),
   ],
   markdown: {
     rehypePlugins: [

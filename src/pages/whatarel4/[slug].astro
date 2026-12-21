@@ -42,7 +42,7 @@ const allGalleryImages: { src: string; alt: string; caption?: string }[] = [];
 if (post.data.cardImage) {
   allGalleryImages.push({
     src: post.data.cardImage,
-    alt: post.data.cardImageAlt || post.data.title,
+    alt: post.data.cardImageAlt || '',
   });
 }
 if (post.data.galleryImages && post.data.galleryImages.length > 0) {

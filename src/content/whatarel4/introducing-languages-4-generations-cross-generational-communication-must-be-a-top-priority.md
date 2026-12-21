@@ -4,9 +4,9 @@ description: "Languages 4 Generations™, fostering intergenerational learning a
 pubDate: 2023-05-08
 updatedDate: 2023-05-08
 heroImage: "/images/whatarel4/grandpa_grandson1200.webp"
-heroImageAlt: "Introducing Languages 4 Generations™ | Cross-generational Communication Must Be a Top Priority"
+heroImageAlt: "Grandfather and young boy reading a book together by lamplight"
 cardImage: "/images/whatarel4/grandpa_grandson1200.webp"
-cardImageAlt: "Introducing Languages 4 Generations™ | Cross-generational Communication Must Be a Top Priority"
+cardImageAlt: "Grandfather and young boy reading a book together by lamplight"
 author: "Tim O'Hagan"
 tags:
   - "Cross-Generational Learning"
@@ -22,7 +22,7 @@ tags:
   - "Indigenous Representation"
 ---
 
-![Grandfather reading to Grandson - Cross-Generational Learning](/images/whatarel4/grandpa_grandson1200.webp)
+![Grandfather and young boy reading a book together by lamplight](/images/whatarel4/grandpa_grandson1200.webp)
 
 ## Discrete yet harmonized curriculum for kids and adults:
 
@@ -32,7 +32,7 @@ L4 Generations™ offers tailored learning experiences for children and adults, 
 
 Recognizing the power of storytelling in preserving and celebrating Indigenous heritage, L4 Generations™ incorporates cultural activities focused on community-centric storytelling. These exercises are designed for various ages and proficiency levels, enabling everyone in the community to participate and share their experiences, knowledge, and stories.
 
-![Multi-generational Indigenous family having fun on a walk](/images/whatarel4/Family_Fun.webp)  
+![Family of three generations laughing together outdoors, a grandfather holding a baby](/images/whatarel4/Family_Fun.webp)  
 
   
 L4 Generations™ aims to help restore linguistic connections and foster a renewed sense of unity and belonging through language. By offering a comprehensive language revitalization program that encourages cross-generational collaboration and celebrates the rich storytelling tradition, L4 Generations™ aspires to ignite a passion for heritage languages, ensuring the continuity of Indigenous culture for generations to come.
