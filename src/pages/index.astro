@@ -64,7 +64,7 @@ const featuredToShow = featured.length > 0 ? featured : allTestimonials.slice(0,
 <section class="relative min-h-screen bg-white flex items-center justify-start overflow-hidden px-4 md:px-8 pt-20 pb-4 md:py-16">
   <div class="relative max-w-full w-full flex items-start justify-start z-10">
     
-    <!-- Hero Text Box - MOBILE OPTIMIZED -->
+    <!-- Hero text box -->
     <div class="bg-white p-6 md:p-10 lg:p-9 xl:p-11 2xl:p-14 rounded-xl shadow-[0_20px_60px_rgba(0,0,0,0.3)] max-w-full md:max-w-2xl lg:max-w-2xl xl:max-w-[42rem] 2xl:max-w-4xl w-full relative z-[100] text-center md:text-left">
       
       <!-- MOBILE ONLY: Cycling Hero Image -->
@@ -316,10 +316,10 @@ const featuredToShow = featured.length > 0 ? featured : allTestimonials.slice(0,
   </div>
 </section>
 
-<!-- ✨ NEW: Featured Stories Carousel -->
+<!-- Featured stories carousel -->
 <FeaturedStoriesCarousel />
 
-<!-- ✨ NEW: What We Do Section -->
+<!-- What we do -->
 <WhatWeDoSection />
 
 <!-- Generations Showcase -->
@@ -328,7 +328,7 @@ const featuredToShow = featured.length > 0 ? featured : allTestimonials.slice(0,
 <!-- Platform Showcase -->
 <PlatformShowcase />
 
-<!-- ✨ NEW: Why Languages 4 - Core Values Section -->
+<!-- Why Languages 4: core values -->
 <WhyLanguages4Section />
 
 <!-- Load the random image script -->
@@ -402,52 +402,6 @@ const featuredToShow = featured.length > 0 ? featured : allTestimonials.slice(0,
       }
     }
   }
-</script>
-
-<!-- Image Story Modal Click Handlers -->
-<script>
-  // Robust modal trigger attachment
-  function attachModalTriggers() {
-    // Wait a moment for DOM to settle
-    setTimeout(() => {
-      const triggers = document.querySelectorAll('[data-modal-open]');
-            
-      triggers.forEach(trigger => {
-        const modalId = trigger.getAttribute('data-modal-open');
-        if (!modalId) return;
-        
-        // Create new handler function
-        const clickHandler = (e: Event) => {
-          e.preventDefault();
-          e.stopPropagation();
-
-          const openFn = (window as any)[`open_${modalId}`];
-          if (openFn) {
-            openFn();
-          } else {
-            console.error('Function not found:', `open_${modalId}`);
-          }
-        };
-        
-        // Remove old listeners and add new one
-        trigger.removeEventListener('click', clickHandler);
-        trigger.addEventListener('click', clickHandler);
-      });
-    }, 100);
-  }
-
-  // Attach on initial load
-  attachModalTriggers();
-  
-  // Re-attach after every navigation
-  document.addEventListener('astro:page-load', () => {
-    attachModalTriggers();
-  });
-  
-  // Also after DOM changes
-  document.addEventListener('astro:after-swap', () => {
-    attachModalTriggers();
-  });
 </script>
 
 <!-- OPTION C: COMBO (Slider + Grid) -->

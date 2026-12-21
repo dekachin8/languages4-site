@@ -1,6 +1,6 @@
 // generationsExamples.ts
 // Data structure for Languages 4 Generations showcase
-// Easy to add more examples - just add objects to the array!
+// To add an example, add an object to the array.
 
 export interface GenerationExample {
   id: string;

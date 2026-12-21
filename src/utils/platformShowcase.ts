@@ -1,6 +1,6 @@
 // platformShowcase.ts
 // Data structure for Platform Showcase - Film Strip/Comic Strip feature
-// Easy to add more activities - just add objects to the array!
+// To add an activity, add an object to the array.
 
 export interface PlatformActivity {
   id: string;

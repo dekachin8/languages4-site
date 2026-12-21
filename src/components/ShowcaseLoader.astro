@@ -1,7 +1,7 @@
 ---
 // ShowcaseLoader.astro - Loads random images with alternating fun animations
-// Now supports 12 random slots for responsive 2/3/4 column layout
-// FIXED: Works with View Transitions
+// Fills 12 random slots in the desktop mosaic
+// Re-runs after View Transitions page swaps
 ---
 
 <script>
@@ -74,7 +74,7 @@
     return Math.floor((count - 1) / 4) % 2 === 0 ? 'popIn' : 'slideRotate';
   }
 
-  // Apply Pop In animation (SLOWER & MORE DRAMATIC)
+  // Pop-in animation
   function applyPopInAnimation(element: HTMLElement, delay: number) {
     element.style.opacity = '0';
     element.style.transform = 'scale(0.1) rotate(-15deg)';
@@ -86,7 +86,7 @@
     }, delay + 300);
   }
 
-  // Apply Slide & Rotate animation (SLOWER & MORE DRAMATIC)
+  // Slide-and-rotate animation
   function applySlideRotateAnimation(element: HTMLElement, delay: number) {
     element.style.opacity = '0';
     element.style.transform = 'translateX(300px) translateY(-100px) rotate(90deg)';
