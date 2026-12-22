@@ -39,7 +39,7 @@ One of the most inspiring stories of cultural preservation and creativity comes 
 
 ## A Journey of Dedication and Hope
 
-Wheeler's journey began in 1996 with the simple idea of bringing the beloved film into the Navajo language. For years, he reached out to Lucasfilm, determined to make his dream a reality. It took sixteen years of persistence, but in 2012, Lucasfilm finally responded, and the project took off. Wheeler's dedication and perseverance resulted in a culturally significant and globally impactful translation that continues to inspire today.
+Wheeler's effort began in 1996 with the simple idea of bringing the beloved film into the Navajo language. For years, he reached out to Lucasfilm, determined to make his dream a reality. It took sixteen years of persistence, but in 2012, Lucasfilm finally responded, and the project took off. Wheeler's persistence produced a translation that still matters to the Navajo Nation and to audiences around the world.
 
 ![Manuelito Wheeler in front of a shelf of Star Wars figures](/images/whatarel4/Manuelito_Bobafet.webp)  
 (1)Manuelito Wheeler, fan of a certain bounty hunter, in his office.  
@@ -47,11 +47,11 @@ Wheeler's journey began in 1996 with the simple idea of bringing the beloved fil
 
 ## Bringing the Navajo Language to New Audiences
 
-The Navajo-language dub of "A New Hope" became more than a translation; it became a bridge, connecting the Navajo people with the wider world and allowing them to see themselves as part of a beloved fictional universe. This project wasn't just about preserving a language and welcoming the Navajo people into the Star Wars universe. As Wheeler said, "Star Wars really helped bring us inside."
+The Navajo-language dub of "A New Hope" became a bridge, connecting the Navajo people with the wider world and letting them see themselves as part of a beloved fictional universe. The project preserved a language and welcomed the Navajo people into the Star Wars universe. As Wheeler said, "Star Wars really helped bring us inside."
 
 ## The Power of Representation
 
-The Navajo dub of "A New Hope" achieved something incredible: it shattered stereotypes and showed the world that Indigenous languages and cultures have a place in popular culture. The project even received a global audience when made available on Disney+. It is a testament to the importance of language sovereignty and representation for the Navajo and all Indigenous communities.
+The Navajo dub of "A New Hope" achieved something incredible: it shattered stereotypes and showed the world that Indigenous languages and cultures have a place in popular culture. The project even received a global audience when made available on Disney+. It shows why language sovereignty and representation matter for the Navajo and all Indigenous communities.
 
 ## Languages 4 and Star Wars: A Special Connection
 
@@ -63,7 +63,7 @@ The founder of Languages 4, Tim O'Hagan, has a deep love and connection with Sta
 
 ## Celebrating Star Wars Day with Indigenous Cultures
 
-On this special day, we celebrate the intersection of a galaxy far, far away, with the rich and diverse cultures of Native America. The Dine translation of "A New Hope" is a perfect example of how Indigenous languages can be preserved and revitalized through innovative and creative means.
+On this day, we celebrate where a galaxy far, far away meets the many cultures of Native America. The Diné translation of "A New Hope" is a perfect example of how Indigenous languages can be preserved and revitalized through innovative and creative means.
 
 ## Call to Action
 
@@ -90,6 +90,6 @@ Through projects like the Navajo-language "A New Hope," we celebrate the resilie
 ## Connect With Us
 
   
-Follow our journey, share your thoughts, and participate in the conversation. Let's keep languages vibrant together.
+Follow our work, share your thoughts, and join the conversation. Let's keep these languages spoken.
 
-Languages 4™ is more than a tool; it's a partner in the mission of preserving and revitalizing Indigenous languages. We invite reach out to us explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and take a step towards sustaining the rich heritage of Indigenous languages.
+Languages 4™ is a partner in preserving and revitalizing Indigenous languages. Reach out to us to explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and help sustain Indigenous languages.

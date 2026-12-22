@@ -48,7 +48,7 @@ galleryImages:
 
 **Why We Love Them:**-   Integrates traditional medicine plants in products.
 -   Eco-conscious with shampoo bars reducing plastic use.
--   The Look great, and smell better!
+-   They look great, and smell better!
 
   
 
@@ -69,7 +69,7 @@ Kamamak (Mackenzie Brown Art): A Tapestry of Indigenous Art and Culture
 -   [Wanaka Tree iPhone Case](https://www.redbubble.com/i/iphone-case/Wanaka-Tree-by-Kamamak/63148189.9YLDE "Wanaka Tree iPhone Case")
 -   [âmowpiyêsîs Hummingbird Greeting Card](https://www.redbubble.com/i/greeting-card/%C3%A2mowpiy%C3%AAs%C3%AEs-the-hummingbird-by-Kamamak/36867130.5MT14 "Hummingbird Greeting Card")
 
-**Why We're Fans:**-   A blend of vibrant art and Cree culture.
+**Why We're Fans:**-   A blend of bright, colorful art and Cree culture.
 -   Promotes Indigenous traditions through artistry and beautiful colors.
 -   Great customer service and communication
 
@@ -123,13 +123,13 @@ The REZ LIFE: Wear Your Pride
 Wrapping Up: A Journey of Discovery
 
   
-As we wrap up our festive tour of Indigenous businesses, remember that each purchase is a step towards honoring and supporting Indigenous cultures. Let's choose gifts that carry stories, tradition, and a touch of indigenous magic this holiday season. Happy shopping, and may your holidays be filled with joy and cultural richness! 
+As we wrap up our festive tour of Indigenous businesses, remember that each purchase is a step towards honoring and supporting Indigenous cultures. This holiday season, let's choose gifts that carry stories and tradition. Happy shopping, and may your holidays be full of joy! 
 
   
 
 ## Tim O'Hagan - Founder and President, Languages 4
 
-Ready to embark on this transformative linguistic journey? Dive in and experience the confluence of tradition and innovation as we reimagine the future of Indigenous language learning.
+Ready to start? Come see how we bring tradition and new technology together to reimagine Indigenous language learning.
 
 [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK)
 

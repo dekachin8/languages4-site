@@ -24,17 +24,17 @@ tags:
 
 ![Languages 4 Core Values Word Cloud](/images/whatarel4/coreValues.gif)
 
-The semantics and context for this discussion must be clearly defined. Simply put, language sovereignty is the right of Indigenous peoples to control and manage their ancestral languages and to determine how their language is used, preserved, and revitalized. Historically and tragically, this has not been the case. The terms of ownership, proprietary, and scholarship have been used as weapons against indigenous communities by governments, religious organizations, and even “support” foundations. These efforts have had devastating consequences.
+The semantics and context for this discussion must be clearly defined. Simply put, language sovereignty is the right of Indigenous peoples to control and manage their ancestral languages and to determine how their language is used, preserved, and revitalized. Historically and tragically, this has not been the case. The terms of ownership, proprietary, and scholarship have been used as weapons against Indigenous communities by governments, religious organizations, and even “support” foundations. These efforts have had devastating consequences.
 
-Therefore, efforts to reclaim, preserve, or revitalize a heritage language should always be guided and driven by the affected communities. Furthermore, all collaborative projects with Indigenous communities must resolve questions of sovereignty clearly and resolutely. It is a crucial factor for the success of any process.
+Therefore, efforts to reclaim, preserve, or revitalize a heritage language should always be guided and driven by the affected communities. All collaborative projects with Indigenous communities must also resolve questions of sovereignty clearly. Any project's success depends on it.
 
-That's why promoting language sovereignty is one of the fundamental principles of Languages 4, a cornerstone in the foundation of our business model and practices. Clarity and transparency, as well as all things financial, have been informed with this core value. We believe that our Indigenous partners have the right to determine the protection and use of their ancestral languages while we help guide and develop resources together to reclaim and preserve and or revitalize them.
+That's why promoting language sovereignty is one of the fundamental principles of Languages 4, a cornerstone in the foundation of our business model and practices. This core value shapes our clarity, our transparency and everything financial. We believe that our Indigenous partners have the right to determine the protection and use of their ancestral languages while we help guide and develop resources together to reclaim, preserve, or revitalize them.
 
 ---
 
 ## Tim O'Hagan - Founder and President, Languages 4
 
-Ready to embark on this transformative linguistic journey? Dive in and experience the confluence of tradition and innovation as we reimagine the future of Indigenous language learning.
+Ready to start? Come see how we bring tradition and new technology together to reimagine Indigenous language learning.
 
 [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK)
 

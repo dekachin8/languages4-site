@@ -24,12 +24,12 @@ tags:
 
 ![Bull moose in a snowy meadow, with a Languages 4 banner](/images/whatarel4/Moose_Etymology.webp)
 
-Now, let's tackle a quirky linguistic twist! Ever wondered why the plural of "goose" is "geese," but "moose" stays "moose"? The word "goose" comes from an ancient Germanic language, which had a pattern of changing 'oo' to 'ee' in plurals—think "foot" to "feet" or "tooth" to "teeth." However, since "moose" is a much newer addition to English and doesn't share this Germanic etymology, it doesn't follow the same pluralization rule.
+Now, let's tackle a quirky linguistic twist! Ever wondered why the plural of "goose" is "geese," but "moose" stays "moose"? The word "goose" comes from an ancient Germanic language, which had a pattern of changing 'oo' to 'ee' in plurals (think "foot" to "feet" or "tooth" to "teeth"). However, since "moose" is a much newer addition to English and doesn't share this Germanic etymology, it doesn't follow the same pluralization rule.
 
-This tidbit of language history highlights a broader truth: Indigenous languages and peoples have profoundly shaped the North American English language and culture in ways we often don't recognize but definitely should celebrate. Each word we use carries a story, heritage, and connection far beyond our known boundaries. So next time we mention a "moose," let's remember to appreciate the rich Indigenous heritage that continues to enrich our language today.
+This tidbit of language history points to a broader truth: Indigenous languages and peoples have shaped North American English and culture in ways we often don't notice but should celebrate. Each word we use carries a story, heritage, and connection far beyond our known boundaries. So next time we mention a "moose," let's remember the Indigenous heritage that still shapes our language today.
 
 * * *
 
 ## Languages 4™
 
-is more than a tool; We are partners in the mission of preserving and revitalizing Indigenous languages. We invite reach out to us explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and take a step towards sustaining the rich heritage of Indigenous languages.
+is a partner in preserving and revitalizing Indigenous languages. Reach out to us to explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and help sustain Indigenous languages.

@@ -27,7 +27,7 @@ tags:
 “Indigenous land-based education is its own paradigm based on Indigenous worldviews and beliefs and the passing on of knowledge to one another and to the next generation,” Dr Alex Wilson, Opaskwayak Cree Nation says. “It is also a form of understanding our place within, and our responsibility to, the wider universe.” [Land as teacher: understanding Indigenous land-based education](https://en.ccunesco.ca/idealab/indigenous-land-based-education)
 
   
-Within this framework, the intersections of land, culture, and language provide invaluable learning pathways for language revitalization projects. The relationship with the land, nature, and the spiritual world serves as a foundational theme, guiding the development of vocabulary and conversational skills centered around personal and community identity, local ecosystems and stewardship, and the ethics of care and respect for Elders and the community.
+Within this framework, land, culture, and language together give language revitalization projects clear paths for learning. The relationship with the land, nature, and the spiritual world serves as a foundational theme, guiding the development of vocabulary and conversational skills centered around personal and community identity, local ecosystems and stewardship, and the ethics of care and respect for Elders and the community.
 
   
 
@@ -50,16 +50,16 @@ Exploring "who we are" through stories, songs, ceremonies, and daily and seasona
 ## Ecosystems and Stewardship:
 
   
-Discovering nature's networks through learning about local ecosystems, seasonal planting and harvesting calendars, and traditional uses of plants in medicines and foods offers sustainability and livelihood opportunities and Indigenous knowledge transfer. Learning the names of local trees, plants, and agricultural practices while incorporating them into beginner conversations can unify all ages in new ways. Discussions on co-existence and care for animals, including livestock and wildlife, also enrich language and tradition acquisition.
+Learning about local ecosystems, seasonal planting and harvesting calendars, and traditional uses of plants in medicines and foods passes on Indigenous knowledge and supports sustainable livelihoods. Learning the names of local trees, plants, and agricultural practices while incorporating them into beginner conversations can unify all ages in new ways. Discussions on living with and caring for animals, including livestock and wildlife, also build language and pass on tradition.
 
 ## Ethics of Care and Respect:
 
   
-Courtesies and protocols that showcase the ethics of care and respect for elders, the spiritual world, and nature can be integrated into language learning through vocabulary and conversation-building activities about greetings, ceremonies, and gift exchanges. These practices are foundational and reinforce the social fabric of communities. Including culturally relevant materials—like local stories, prayers, symbols, and vocabulary—can ensure that the language resonates with the students' lived experiences and makes the lessons engaging and meaningful.
+Courtesies and protocols that showcase the ethics of care and respect for elders, the spiritual world, and nature can be integrated into language learning through vocabulary and conversation-building activities about greetings, ceremonies, and gift exchanges. These practices are foundational and hold communities together. Culturally relevant materials (local stories, prayers, symbols, and vocabulary) help the language connect with students' lived experiences and make the lessons meaningful.
 
 ## Connect With Us
 
   
-Follow our journey, share your thoughts, and participate in the conversation. Let's keep languages vibrant together.
+Follow our work, share your thoughts, and join the conversation. Let's keep these languages spoken.
 
-Languages 4™ is more than a tool; it's a partner in the mission of preserving and revitalizing Indigenous languages. We invite reach out to us explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and take a step towards sustaining the rich heritage of Indigenous languages.
+Languages 4™ is a partner in preserving and revitalizing Indigenous languages. Reach out to us to explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and help sustain Indigenous languages.

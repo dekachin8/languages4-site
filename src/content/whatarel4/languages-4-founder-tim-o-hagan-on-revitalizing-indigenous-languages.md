@@ -27,7 +27,7 @@ Languages 4 founder Tim O'Hagan, in a white button-up shirt, smiling.
 
   
 
-In this edition of What are Languages 4?, we are excited to share a candid Q&A with the founder behind Languages 4, Tim O’Hagan. As the founder of this initiative, Tim carries a personal connection to Indigenous language revitalization and a firm belief in its transformative power. The creation of Languages 4 was born out of a unique journey in language technology and a deep-seated desire to make a lasting impact in the lives of Indigenous communities. In this interview, Tim shares the motivations, triumphs, and challenges behind Languages 4 while also sharing future aspirations. This conversation hopes to express Tim’s unwavering dedication to supporting endangered Indigenous languages and highlights the potential of Languages 4 to inspire positive change.
+In this edition of What are Languages 4?, we are excited to share a candid Q&A with the founder behind Languages 4, Tim O’Hagan. As the founder of this initiative, Tim carries a personal connection to Indigenous language revitalization and a firm belief in what it can do. Languages 4 grew out of his years in language technology and his wish to make a lasting difference for Indigenous communities. In this interview, Tim talks about why he started Languages 4, what has gone well, what has been hard, and where he hopes to take it. The conversation shows his commitment to endangered Indigenous languages and what Languages 4 could do for them.
 
 ## What was the primary driving force that led you to transition from working on English as a Second Language to focusing on endangered Indigenous languages?
 
@@ -37,29 +37,29 @@ Some might say it was a lucky happenstance, but my career path led me to work wi
 ## How has your connection to the Dakota People influenced your work and the formation of Languages 4?
 
   
-While we always knew that we had some Native American ancestry, it wasn't until a conversation with my dying grandmother a few years ago that I began to understand our true lineage. Since her passing, we have learned much about our family tree and actual heritage, to the point that we have met relatives. It certainly has increased my awareness and interest in working on Indigenous language reclamation and influenced the creation of Languages 4. It has also been a great learning experience for me and an opportunity to understand better the true history of Native Americans in the United States (and Canada).
+While we always knew that we had some Native American ancestry, it wasn't until a conversation with my dying grandmother a few years ago that I began to understand our true lineage. Since her passing, we have learned much about our family tree and actual heritage, to the point that we have met relatives. It certainly has increased my awareness and interest in working on Indigenous language reclamation and influenced the creation of Languages 4. It has also been a great learning experience for me and an opportunity to better understand the true history of Native Americans in the United States (and Canada).
 
 At the same time, it is also a very personal challenge because I have only encountered the challenges of the devastating history of Native Americans through the experiences of others. While I share a heritage, I have not lived a shared experience, and I struggle with that. I do think that has boosted my motivation for Languages 4, though, because I want to positively influence the Native communities in this one area that I do know and understand, language technology.
 
-## Can you talk about a moment when you realized the profound impact of connecting Indigenous peoples to their heritage languages?
+## Can you talk about a moment when you realized the impact of connecting Indigenous peoples to their heritage languages?
 
   
-There have been a few impactful moments, including working with an incredible advocate of the Ojibwe language who shared his personal and powerful journey or the devastatingly lonely conversation I had in Milwaukee with the very last first-language speaker of a tribe in California.  
-However, let me quickly share a compelling story. I was meeting with the leadership council from a tribe in California, and we were going to all break for lunch. While deciding where to eat, one of the members "jokingly" stated that three individuals were not allowed to drive in the same car. When I asked why, they told me that they three were the last speakers of their language and couldn't risk any accident as a group.
+There have been a few impactful moments, including working with an incredible advocate of the Ojibwe language who shared his personal and powerful story, or the devastatingly lonely conversation I had in Milwaukee with the very last first-language speaker of a tribe in California.  
+However, let me quickly share a compelling story. I was meeting with the leadership council from a tribe in California, and we were going to all break for lunch. While deciding where to eat, one of the members "jokingly" stated that three individuals were not allowed to drive in the same car. When I asked why, they told me that the three were the last speakers of their language and couldn't risk any accident as a group.
 
-I was astonished, not just because they seemed so cavalier about it, but because that was the first time I was faced with the truth about the direness of Indigenous languages. Unfortunately, that situation is very prevalent across North America. And while there is certainly no magic bullet, we can do much to improve the situation.
+I was astonished. They seemed so cavalier about it, and it was the first time I was faced with the truth about the direness of Indigenous languages. Unfortunately, that situation is very prevalent across North America. And while there is certainly no magic bullet, we can do much to improve the situation.
 
 ## You mentioned that working on Indigenous languages helps increase the community's pride, self-confidence, and self-worth. Can you share a particular story or instance that really exemplifies this?
 
   
-This is something that I believe wholeheartedly from my interactions with many community members and through reading and research. The history and process of colonization in North America have been devastating and comprehensive, led perhaps by the experiences of the boarding schools. First, as an American student, I was embarrassingly unaware of these experiences before my work, and I am disgusted by the lack of our education on the matter. While it is not for me to say about the consequential loss of language and identity, I have met, read, and experienced some incredible people and their stories about how their language journeys have improved and even saved their lives. I have been incredibly inspired by many people I have been lucky enough to work with.
+This is something that I believe wholeheartedly from my interactions with many community members and through reading and research. The history and process of colonization in North America have been devastating and comprehensive, led perhaps by the experiences of the boarding schools. First, as an American student, I was embarrassingly unaware of these experiences before my work, and I am disgusted by the lack of our education on the matter. While it is not for me to say about the consequential loss of language and identity, I have met, read, and experienced some incredible people and their stories about how learning their language has improved and even saved their lives. I have been incredibly inspired by many people I have been lucky enough to work with.
 
 ## You created Languages 4 after seeing a need for more resources for large-scale Indigenous language projects. How does Languages 4 strive to fill this gap?
 
   
-First, let me reiterate that we have reached an inflection point for most Indigenous languages in North America. Systematic and intentional government policies, in conjunction with unethical industrial activity, have led to what UNESCO has termed as the Decade of Action for Indigenous language. The skill gap between the elderly generation and those below is dire and will require an unprecedented investment and intervention.
+First, let me reiterate that we have reached an inflection point for most Indigenous languages in North America. Systematic and intentional government policies, in conjunction with unethical industrial activity, have led to what UNESCO has termed the Decade of Action for Indigenous language. The skill gap between the elderly generation and those below is dire and will require an unprecedented investment and intervention.
 
-Languages 4 offers a multifaceted approach, combining research-based methodologies, innovative technology, and cultural representation. Our platform is rich in media resources, provides interactive lessons across the proficiency spectrum, and ensures accessibility via 24/7 cloud-based multi-platform applications. We prioritize cultural respect by ensuring our materials honor Indigenous traditions authentically. Furthermore, our platform fosters community and collaboration, allowing learners and educators to connect and share insights, enhancing the collective language reclamation effort. In essence, Languages 4 bridges the resource gap through a blend of technology, cultural sensitivity, and community-driven learning and does so on a large scale.
+Languages 4 offers a multifaceted approach, combining research-based methodologies, innovative technology, and cultural representation. Our platform is rich in media resources, provides interactive lessons across the proficiency spectrum, and ensures accessibility via 24/7 cloud-based multi-platform applications. We prioritize cultural respect by ensuring our materials honor Indigenous traditions authentically. Our platform also lets learners and educators connect and share what they learn, which helps the wider language reclamation effort. In short, Languages 4 closes the resource gap with technology, cultural sensitivity, and community-driven learning, at a large scale.
 
 ## Pricing and development time were significant hurdles you mentioned while working at Rosetta Stone. How has Languages 4 addressed these challenges in its approach?
 
@@ -96,9 +96,9 @@ I have always been interested in Australia and New Zealand. It would be a bucket
 ## What has been the most challenging part of establishing and growing Languages 4?
 
   
-Tough question. Spreading the word and developing new relationships is tough. This is only successful if we can be strong and successful partners; obviously, there is a huge trust factor in that. It is a complex journey.
+Tough question. Spreading the word and developing new relationships is tough. This is only successful if we can be strong and successful partners; obviously, there is a huge trust factor in that. It is complex work.
 
-## Conversely, what has been the most rewarding part of this journey so far?
+## Conversely, what has been the most rewarding part of this work so far?
 
   
 I love what I do, and I am confident we can be impactful members of the Indigenous languages reclamation community. Therefore, I have really enjoyed the opportunities to speak with new people and communities and get the process started. It is hard and requires much patience, but the work is worth it.

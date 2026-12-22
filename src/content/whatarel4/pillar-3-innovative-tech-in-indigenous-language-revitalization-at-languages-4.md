@@ -28,22 +28,22 @@ We're super excited about how technology can transform language learning. With a
 
 For example, our Advanced Speech Recognition technology is like having a personal pronunciation and production coach. It helps learners practice pronunciation in a relaxed setting, provides instant feedback, and adjusts to each learner's level.
 
-And then there's Augmented Reality. We use this tech to include familiar, local, and culturally significant locations in our curriculum. Learning feels like an exciting adventure while deepening the connection to cultural heritage.
+And then there's Augmented Reality. We use this tech to include familiar, local, and culturally significant locations in our curriculum. Learning feels like an adventure and deepens the connection to cultural heritage.
 
 ![Languages 4 speech recognition activity: a character says akhtsì:'a and the learner records their own voice](/images/whatarel4/speech_recognition.webp)
 
   
-But innovation isn't just about the latest tech – it's also about ensuring everyone can use it. Our curriculum is designed for learners at different stages so that everyone can benefit, no matter their proficiency level.
+Innovation also means making sure everyone can use the tech. Our curriculum is designed for learners at different stages so that everyone can benefit, no matter their proficiency level.
 
-Innovation also helps us overcome unique challenges in learning endangered languages. With limited opportunities for real-world practice, our tech tools provide access to accurate language models. With our cloud-based solution, learners can dive into their heritage language whenever and wherever they choose.
+Innovation also helps us overcome unique challenges in learning endangered languages. With limited opportunities for real-world practice, our tech tools provide access to accurate language models. With our cloud-based solution, learners can study their heritage language whenever and wherever they choose.
 
-In a nutshell, innovation at Languages 4 is about creating solutions that empower learners and preserve languages. As we keep pushing the envelope in language instruction, we're committed to a future where tech and tradition merge to celebrate and protect the rich linguistic heritage of Indigenous communities.
+In short, innovation at Languages 4 means building tools that help learners and preserve languages. As we keep improving how languages are taught, we're committed to a future where tech and tradition work together to protect the languages of Indigenous communities.
 
   
 
 ## Tim O'Hagan - Founder and President, Languages 4
 
-Ready to embark on this transformative linguistic journey? Dive in and experience the confluence of tradition and innovation as we reimagine the future of Indigenous language learning.
+Ready to get started? Join us as we rethink how Indigenous languages are taught and learned.
 
 [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK)
 
