@@ -38,15 +38,15 @@ Yet, true revitalization means ensuring the language thrives beyond the classroo
 
 ## Three Things We Love About <span lang="haw">ʻĀina</span>-Based Education
 
-## **\-1- Language Comes to Life Through Hands-On Learning.**
+## 1. Language Comes to Life Through Hands-On Learning.
 
 Hawaiian isn’t just a subject—it’s a way of life.
 
 Rather than sitting at a desk memorizing vocabulary, students learn through real-world experiences:
 
-- **🌱 In the <span lang="haw">loʻi kalo</span> (taro fields):** They practice Hawaiian as they plant, weed, and harvest.
-- **🌊 On the <span lang="haw">waʻa</span> (canoe):** They learn navigation terms while sailing like their ancestors.
-- **🌬️ In the forest:** They chant Hawaiian prayers and use traditional plant names.
+- **In the <span lang="haw">loʻi kalo</span> (taro fields):** They practice Hawaiian as they plant, weed, and harvest.
+- **On the <span lang="haw">waʻa</span> (canoe):** They learn navigation terms while sailing like their ancestors.
+- **In the forest:** They chant Hawaiian prayers and use traditional plant names.
 
 **Why it works:**
 
@@ -56,15 +56,15 @@ Rather than sitting at a desk memorizing vocabulary, students learn through real
 
 • It fosters a deep emotional connection to both language and land.
 
-## **\-2- Strengthening Generational Bonds Through Intergenerational Learning**
+## 2. Strengthening Generational Bonds Through Intergenerational Learning
 
 Language thrives when elders, adults, and children learn together.
 
 <span lang="haw">Kupuna</span> (elders) are the carriers of traditional knowledge, and their wisdom is essential for revitalization. <span lang="haw">ʻĀina</span>-Based Education creates natural spaces for these connections to happen.
 
-- **🌺 A <span lang="haw">kupuna</span> teaches children the Hawaiian names for plants** as they walk through the forest.
-- **🌊 A grandfather and grandchild fish together** while speaking Hawaiian about ocean tides.
-- **🌱 A family gardens together,** reviving agricultural terms that were once nearly lost.
+- **A <span lang="haw">kupuna</span> teaches children the Hawaiian names for plants** as they walk through the forest.
+- **A grandfather and grandchild fish together** while speaking Hawaiian about ocean tides.
+- **A family gardens together,** reviving agricultural terms that were once nearly lost.
 
 **Why it works:**
 
@@ -76,15 +76,15 @@ Language thrives when elders, adults, and children learn together.
 
 ![Older woman wearing flower lei talking with two listeners outdoors](/images/signature-collections/native_hawaiian_elder.webp)
 
-## **\-3- Rooting Identity in Place Through Cultural and Ecological Knowledge**
+## 3. Rooting Identity in Place Through Cultural and Ecological Knowledge
 
 A single Hawaiian word can carry centuries of history, genealogy, and environmental wisdom.
 
 <span lang="haw">ʻĀina</span>-Based Education ensures that students don’t just speak the language—they understand its deep connection to place.
 
-- **🏔️ Place names (<span lang="haw">inoa ʻāina</span>)** tell stories of ancestors and environmental changes.
-- **🌊 Weather terms (<span lang="haw">kaona</span>)** teach about climate and sacred relationships with nature.
-- **📖 Oral histories (<span lang="haw">moʻolelo</span>)** reveal the cultural and spiritual significance of each place.
+- **Place names (<span lang="haw">inoa ʻāina</span>)** tell stories of ancestors and environmental changes.
+- **Weather terms (<span lang="haw">kaona</span>)** teach about climate and sacred relationships with nature.
+- **Oral histories (<span lang="haw">moʻolelo</span>)** reveal the cultural and spiritual significance of each place.
 
 **Why it works:**
 
@@ -104,9 +104,9 @@ For Hawaiian—and all Indigenous languages—to not only survive but flourish, 
 
 That is why <span lang="haw">ʻĀina</span>-Based Education is not just a method—it’s a movement.
 
-- ✅ It strengthens fluency **through real-world immersion.**
-- **✅ It connects generations,** ensuring knowledge is passed down.
-- **✅ It roots language in land,** reinforcing identity and ecological knowledge.
+- It strengthens fluency **through real-world immersion.**
+- **It connects generations,** ensuring knowledge is passed down.
+- **It roots language in land,** reinforcing identity and ecological knowledge.
 
 ## Want to learn more? Stay tuned for our next article:
 
@@ -126,4 +126,4 @@ Kaomea, Julie. “Indigenous Studies in the Elementary Curriculum: A Cautionary 
 
 Follow our journey, share your thoughts, and participate in the conversation. Let's keep languages vibrant together.
 
-Languages 4™ is more than a tool; it's a partner in the mission of preserving and revitalizing Indigenous languages. We invite reach out to us explore how our platform can support your language teaching goals. [\[Join the Conversation 📩 Subscribe to our Newsletter \]](https://lp.constantcontactpages.com/su/mXGZMZK) and take a step towards sustaining the rich heritage of Indigenous languages.
+Languages 4™ is more than a tool; it's a partner in the mission of preserving and revitalizing Indigenous languages. We invite reach out to us explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and take a step towards sustaining the rich heritage of Indigenous languages.

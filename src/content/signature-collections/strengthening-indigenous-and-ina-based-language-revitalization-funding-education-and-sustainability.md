@@ -151,10 +151,10 @@ Beyond funding, successful <span lang="haw">ʻĀina</span>-Based Education initi
 
 ## Key Takeaways:
 
-- ✅ Secure funding from government, philanthropy, and community initiatives.
-- ✅ Utilize digital tools and curriculum resources to enhance and scale language programs.
-- ✅ Invest in educators and leadership development to ensure language transmission continues.
-- ✅ Explore revenue-generating models to make language programs self-sustaining.
+- Secure funding from government, philanthropy, and community initiatives.
+- Utilize digital tools and curriculum resources to enhance and scale language programs.
+- Invest in educators and leadership development to ensure language transmission continues.
+- Explore revenue-generating models to make language programs self-sustaining.
 
 When language revitalization is appropriately funded, community-led, and rooted in land-based Education, Indigenous languages don’t just survive—they thrive.
 
@@ -200,4 +200,4 @@ When language revitalization is appropriately funded, community-led, and rooted 
 
 Follow our journey, share your thoughts, and participate in the conversation. Let's keep languages vibrant together.
 
-Languages 4™ is more than a tool; it's a partner in the mission of preserving and revitalizing Indigenous languages. We invite you to reach out to us and explore how our platform can support your language teaching goals. [\[Join the Conversation 📩 Subscribe to our Newsletter \]](https://lp.constantcontactpages.com/su/mXGZMZK) and take a step towards sustaining the rich heritage of Indigenous languages.
+Languages 4™ is more than a tool; it's a partner in the mission of preserving and revitalizing Indigenous languages. We invite you to reach out to us and explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and take a step towards sustaining the rich heritage of Indigenous languages.

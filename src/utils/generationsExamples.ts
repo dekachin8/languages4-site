@@ -8,7 +8,7 @@ export interface GenerationExample {
   child: {
     title: string;
     description: string;
-    icon: string; // SVG path or emoji for now
+    icon: string; // a name from src/utils/l4Icons.ts
     color: string; // Tailwind color class
   };
   adult: {
@@ -31,19 +31,19 @@ export const generationsExamples: GenerationExample[] = [
       title: "School Words",
       description:
         "Desk, pencil, teacher, classroom - essential vocabulary for young learners",
-      icon: "🎒", // Replace with SVG path later
+      icon: "backpack",
       color: "bg-accent-400", // Bright orange for kids
     },
     adult: {
       title: "Work Words",
       description:
         "Meeting, schedule, project, leadership - professional language skills",
-      icon: "💼",
+      icon: "briefcase",
       color: "bg-primary-800", // Dark teal for adults
     },
     connection: {
       text: "Daily Life Communication",
-      icon: "💬",
+      icon: "chat",
     },
   },
   {
@@ -53,19 +53,19 @@ export const generationsExamples: GenerationExample[] = [
       title: "Play & Games",
       description:
         "Interactive games, playground activities, and fun challenges",
-      icon: "🎮",
+      icon: "kite",
       color: "bg-[#74a892]/30", // Light green for kids
     },
     adult: {
       title: "Traditional Practices",
       description:
         "Hunting, gathering, fishing - connecting language to land-based skills",
-      icon: "🏹",
+      icon: "fish",
       color: "bg-[#74a892]", // Full green for adults
     },
     connection: {
       text: "Seasonal Activities",
-      icon: "🍂",
+      icon: "leaf",
     },
   },
   {
@@ -75,19 +75,19 @@ export const generationsExamples: GenerationExample[] = [
       title: "Hero Stories & Legends",
       description:
         "Age-appropriate cultural stories with heroes and adventures",
-      icon: "📖",
+      icon: "book",
       color: "bg-primary-300", // Light teal for kids
     },
     adult: {
       title: "Oral Histories",
       description:
         "Ceremonial knowledge, origin stories, and sacred narratives",
-      icon: "📜",
+      icon: "voice",
       color: "bg-primary-900", // Deep teal for adults
     },
     connection: {
       text: "Cultural Heritage",
-      icon: "🌿",
+      icon: "roots",
     },
   },
   {
@@ -97,19 +97,19 @@ export const generationsExamples: GenerationExample[] = [
       title: "Family Roles",
       description:
         "Brother, grandmother, cousin - understanding kinship systems",
-      icon: "👥",
+      icon: "family",
       color: "bg-accent-300", // Light orange for kids
     },
     adult: {
       title: "Leadership & Governance",
       description:
         "Council protocols, decision-making, community responsibility",
-      icon: "🤝",
+      icon: "council",
       color: "bg-accent-800", // Dark orange for adults
     },
     connection: {
       text: "Community Structure",
-      icon: "🏛️",
+      icon: "lodge",
     },
   },
   {
@@ -118,19 +118,19 @@ export const generationsExamples: GenerationExample[] = [
     child: {
       title: "Traditional Arts & Crafts",
       description: "Beadwork, pottery, weaving - hands-on cultural expression",
-      icon: "🎨",
+      icon: "pot",
       color: "bg-[#e5c185]", // Warm wheat color for kids
     },
     adult: {
       title: "Ceremonies & Protocols",
       description:
         "Sacred practices, seasonal ceremonies, and cultural protocols",
-      icon: "🪶",
+      icon: "fire",
       color: "bg-primary-950", // Darkest teal for adults
     },
     connection: {
       text: "Cultural Continuity",
-      icon: "❤️",
+      icon: "heart",
     },
   },
 ];

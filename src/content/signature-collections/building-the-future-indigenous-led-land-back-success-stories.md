@@ -148,17 +148,17 @@ Land is the foundation of language and culture. The more land Indigenous nations
 
 **How can we support Indigenous sovereignty and language revitalization?**
 
-- ✔ Learn about local Land Back efforts and advocate for Indigenous governance
-- ✔ Support language immersion programs and Indigenous education initiatives
-- ✔ Share these success stories to highlight Indigenous leadership in land and language restoration
+- Learn about local Land Back efforts and advocate for Indigenous governance
+- Support language immersion programs and Indigenous education initiatives
+- Share these success stories to highlight Indigenous leadership in land and language restoration
 
-**💬 Have you seen Land Back efforts in action? What do you think about the connection between land and language? Share your thoughts below!**
+**Have you seen Land Back efforts in action? What do you think about the connection between land and language? Share your thoughts below!**
 
 ## Final Thoughts & Next Steps
 
 This is the final article in the series, but the conversation must continue. The Land Back movement is reshaping Indigenous sovereignty, language, and culture, and we all have a role in supporting these efforts.
 
-Let’s keep talking, sharing, and pushing for real change. 🚀
+Let’s keep talking, sharing, and pushing for real change.
 
 ## References
 
@@ -202,4 +202,4 @@ Let’s keep talking, sharing, and pushing for real change. 🚀
 
 Follow our journey, share your thoughts, and participate in the conversation. Let's keep languages vibrant together.
 
-Languages 4™ is more than a tool; it's a partner in the mission of preserving and revitalizing Indigenous languages. We invite you to reach out to us and explore how our platform can support your language teaching goals. [\[Join the Conversation 📩 Subscribe to our Newsletter \]](https://lp.constantcontactpages.com/su/mXGZMZK) and take a step towards sustaining the rich heritage of Indigenous languages.
+Languages 4™ is more than a tool; it's a partner in the mission of preserving and revitalizing Indigenous languages. We invite you to reach out to us and explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and take a step towards sustaining the rich heritage of Indigenous languages.

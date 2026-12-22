@@ -13,6 +13,9 @@
 //   5. Broken local image paths: every <img src>, srcset and CSS url() in
 //      dist/ that does not resolve to a file in dist/ (case-sensitive, as on
 //      Netlify's Linux servers).
+//   6. Emoji anywhere in page text (scripts and styles skipped). Use the drawn
+//      set in src/utils/l4Icons.ts (<Icon name="...">) instead.
+//   7. The stock checkmark path (Heroicons "M5 13l4 4L19 7"); use <Icon name="check">.
 import { readdir, readFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { join, relative, extname, dirname, posix } from "node:path";
@@ -112,6 +115,32 @@ function checkHeadingEmoji(htmlByFile) {
   if (hits.length > 25) line(`     ... and ${hits.length - 25} more`);
 }
 
+function checkTextEmoji(htmlByFile) {
+  const counts = new Map();
+  const pages = new Map();
+  const ALL = new RegExp(EMOJI.source, "gu");
+  for (const [f, html] of htmlByFile) {
+    const text = html.replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, "").replace(/<[^>]+>/g, " ");
+    const found = text.match(ALL) || [];
+    if (found.length) pages.set(rel(f), found.length);
+    for (const e of found) counts.set(e, (counts.get(e) || 0) + 1);
+  }
+  const total = [...counts.values()].reduce((a, b) => a + b, 0);
+  line(`6. Emoji in page text: ${total} on ${pages.size} pages` +
+    (counts.size ? ` (${[...counts].sort((a, b) => b[1] - a[1]).slice(0, 10).map(([e, n]) => `${e} ${n}`).join(", ")})` : ""));
+  for (const [f, n] of [...pages].sort((a, b) => b[1] - a[1]).slice(0, 10)) line(`     - ${f}: ${n}`);
+}
+
+function checkStockIcons(htmlByFile) {
+  const hits = [];
+  for (const [f, html] of htmlByFile) {
+    const n = (html.match(/d="M5 13l4 4L19 7"/g) || []).length;
+    if (n) hits.push(`${rel(f)}: ${n}`);
+  }
+  line(`7. Stock checkmark path: on ${hits.length} pages`);
+  for (const h of hits.slice(0, 10)) line(`     - ${h}`);
+}
+
 async function checkFonts(files, htmlByFile) {
   line("4. Brand fonts");
   const dsPath = join(ROOT, "DESIGN_SYSTEM.md");
@@ -203,6 +232,10 @@ async function main() {
   await checkFonts(files, htmlByFile);
   line("");
   await checkBrokenImages(files, htmlByFile);
+  line("");
+  checkTextEmoji(htmlByFile);
+  line("");
+  checkStockIcons(htmlByFile);
 }
 
 main().catch((err) => {

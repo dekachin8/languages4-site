@@ -50,9 +50,9 @@ For generations, Indigenous languages were suppressed in classrooms, taught only
 
 <span lang="haw">ʻĀina</span>-Based Education changes that by making language a living, breathing experience:
 
-- 🌱 Instead of learning the word for “taro” from a textbook, students plant <span lang="haw">kalo</span> in a <span lang="haw">loʻi</span> (taro patch), using Hawaiian to describe each step.
-- 🌊 Rather than memorizing ocean terms, they paddle a <span lang="haw">waʻa</span> (canoe) while speaking Hawaiian about the tides and winds.
-- 🌲 Instead of reading about traditional medicine, they gather <span lang="haw">lāʻau lapaʻau</span> (medicinal plants) with <span lang="haw">kupuna</span> who teach the Hawaiian names and thier uses.
+- Instead of learning the word for “taro” from a textbook, students plant <span lang="haw">kalo</span> in a <span lang="haw">loʻi</span> (taro patch), using Hawaiian to describe each step.
+- Rather than memorizing ocean terms, they paddle a <span lang="haw">waʻa</span> (canoe) while speaking Hawaiian about the tides and winds.
+- Instead of reading about traditional medicine, they gather <span lang="haw">lāʻau lapaʻau</span> (medicinal plants) with <span lang="haw">kupuna</span> who teach the Hawaiian names and thier uses.
 
 **Why it works:**
 
@@ -68,9 +68,9 @@ Indigenous language loss is often intertwined with the displacement of knowledge
 
 <span lang="haw">ʻĀina</span>-Based Education naturally brings elders, families, and cultural practitioners into the learning process:
 
-- 🌺 <span lang="haw">Kupuna</span> (elders) share <span lang="haw">moʻolelo</span> (oral histories) of sacred sites, reinforcing both language and ancestral knowledge.
-- 🌊 Fishermen teach children about <span lang="haw">kaulana mahina</span> (Hawaiian lunar calendars) and sustainable fishing practices, all in <span lang="haw">ʻōlelo Hawaiʻi</span>.
-- 🌱 Families garden together, reviving traditional farming terms that were nearly lost.
+- <span lang="haw">Kupuna</span> (elders) share <span lang="haw">moʻolelo</span> (oral histories) of sacred sites, reinforcing both language and ancestral knowledge.
+- Fishermen teach children about <span lang="haw">kaulana mahina</span> (Hawaiian lunar calendars) and sustainable fishing practices, all in <span lang="haw">ʻōlelo Hawaiʻi</span>.
+- Families garden together, reviving traditional farming terms that were nearly lost.
 
 **Why it works:**
 
@@ -88,9 +88,9 @@ Language is deeply rooted in place, and Indigenous place names hold environmenta
 
 <span lang="haw">ʻĀina</span>-Based Education revitalizes language through place-based learning:
 
-- 🏔️ Students visit <span lang="haw">wahi pana</span> (storied places), learning their original Hawaiian names and their deep meanings.
-- 🌧️ Instead of saying “it’s raining,” students learn specific rain names (<span lang="haw">ua</span>) unique to their region.
-- 🌊 They study local tides, winds, and currents, using the words their ancestors used for navigation.
+- Students visit <span lang="haw">wahi pana</span> (storied places), learning their original Hawaiian names and their deep meanings.
+- Instead of saying “it’s raining,” students learn specific rain names (<span lang="haw">ua</span>) unique to their region.
+- They study local tides, winds, and currents, using the words their ancestors used for navigation.
 
 **Why it works:**
 
@@ -106,9 +106,9 @@ Language is deeply rooted in place, and Indigenous place names hold environmenta
 
 Other Indigenous communities are already embracing land-based learning as a powerful tool for language survival:
 
-- **🦬 The Lakota Language Initiative** in South Dakota teaches youth Lakota by connecting them to the buffalo, land, and ceremonies.
-- **🌾 The Mohawk Immersion Program** in Akwesasne integrates agriculture, ensuring Mohawk is spoken while planting and harvesting.
-- **❄️ <span lang="iu">Inuit</span> language programs in Nunavut** use hunting and fishing as key learning environments for <span lang="iu">Inuktitut</span> fluency.
+- **The Lakota Language Initiative** in South Dakota teaches youth Lakota by connecting them to the buffalo, land, and ceremonies.
+- **The Mohawk Immersion Program** in Akwesasne integrates agriculture, ensuring Mohawk is spoken while planting and harvesting.
+- **<span lang="iu">Inuit</span> language programs in Nunavut** use hunting and fishing as key learning environments for <span lang="iu">Inuktitut</span> fluency.
 
 **The message is clear—when land and language are reunited, language flourishes.**
 
@@ -118,9 +118,9 @@ Hawaiian language revitalization proves that Indigenous languages can be saved. 
 
 <span lang="haw">ʻĀina</span>-Based Education ensures that language is not just learned, but lived.
 
-- ✅ It connects students to their ancestors through land-based practices.
-- ✅ It creates immersive fluency opportunities beyond the classroom.
-- ✅ It ensures that cultural and ecological knowledge are passed down alongside language.
+- It connects students to their ancestors through land-based practices.
+- It creates immersive fluency opportunities beyond the classroom.
+- It ensures that cultural and ecological knowledge are passed down alongside language.
 
 ## Want to learn more? Click below for Part 3:
 
@@ -136,4 +136,4 @@ Hawaiian language revitalization proves that Indigenous languages can be saved. 
 
 Follow our journey, share your thoughts, and participate in the conversation. Let's keep languages vibrant together.
 
-Languages 4™ is more than a tool; it's a partner in the mission of preserving and revitalizing Indigenous languages. We invite reach out to us explore how our platform can support your language teaching goals. [\[Join the Conversation 📩 Subscribe to our Newsletter \]](https://lp.constantcontactpages.com/su/mXGZMZK) and take a step towards sustaining the rich heritage of Indigenous languages.
+Languages 4™ is more than a tool; it's a partner in the mission of preserving and revitalizing Indigenous languages. We invite reach out to us explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and take a step towards sustaining the rich heritage of Indigenous languages.

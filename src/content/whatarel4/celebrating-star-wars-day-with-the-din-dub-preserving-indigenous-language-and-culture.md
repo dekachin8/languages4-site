@@ -67,13 +67,13 @@ On this special day, we celebrate the intersection of a galaxy far, far away, wi
 
 ## Call to Action
 
-Today, on Star Wars Day, we invite you to experience the magic of "A New Hope" in Navajo. You can watch the Navajo-language version on Disney+ and support Indigenous language preservation. 🌟
+Today, on Star Wars Day, we invite you to experience the magic of "A New Hope" in Navajo. You can watch the Navajo-language version on Disney+ and support Indigenous language preservation.
 
 #IndigenousLanguages #LanguageSovereignty #IndigenousLeadership #NavajoLanguage #StarWars
 
 ## A Shared Commitment to Resilience and Strength
 
-Through projects like the Navajo-language "A New Hope," we celebrate the resilience and strength of Indigenous cultures. Together, we can continue supporting their language and leadership endeavors, ensuring that they continue to thrive for generations to come. May the Fourth be with you! ✊✨
+Through projects like the Navajo-language "A New Hope," we celebrate the resilience and strength of Indigenous cultures. Together, we can continue supporting their language and leadership endeavors, ensuring that they continue to thrive for generations to come. May the Fourth be with you! 
 
 * * *
 
@@ -92,4 +92,4 @@ Through projects like the Navajo-language "A New Hope," we celebrate the resilie
   
 Follow our journey, share your thoughts, and participate in the conversation. Let's keep languages vibrant together.
 
-Languages 4™ is more than a tool; it's a partner in the mission of preserving and revitalizing Indigenous languages. We invite reach out to us explore how our platform can support your language teaching goals. [\[Join the Conversation 📩 Subscribe to our Newsletter \]](https://lp.constantcontactpages.com/su/mXGZMZK) and take a step towards sustaining the rich heritage of Indigenous languages.
+Languages 4™ is more than a tool; it's a partner in the mission of preserving and revitalizing Indigenous languages. We invite reach out to us explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and take a step towards sustaining the rich heritage of Indigenous languages.

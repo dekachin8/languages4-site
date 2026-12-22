@@ -56,7 +56,7 @@ Language paints the canvas of our past, colors our present, and sketches our fut
 
 Ready to embark on this transformative linguistic journey? Dive in and experience the confluence of tradition and innovation as we reimagine the future of Indigenous language learning.
 
-[\[Join the Conversation 📩 Subscribe to our Newsletter \]](https://lp.constantcontactpages.com/su/mXGZMZK)
+[Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK)
 
 ## follow
 

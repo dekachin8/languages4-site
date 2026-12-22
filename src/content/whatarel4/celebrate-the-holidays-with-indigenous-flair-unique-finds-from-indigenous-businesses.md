@@ -42,9 +42,9 @@ galleryImages:
 **The Roots:**-   Founded by a Lakota & Dakota <span lang="dak">Ocheti Sakowin Tha Makhoche</span> (Homelands of the Seven Council Fires, commonly known as the Great Sioux Nation)
 -   Born out of a need for natural products for their children.
 
-**Star Picks:**-   [🌸 Whipped Lavender Sugar Scrub](https://www.haipazazaphezuta.com/product-page/whipped-lavender-sugar-scrub "Whipped Lavender Sugar Scrub")
--   [🌼 Woaphiye Healing Soap & Shampoo Bar](https://www.haipazazaphezuta.com/product-page/woaphiye-yarrow-plantain-hibiscus-healing-soap-shampoo-bar "Woaphiye Healing Soap & Shampoo Bar")
--   [🍃 Wild Mint & Eucalyptus Conditioner Bar](https://www.haipazazaphezuta.com/product-page/wild-mint-eucalyptus-conditioner-bar "Wild Mint & Eucalyptus Conditioner Bar")
+**Star Picks:**-   [Whipped Lavender Sugar Scrub](https://www.haipazazaphezuta.com/product-page/whipped-lavender-sugar-scrub "Whipped Lavender Sugar Scrub")
+-   [Woaphiye Healing Soap & Shampoo Bar](https://www.haipazazaphezuta.com/product-page/woaphiye-yarrow-plantain-hibiscus-healing-soap-shampoo-bar "Woaphiye Healing Soap & Shampoo Bar")
+-   [Wild Mint & Eucalyptus Conditioner Bar](https://www.haipazazaphezuta.com/product-page/wild-mint-eucalyptus-conditioner-bar "Wild Mint & Eucalyptus Conditioner Bar")
 
 **Why We Love Them:**-   Integrates traditional medicine plants in products.
 -   Eco-conscious with shampoo bars reducing plastic use.
@@ -65,9 +65,9 @@ Kamamak (Mackenzie Brown Art): A Tapestry of Indigenous Art and Culture
 
 **The Artist**-   Mackenzie Brown, a Cree artist and storyteller, infuses her creations with the spirit of her heritage.
 
-**Artistic Essentials:**-   [🌌 Nipa Tipisk- Night Mini Skirt](https://www.redbubble.com/i/skirt/Nipa-Tipisk-In-the-Dark-of-Night-by-Kamamak/47531730.MUCKM "Nipa Tipisk - Night Mini Skirt")
--   [📱 Wanaka Tree iPhone Case](https://www.redbubble.com/i/iphone-case/Wanaka-Tree-by-Kamamak/63148189.9YLDE "Wanaka Tree iPhone Case")
--   [💌 âmowpiyêsîs Hummingbird Greeting Card](https://www.redbubble.com/i/greeting-card/%C3%A2mowpiy%C3%AAs%C3%AEs-the-hummingbird-by-Kamamak/36867130.5MT14 "Hummingbird Greeting Card")
+**Artistic Essentials:**-   [Nipa Tipisk- Night Mini Skirt](https://www.redbubble.com/i/skirt/Nipa-Tipisk-In-the-Dark-of-Night-by-Kamamak/47531730.MUCKM "Nipa Tipisk - Night Mini Skirt")
+-   [Wanaka Tree iPhone Case](https://www.redbubble.com/i/iphone-case/Wanaka-Tree-by-Kamamak/63148189.9YLDE "Wanaka Tree iPhone Case")
+-   [âmowpiyêsîs Hummingbird Greeting Card](https://www.redbubble.com/i/greeting-card/%C3%A2mowpiy%C3%AAs%C3%AEs-the-hummingbird-by-Kamamak/36867130.5MT14 "Hummingbird Greeting Card")
 
 **Why We're Fans:**-   A blend of vibrant art and Cree culture.
 -   Promotes Indigenous traditions through artistry and beautiful colors.
@@ -88,9 +88,9 @@ Beads and Beans (Lakota Bead Maker): Beadwork with a Heart
 
 **Behind the Brand:**-   100% Indigenous-owned, celebrating Nehiyaw culture with a sense of humor and identity.
 
-**Trendy Threads:**-   [👕 Women's Clothing Line](https://therezlife.com/collections/womens-tee "Women's Clothing Line")
--   [👔 Men's Clothing Collection](https://therezlife.com/collections/mens-collection "Men's Clothing Collection")
--   [🧢 Stylish Hats](https://therezlife.com/collections/snapbacks "Stylish Hats")
+**Trendy Threads:**-   [Women's Clothing Line](https://therezlife.com/collections/womens-tee "Women's Clothing Line")
+-   [Men's Clothing Collection](https://therezlife.com/collections/mens-collection "Men's Clothing Collection")
+-   [Stylish Hats](https://therezlife.com/collections/snapbacks "Stylish Hats")
 
 **Why They Rock:**-   Designs for everyone - cousins and allies alike!
 -   Clothes that tell stories of pride, humor, and Indigenous identity.
@@ -110,9 +110,9 @@ The REZ LIFE: Wear Your Pride
 
 **The Beadsmith:**-   Keely Eagleshield from the Standing Rock Sioux Tribe combines traditional beadwork with environmental mindfulness.
 
-**Beaded Wonders:**-   [🧢 Custom Beaded Hat](https://beadsxbeans.com/product/custom-beaded-hat/ "Custom Beaded Hat")
--   [🟢 Forest Green Beaded Hoops](https://beadsxbeans.com/product/forest-green-cikayela-ksupi-changleska-beaded-hoops/ "Forest Green Beaded Hoops")
--   [📿 Beginner Beading Kits](https://beadsxbeans.com/product/beginner-beading-kits/ "Beginner Beading Kits")
+**Beaded Wonders:**-   [Custom Beaded Hat](https://beadsxbeans.com/product/custom-beaded-hat/ "Custom Beaded Hat")
+-   [Forest Green Beaded Hoops](https://beadsxbeans.com/product/forest-green-cikayela-ksupi-changleska-beaded-hoops/ "Forest Green Beaded Hoops")
+-   [Beginner Beading Kits](https://beadsxbeans.com/product/beginner-beading-kits/ "Beginner Beading Kits")
 
 **Why It's Special:**-   Intricate designs with eco-friendly materials.
 -   A tribute to Indigenous heritage and sustainable art.
@@ -120,10 +120,10 @@ The REZ LIFE: Wear Your Pride
 ## **Wear Your Story:**[The REZ LIFE](https://therezlife.com/ "Shop Now at the Rez Life")
 
 ##   
-Wrapping Up: 🌟 A Journey of Discovery
+Wrapping Up: A Journey of Discovery
 
   
-As we wrap up our festive tour of Indigenous businesses, remember that each purchase is a step towards honoring and supporting Indigenous cultures. Let's choose gifts that carry stories, tradition, and a touch of indigenous magic this holiday season. Happy shopping, and may your holidays be filled with joy and cultural richness! 🎁✨
+As we wrap up our festive tour of Indigenous businesses, remember that each purchase is a step towards honoring and supporting Indigenous cultures. Let's choose gifts that carry stories, tradition, and a touch of indigenous magic this holiday season. Happy shopping, and may your holidays be filled with joy and cultural richness! 
 
   
 
@@ -131,7 +131,7 @@ As we wrap up our festive tour of Indigenous businesses, remember that each purc
 
 Ready to embark on this transformative linguistic journey? Dive in and experience the confluence of tradition and innovation as we reimagine the future of Indigenous language learning.
 
-[\[Join the Conversation 📩 Subscribe to our Newsletter \]](https://lp.constantcontactpages.com/su/mXGZMZK)
+[Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK)
 
 ## follow
 

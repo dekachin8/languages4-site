@@ -1,6 +1,7 @@
 ---
 // WhyLanguages4Section.astro - Core values and mission-driven principles
 // Showcases the philosophical foundation: Language Sovereignty, Innovation, Trustworthiness
+import Icon from './Icon.astro';
 ---
 
 <section class="relative py-16 md:py-24 bg-white overflow-hidden">
@@ -288,10 +289,8 @@
 
     <!-- Success message (hidden by default) -->
     <div id="download-success" class="hidden text-center">
-      <div class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-4">
-        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
-        </svg>
+      <div class="w-16 h-16 bg-primary-50 ring-1 ring-primary-100 rounded-full flex items-center justify-center mx-auto mb-4 text-primary-900">
+        <Icon name="check" size={40} />
       </div>
       <h3 class="font-display text-2xl font-bold text-primary-900 mb-2">
         Download Started!

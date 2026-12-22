@@ -73,7 +73,7 @@ Educators like Cynthia G. from Seminaire Saint-Francois and Andrea B. from Colle
 
 “Finally, I can easily calculate the assigned work time, see the progress of each student, as well as provide feedback and formative evaluation if necessary.” - Andrea B. College Saint-Paul
 
-Languages 4™ is more than a tool; it's a partner in the mission of preserving and revitalizing Indigenous languages. We invite reach out to us explore how our platform can support your language teaching goals. [\[Join the Conversation 📩 Subscribe to our Newsletter \]](https://lp.constantcontactpages.com/su/mXGZMZK) and take a step towards sustaining the rich heritage of Indigenous languages.
+Languages 4™ is more than a tool; it's a partner in the mission of preserving and revitalizing Indigenous languages. We invite reach out to us explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and take a step towards sustaining the rich heritage of Indigenous languages.
 
 ![Mutli-Platform Computer and Mobile Device](/images/whatarel4/Laptop_Mobile_Mohawk_1000.webp)
 
@@ -83,7 +83,7 @@ Languages 4™ is more than a tool; it's a partner in the mission of preserving 
 
 Ready to embark on this transformative linguistic journey? Dive in and experience the confluence of tradition and innovation as we reimagine the future of Indigenous language learning.
 
-[\[Join the Conversation 📩 Subscribe to our Newsletter \]](https://lp.constantcontactpages.com/su/mXGZMZK)
+[Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK)
 
 ## follow
 
