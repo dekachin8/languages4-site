@@ -2,6 +2,11 @@
 // GenerationsShowcase.astro - Languages 4 Generations interactive showcase
 // Auto-cycles through parallel learning paths
 import { generationsExamples } from '../utils/generationsExamples';
+import { iconSvg } from '../utils/l4Icons';
+const first = generationsExamples[0];
+// Icon SVGs for the client script, keyed by name (sizes: pill 28, sides 48, connection 32, mobile 24).
+const iconNames = [...new Set(generationsExamples.flatMap((e) => [e.child.icon, e.adult.icon, e.connection.icon]))];
+const iconHtml = Object.fromEntries(iconNames.map((n) => [n, { s28: iconSvg(n, { size: 28 }), s48: iconSvg(n, { size: 48 }), s32: iconSvg(n, { size: 32 }), s24: iconSvg(n, { size: 24 }) }]));
 ---
 
 <section class="relative py-16 md:py-24 bg-gradient-to-b from-white to-neutral-50 overflow-hidden">
@@ -30,7 +35,7 @@ import { generationsExamples } from '../utils/generationsExamples';
       <!-- Category Indicator (shows current example) -->
       <div class="text-center mb-8">
         <div class="inline-flex items-center gap-2 px-6 py-3 bg-white rounded-full shadow-brand">
-          <span id="category-icon" class="text-3xl transition-all duration-500">🎒</span>
+          <span id="category-icon" class="flex text-primary-900" set:html={iconHtml[first.child.icon].s28} />
           <span id="category-name" class="font-display text-xl font-bold text-primary-900 transition-all duration-500">Vocabulary</span>
         </div>
       </div>
@@ -75,9 +80,7 @@ import { generationsExamples } from '../utils/generationsExamples';
 
               <!-- Icon -->
               <div class="mb-6">
-                <div class="w-20 h-20 flex items-center justify-center text-5xl" id="child-icon">
-                  🎒
-                </div>
+                <div class="w-20 h-20 flex items-center justify-center rounded-2xl bg-white shadow-sm ring-1 ring-primary-100 text-primary-900" id="child-icon" set:html={iconHtml[first.child.icon].s48} />
               </div>
 
               <!-- Content -->
@@ -97,7 +100,7 @@ import { generationsExamples } from '../utils/generationsExamples';
           <div class="absolute left-1/2 top-0 bottom-0 w-1 -translate-x-1/2 bg-gradient-to-b from-accent-400 via-primary-600 to-[#74a892] z-20 hidden lg:block">
             <!-- Connection Icon -->
             <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-20 h-20 bg-white rounded-full shadow-brand flex items-center justify-center">
-              <span id="connection-icon" class="text-2xl transition-all duration-500">💬</span>
+              <span id="connection-icon" class="flex text-primary-900" set:html={iconHtml[first.connection.icon].s32} />
             </div>
 
             <!-- Connection Text (below icon) -->
@@ -135,9 +138,7 @@ import { generationsExamples } from '../utils/generationsExamples';
 
               <!-- Icon -->
               <div class="mb-6">
-                <div class="w-20 h-20 flex items-center justify-center text-5xl" id="adult-icon">
-                  💼
-                </div>
+                <div class="w-20 h-20 flex items-center justify-center rounded-2xl bg-white shadow-sm ring-1 ring-white/30 text-primary-900" id="adult-icon" set:html={iconHtml[first.adult.icon].s48} />
               </div>
 
               <!-- Content -->
@@ -157,7 +158,7 @@ import { generationsExamples } from '../utils/generationsExamples';
         <!-- Mobile Connection (shows on small screens) -->
         <div class="lg:hidden px-8 py-6 bg-gradient-to-r from-accent-400 via-primary-600 to-[#74a892] text-center">
           <div class="flex items-center justify-center gap-3">
-            <span id="connection-icon-mobile" class="text-2xl">💬</span>
+            <span id="connection-icon-mobile" class="flex items-center justify-center w-9 h-9 rounded-full bg-white text-primary-900" set:html={iconHtml[first.connection.icon].s24} />
             <p id="connection-text-mobile" class="text-sm font-semibold text-white">
               Daily Life Communication
             </p>
@@ -296,7 +297,7 @@ import { generationsExamples } from '../utils/generationsExamples';
   </div>
 </div>
 
-<script define:vars={{ examples: generationsExamples }}>
+<script define:vars={{ examples: generationsExamples, iconHtml }}>
   let currentIndex = 0;
   let autoPlayInterval;
   const AUTOPLAY_DELAY = 5000; // 5 seconds
@@ -353,23 +354,23 @@ import { generationsExamples } from '../utils/generationsExamples';
     if (!example) return;
 
     // Update category
-    if (categoryIcon) categoryIcon.textContent = example.child.icon;
+    if (categoryIcon) categoryIcon.innerHTML = iconHtml[example.child.icon].s28;
     if (categoryName) categoryName.textContent = example.category;
 
     // Update child content
-    if (childIcon) childIcon.textContent = example.child.icon;
+    if (childIcon) childIcon.innerHTML = iconHtml[example.child.icon].s48;
     if (childTitle) childTitle.textContent = example.child.title;
     if (childDescription) childDescription.textContent = example.child.description;
 
     // Update adult content
-    if (adultIcon) adultIcon.textContent = example.adult.icon;
+    if (adultIcon) adultIcon.innerHTML = iconHtml[example.adult.icon].s48;
     if (adultTitle) adultTitle.textContent = example.adult.title;
     if (adultDescription) adultDescription.textContent = example.adult.description;
 
     // Update connection
-    if (connectionIcon) connectionIcon.textContent = example.connection.icon;
+    if (connectionIcon) connectionIcon.innerHTML = iconHtml[example.connection.icon].s32;
     if (connectionText) connectionText.textContent = example.connection.text;
-    if (connectionIconMobile) connectionIconMobile.textContent = example.connection.icon;
+    if (connectionIconMobile) connectionIconMobile.innerHTML = iconHtml[example.connection.icon].s24;
     if (connectionTextMobile) connectionTextMobile.textContent = example.connection.text;
 
     // Update background images

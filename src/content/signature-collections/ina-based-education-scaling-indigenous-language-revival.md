@@ -48,13 +48,13 @@ Scalability doesn't just mean expansion—it means ensuring long-term sustainabi
 
 Here's how <span lang="haw">ʻĀina</span>-Based Education is a scalable model for Indigenous language revitalization:
 
-🔹 It is not bound by geography. Whether in the Arctic, the desert, the rainforest, or an urban setting, <span lang="haw">ʻĀina</span>-Based Education can be tailored to local geography, resources, and traditions, making it a versatile and adaptable model.
+- It is not bound by geography. Whether in the Arctic, the desert, the rainforest, or an urban setting, <span lang="haw">ʻĀina</span>-Based Education can be tailored to local geography, resources, and traditions, making it a versatile and adaptable model.
 
-🔹 It integrates naturally into existing cultural and educational structures. Instead of requiring new infrastructure, it works within existing community practices, schools, and learning spaces.
+- It integrates naturally into existing cultural and educational structures. Instead of requiring new infrastructure, it works within existing community practices, schools, and learning spaces.
 
-🔹 It supports intergenerational learning. Elders, parents, and children can all participate, increasing fluency across generations rather than limiting language learning to youth programs alone.
+- It supports intergenerational learning. Elders, parents, and children can all participate, increasing fluency across generations rather than limiting language learning to youth programs alone.
 
-🔹 It fosters economic and environmental sustainability. Many Indigenous communities are revitalizing traditional farming, fishing, and land management practices, making <span lang="haw">ʻĀina</span>-Based Education not just a pathway to linguistic sovereignty, but also to economic and food sovereignty.
+- It fosters economic and environmental sustainability. Many Indigenous communities are revitalizing traditional farming, fishing, and land management practices, making <span lang="haw">ʻĀina</span>-Based Education not just a pathway to linguistic sovereignty, but also to economic and food sovereignty.
 
 This combination of flexibility, cultural alignment, and real-world application makes <span lang="haw">ʻĀina</span>-Based Education one of the most promising large-scale models for Indigenous language revival.
 
@@ -66,7 +66,7 @@ Scaling doesn't mean copying and pasting a single approach across different cult
 
 Language revitalization works best when it is community-driven. Rather than relying solely on formal schooling, a scalable model must empower tribal leaders, educators, and families to integrate language into their daily lives and cultural practices.
 
-✅ Example: In <span lang="haw">Hawaiʻi</span>, community members organize land-based language camps where students live and breathe Hawaiian while learning traditional agriculture, navigation, and sustainability.
+Example: In <span lang="haw">Hawaiʻi</span>, community members organize land-based language camps where students live and breathe Hawaiian while learning traditional agriculture, navigation, and sustainability.
 
 How to Scale It:
 
@@ -80,9 +80,9 @@ How to Scale It:
 
 Not all Indigenous learners live in close-knit, land-based communities. Many are urban, displaced, or geographically spread out, making in-person immersion difficult.
 
-✅ Example: The <span lang="mi">Māori</span> language movement in New Zealand has developed digital land-based learning programs that blend online lessons with real-world activities.
+Example: The <span lang="mi">Māori</span> language movement in New Zealand has developed digital land-based learning programs that blend online lessons with real-world activities.
 
-✅ Example: The Wahta Mohawk Community and Languages 4 collaborated to develop a digital language curriculum that integrates augmented reality, representation, culture and storytelling​. Learners—whether local or distant—can access cross-platform lessons and engage with the Mohawk language.
+Example: The Wahta Mohawk Community and Languages 4 collaborated to develop a digital language curriculum that integrates augmented reality, representation, culture and storytelling. Learners—whether local or distant—can access cross-platform lessons and engage with the Mohawk language.
 
 How to Scale It:
 
@@ -94,7 +94,7 @@ How to Scale It:
 
 Indigenous language revitalization must be tied to economic sustainability for it to be sustainable. Communities need opportunities to use their language in work, business, and daily transactions—not just in schools.
 
-✅ Example: The Mohawk community in Akwesasne integrates language into agriculture and tourism-based businesses, ensuring that the language is used in markets, signage, and community life.
+Example: The Mohawk community in Akwesasne integrates language into agriculture and tourism-based businesses, ensuring that the language is used in markets, signage, and community life.
 
 How to Scale It:
 
@@ -128,11 +128,11 @@ These models show that scaling land-based Education is not just possible—it is
 
 <span lang="haw">ʻĀina</span>-Based Education is not just a method—it's a movement. A movement that recognizes that land, language, and identity are inseparable and that learning must happen outside of classrooms and in the places where language truly lives.
 
-🔹 To scale Indigenous language learning, we must:
+To scale Indigenous language learning, we must:
 
-- ✅ Empower communities to lead their language and land-based programs.
-- ✅ Use technology to connect remote learners while keeping language rooted in the land.
-- ✅ Tie language learning to sustainable economic opportunities.
+- Empower communities to lead their language and land-based programs.
+- Use technology to connect remote learners while keeping language rooted in the land.
+- Tie language learning to sustainable economic opportunities.
 
 The future of Indigenous language learning is not one-size-fits-all—it is place-based, community-driven, and adaptable.
 
@@ -162,4 +162,4 @@ De Cressac, Alex. "<span lang="mi">Te Reo Māori</span>: The Revival of a Langua
 
 Follow our journey, share your thoughts, and participate in the conversation. Let's keep languages vibrant together.
 
-Languages 4™ is more than a tool; it's a partner in the mission of preserving and revitalizing Indigenous languages. We invite reach out to us explore how our platform can support your language teaching goals. [\[Join the Conversation 📩 Subscribe to our Newsletter \]](https://lp.constantcontactpages.com/su/mXGZMZK) and take a step towards sustaining the rich heritage of Indigenous languages.
+Languages 4™ is more than a tool; it's a partner in the mission of preserving and revitalizing Indigenous languages. We invite reach out to us explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and take a step towards sustaining the rich heritage of Indigenous languages.

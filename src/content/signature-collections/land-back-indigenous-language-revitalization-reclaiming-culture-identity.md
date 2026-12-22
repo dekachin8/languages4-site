@@ -104,21 +104,21 @@ For Indigenous peoples, land is more than soil and trees—it’s language, cult
 
 ## 1. Government Policies & Land Reclamation Reports
 
-- [📌 Yellowhead Institute Red Paper Report](https://redpaper.yellowheadinstitute.org/wp-content/uploads/2019/10/red-paper-report-final.pdf) – Analyzes land dispossession and Indigenous governance.
-- [📌 Congressional Research Report on Indigenous Land Rights](https://crsreports.congress.gov/product/pdf/R/R46647) – U.S. federal policies on land restitution.
-- [📌 Denial of Indigenous Land Rights](https://redpaper.yellowheadinstitute.org/part-two-denial/) – Examination of historical and modern challenges to Land Back efforts.
-- [📌 Dawes Act - Wikipedia](https://en.wikipedia.org/wiki/Dawes_Act) – Overview of the U.S. policy that divided Indigenous lands and sold off "surplus" lands.
-- [📌 Indian Act - Wikipedia](https://en.wikipedia.org/wiki/Indian_Act) – Overview of the Canadian law governing Indigenous lands and sovereignty.
+- [Yellowhead Institute Red Paper Report](https://redpaper.yellowheadinstitute.org/wp-content/uploads/2019/10/red-paper-report-final.pdf) – Analyzes land dispossession and Indigenous governance.
+- [Congressional Research Report on Indigenous Land Rights](https://crsreports.congress.gov/product/pdf/R/R46647) – U.S. federal policies on land restitution.
+- [Denial of Indigenous Land Rights](https://redpaper.yellowheadinstitute.org/part-two-denial/) – Examination of historical and modern challenges to Land Back efforts.
+- [Dawes Act - Wikipedia](https://en.wikipedia.org/wiki/Dawes_Act) – Overview of the U.S. policy that divided Indigenous lands and sold off "surplus" lands.
+- [Indian Act - Wikipedia](https://en.wikipedia.org/wiki/Indian_Act) – Overview of the Canadian law governing Indigenous lands and sovereignty.
 
 ## 2. Historical & Legal Analysis
 
-- **Stuart, Paul.** “United States Indian Policy: From the Dawes Act to the American Indian Policy Review Commission.” Social Service Review, vol. 51, no. 3, 1977, pp. 451–63. JSTOR (📌 http://www.jstor.org/stable/30015511)
-- **Neville, Alan L., and Alyssa Kaye Anderson.** “The Diminishment of the Great Sioux Reservation: Treaties, Tricks, and Time.” Great Plains Quarterly, vol. 33, no. 4, 2013, pp. 237–51. JSTOR. (📌 http://www.jstor.org/stable/24467580)
-- **Ah.** “Infamous Indian Act.” Off Our Backs, vol. 11, no. 2, 1981, p. 5. JSTOR.(📌 http://www.jstor.org/stable/25793573)
-- **Ojha, Archana.** “Trail of Tears: Looking at Indigenous History of Canada (17th to 19th Centuries).” Proceedings of the Indian History Congress, vol. 64, 2003, pp. 1272–80. JSTOR.(📌 http://www.jstor.org/stable/44145555)
+- **Stuart, Paul.** “United States Indian Policy: From the Dawes Act to the American Indian Policy Review Commission.” Social Service Review, vol. 51, no. 3, 1977, pp. 451–63. JSTOR (http://www.jstor.org/stable/30015511)
+- **Neville, Alan L., and Alyssa Kaye Anderson.** “The Diminishment of the Great Sioux Reservation: Treaties, Tricks, and Time.” Great Plains Quarterly, vol. 33, no. 4, 2013, pp. 237–51. JSTOR. (http://www.jstor.org/stable/24467580)
+- **Ah.** “Infamous Indian Act.” Off Our Backs, vol. 11, no. 2, 1981, p. 5. JSTOR.(http://www.jstor.org/stable/25793573)
+- **Ojha, Archana.** “Trail of Tears: Looking at Indigenous History of Canada (17th to 19th Centuries).” Proceedings of the Indian History Congress, vol. 64, 2003, pp. 1272–80. JSTOR.(http://www.jstor.org/stable/44145555)
 
 ## Connect With Us
 
 Follow our journey, share your thoughts, and participate in the conversation. Let's keep languages vibrant together.
 
-Languages 4™ is more than a tool; it's a partner in the mission of preserving and revitalizing Indigenous languages. We invite you to reach out to us and explore how our platform can support your language teaching goals. [\[Join the Conversation 📩 Subscribe to our Newsletter \]](https://lp.constantcontactpages.com/su/mXGZMZK) and take a step towards sustaining the rich heritage of Indigenous languages.
+Languages 4™ is more than a tool; it's a partner in the mission of preserving and revitalizing Indigenous languages. We invite you to reach out to us and explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and take a step towards sustaining the rich heritage of Indigenous languages.

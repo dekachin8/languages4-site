@@ -12,6 +12,7 @@ interface Props {
 }
 
 const { modalId, formName, pdfPath, pdfFilename, title, description } = Astro.props;
+import Icon from './Icon.astro';
 ---
 
 <!-- Download Modal -->
@@ -142,10 +143,8 @@ const { modalId, formName, pdfPath, pdfFilename, title, description } = Astro.pr
 
     <!-- Success message (hidden by default) -->
     <div class="success-message hidden text-center">
-      <div class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-4">
-        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
-        </svg>
+      <div class="w-16 h-16 bg-primary-50 ring-1 ring-primary-100 rounded-full flex items-center justify-center mx-auto mb-4 text-primary-900">
+        <Icon name="check" size={40} />
       </div>
       <h3 class="font-display text-2xl font-bold text-primary-900 mb-2">
         Download Started!
