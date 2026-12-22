@@ -5,33 +5,41 @@
 // ~/shared/market/ops/content-system/library/languages4-icons/ (re-export, never hand-edit).
 //
 // Colors: ink = L4 Main Teal #183e4b (currentColor), accent = L4 Orange #c7522a.
-// Two looks from the same drawing:
-//   "line"  outlines only, orange accent (default)
-//   "soft"  the same outlines over a pale teal fill (#dbeef2, primary-100)
+// Three looks from the same drawing:
+//   "mixed" (default, Tim 12/22: "mostly outlines, but with some soft fills")
+//           outlines, with the pale teal fill only on the icons marked mixed
+//           (the closed "container" shapes: mail, backpack, briefcase, book,
+//           lodge, pot, heart). Chat, kite, leaf, roots and fire stay outlines
+//           (Tim named them as looking great).
+//   "line"  outlines only, orange accent
+//   "soft"  every icon's outlines over a pale teal fill (#dbeef2, primary-100)
 // Pieces marked B get the soft fill; pieces marked AF/AS are the accent (fill / stroke).
 
-export type IconStyle = 'line' | 'soft';
-export const DEFAULT_ICON_STYLE: IconStyle = 'line';
+export type IconStyle = 'line' | 'soft' | 'mixed';
+export const DEFAULT_ICON_STYLE: IconStyle = 'mixed';
 
 const B = 'style="fill:var(--l4-icon-fill,none)"';
 const AF = 'style="fill:var(--l4-icon-accent,#c7522a)"';
 const AS = 'style="stroke:var(--l4-icon-accent,#c7522a)"';
 
-export const ICONS: Record<string, { label: string; body: string }> = {
+export const ICONS: Record<string, { label: string; body: string; mixed?: boolean }> = {
   check: {
     label: 'Check',
     body: `<circle cx="12" cy="12" r="9" ${B}/><path d="M7.75 12.25l2.9 2.9 5.6-6.15" ${AS} stroke-width="2.1"/>`,
   },
   mail: {
     label: 'Newsletter',
+    mixed: true,
     body: `<rect x="3" y="5.5" width="18" height="13" rx="2" ${B}/><path d="M3.75 7.25l8.25 6.25 8.25-6.25" ${AS}/>`,
   },
   backpack: {
     label: 'School words',
+    mixed: true,
     body: `<path d="M9 7.5V5.75a3 3 0 0 1 6 0V7.5"/><rect x="5" y="7.5" width="14" height="13.5" rx="3.5" ${B}/><rect x="8.25" y="13.5" width="7.5" height="4.75" rx="1.4" ${AF}/><path d="M8.25 11h7.5"/>`,
   },
   briefcase: {
     label: 'Work words',
+    mixed: true,
     body: `<path d="M9 8V6.5A1.5 1.5 0 0 1 10.5 5h3A1.5 1.5 0 0 1 15 6.5V8"/><rect x="3.5" y="8" width="17" height="12" rx="2.5" ${B}/><path d="M3.5 13.25h6.75M13.75 13.25h6.75"/><rect x="10.25" y="11.75" width="3.5" height="3" rx="0.8" ${AF}/>`,
   },
   chat: {
@@ -52,6 +60,7 @@ export const ICONS: Record<string, { label: string; body: string }> = {
   },
   book: {
     label: 'Stories and legends',
+    mixed: true,
     body: `<path d="M12 6.5C10 5 7 4.5 3 5v13.5c4-.5 7 0 9 1.5 2-1.5 5-2 9-1.5V5c-4-.5-7 0-9 1.5z" ${B}/><path d="M12 6.5V20"/><path d="M15.5 5v6l1.5-1.1 1.5 1.1V4.75" ${AF}/>`,
   },
   voice: {
@@ -72,10 +81,12 @@ export const ICONS: Record<string, { label: string; body: string }> = {
   },
   lodge: {
     label: 'Community structure',
+    mixed: true,
     body: `<path d="M5 9.75V20.5h14V9.75" ${B}/><path d="M2.75 11.25L12 4l9.25 7.25"/><path d="M10 20.5v-4.75a2 2 0 0 1 4 0v4.75z" ${AF}/>`,
   },
   pot: {
     label: 'Arts and crafts',
+    mixed: true,
     body: `<path d="M8 3.75h8M9.25 3.75v2.75C6.25 8 4.5 10.5 4.5 13.5c0 4 3.25 6.75 7.5 6.75s7.5-2.75 7.5-6.75c0-3-1.75-5.5-4.75-7V3.75" ${B}/><path d="M5.25 11.75l1.9 1.9 1.9-1.9 1.95 1.9L12.9 11.75l1.95 1.9 1.95-1.9 1.9 1.9" ${AS} stroke-width="1.5"/>`,
   },
   fire: {
@@ -84,6 +95,7 @@ export const ICONS: Record<string, { label: string; body: string }> = {
   },
   heart: {
     label: 'Cultural continuity',
+    mixed: true,
     body: `<path d="M12 20s-7.75-4.6-7.75-10.25A4.25 4.25 0 0 1 12 7.4a4.25 4.25 0 0 1 7.75 2.35C19.75 15.4 12 20 12 20z" ${B}/><path d="M8.25 10.25a1.75 1.75 0 0 1 1.75-1.75" ${AS}/>`,
   },
 };
@@ -96,7 +108,8 @@ export function iconSvg(name: string, opts: { style?: IconStyle; size?: number |
   if (!icon) throw new Error(`l4Icons: no icon named "${name}"`);
   const style = opts.style ?? DEFAULT_ICON_STYLE;
   const size = opts.size ?? 24;
-  const fill = style === 'soft' ? '--l4-icon-fill:#dbeef2;' : '';
+  const filled = style === 'soft' || (style === 'mixed' && icon.mixed);
+  const fill = filled ? '--l4-icon-fill:#dbeef2;' : '';
   const a11y = opts.title ? `role="img" aria-label="${opts.title}"` : 'aria-hidden="true"';
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="${opts.cls ?? ''}" style="${fill}" ${a11y}>${icon.body}</svg>`;
 }
