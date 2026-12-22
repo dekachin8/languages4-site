@@ -16,6 +16,12 @@
 //   6. Emoji anywhere in page text (scripts and styles skipped). Use the drawn
 //      set in src/utils/l4Icons.ts (<Icon name="...">) instead.
 //   7. The stock checkmark path (Heroicons "M5 13l4 4L19 7"); use <Icon name="check">.
+//   8. Hidden characters in page text: zero-width spaces and joiners, word
+//      joiners, soft hyphens, stray byte-order marks, direction controls and
+//      Unicode tag characters. AI tools and copy-paste leave these behind, and
+//      some tools use them as invisible watermarks. Delete them in the source.
+//      Narrow and regular no-break spaces typed as characters are counted as a
+//      note only (French punctuation uses them on purpose).
 import { readdir, readFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { join, relative, extname, dirname, posix } from "node:path";
@@ -213,6 +219,46 @@ async function checkBrokenImages(files, htmlByFile) {
   }
 }
 
+// Hidden characters. A zero-width joiner inside an emoji sequence is normal,
+// so ZWJ counts only when it is not between two pictographs.
+const HIDDEN = [
+  ["zero-width space", /\u200B/gu],
+  ["zero-width non-joiner", /\u200C/gu],
+  ["zero-width joiner (outside emoji)", /(?<!\p{Extended_Pictographic}\uFE0F?)\u200D|\u200D(?!\p{Extended_Pictographic})/gu],
+  ["word joiner / invisible operators", /[\u2060-\u2064]/gu],
+  ["byte-order mark", /\uFEFF/gu],
+  ["soft hyphen", /\u00AD/gu],
+  ["Mongolian vowel separator", /\u180E/gu],
+  ["direction control", /[\u200E\u200F\u202A-\u202E\u2066-\u2069]/gu],
+  ["Unicode tag character", /[\u{E0000}-\u{E007F}]/gu],
+];
+const ODD_SPACES = /[\u00A0\u202F]/gu;
+const show = (t, i) => JSON.stringify(t.slice(Math.max(0, i - 30), i + 30).replace(/\s+/g, " "))
+  .replace(/[\u00A0\u00AD\u180E\u200B-\u200F\u202A-\u202F\u2060-\u2064\u2066-\u2069\uFEFF]|[\u{E0000}-\u{E007F}]/gu, "\u2588");
+
+function checkHiddenChars(htmlByFile) {
+  const kinds = new Map();
+  const hits = [];
+  let odd = 0;
+  const oddPages = new Set();
+  for (const [f, html] of htmlByFile) {
+    const text = html.replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, "").replace(/<[^>]+>/g, " ");
+    for (const [name, re] of HIDDEN) {
+      for (const m of text.matchAll(re)) {
+        kinds.set(name, (kinds.get(name) || 0) + 1);
+        if (hits.length < 15) hits.push(`${rel(f)}  ${name}: ${show(text, m.index)}`);
+      }
+    }
+    const n = (text.match(ODD_SPACES) || []).length;
+    if (n) { odd += n; oddPages.add(rel(f)); }
+  }
+  const total = [...kinds.values()].reduce((a, b) => a + b, 0);
+  line(`8. Hidden characters in page text: ${total}` +
+    (kinds.size ? ` (${[...kinds].map(([k, n]) => `${k} ${n}`).join(", ")})` : ""));
+  for (const h of hits) line(`     - ${h}`);
+  line(`   Note: ${odd} no-break spaces typed as characters on ${oddPages.size} pages (usually harmless).`);
+}
+
 async function main() {
   line("slop-check (report only; never blocks the build)");
   line("");
@@ -236,6 +282,8 @@ async function main() {
   checkTextEmoji(htmlByFile);
   line("");
   checkStockIcons(htmlByFile);
+  line("");
+  checkHiddenChars(htmlByFile);
 }
 
 main().catch((err) => {

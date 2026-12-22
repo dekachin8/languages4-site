@@ -82,7 +82,7 @@ Not all Indigenous learners live in close-knit, land-based communities. Many are
 
 Example: The <span lang="mi">Māori</span> language movement in New Zealand has developed digital land-based learning programs that blend online lessons with real-world activities.
 
-Example: The Wahta Mohawk Community and Languages 4 collaborated to develop a digital language curriculum that integrates augmented reality, representation, culture and storytelling​. Learners—whether local or distant—can access cross-platform lessons and engage with the Mohawk language.
+Example: The Wahta Mohawk Community and Languages 4 collaborated to develop a digital language curriculum that integrates augmented reality, representation, culture and storytelling. Learners—whether local or distant—can access cross-platform lessons and engage with the Mohawk language.
 
 How to Scale It:
 
