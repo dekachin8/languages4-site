@@ -13,7 +13,7 @@
 ### Brand Colors
 
 - **Primary (Teal):** `#183e4b` - Main brand color
-- **Accent (Orange):** `#c7522a` - CTAs and highlights
+- **Accent (Orange):** `#c7512a` - CTAs and highlights
 - **Blue:** `#005485` - Links and secondary actions
 - **Red:** `#d74a49` - Alerts
 - **Green:** `#74a892` - Success states

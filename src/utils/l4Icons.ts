@@ -4,7 +4,7 @@
 // throughout looks pretty suss"). Exports for content work live in the market library:
 // ~/shared/market/ops/content-system/library/languages4-icons/ (re-export, never hand-edit).
 //
-// Colors: ink = L4 Main Teal #183e4b (currentColor), accent = L4 Orange #c7522a.
+// Colors: ink = L4 Main Teal #183e4b (currentColor), accent = L4 Orange #c7512a.
 // Three looks from the same drawing:
 //   "mixed" (default, Tim 12/22: "mostly outlines, but with some soft fills")
 //           outlines, with the pale teal fill only on the icons marked mixed
@@ -20,8 +20,8 @@ export type IconStyle = 'line' | 'soft' | 'mixed';
 export const DEFAULT_ICON_STYLE: IconStyle = 'mixed';
 
 const B = 'style="fill:var(--l4-icon-fill,none)"';
-const AF = 'style="fill:var(--l4-icon-accent,#c7522a)"';
-const AS = 'style="stroke:var(--l4-icon-accent,#c7522a)"';
+const AF = 'style="fill:var(--l4-icon-accent,#c7512a)"';
+const AS = 'style="stroke:var(--l4-icon-accent,#c7512a)"';
 
 export const ICONS: Record<string, { label: string; body: string; mixed?: boolean }> = {
   check: {

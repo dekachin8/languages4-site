@@ -52,7 +52,7 @@ The return of Indigenous languages shows real strength and togetherness, with si
 
   
 
-Sivak L, Westhead S, Richards E, Atkinson S, Richards J, Dare H, Zuckermann G, Gee G, Wright M, Rosen A, et al. “Language Breathes Life”—Barngarla Community Perspectives on the Wellbeing Impacts of Reclaiming a Dormant Australian Aboriginal Language. International Journal of Environmental Research and Public Health. 2019; 16(20):3918. https://doi.org/10.3390/ijerph16203918
+Sivak L, Westhead S, Richards E, Atkinson S, Richards J, Dare H, Zuckermann G, Gee G, Wright M, Rosen A, et al. “Language Breathes Life”—Barngarla Community Perspectives on the Wellbeing Impacts of Reclaiming a Dormant Australian Aboriginal Language. International Journal of Environmental Research and Public Health. 2019; 16(20):3918. [doi:10.3390/ijerph16203918](https://doi.org/10.3390/ijerph16203918)
 
 ## Connect With Us
 

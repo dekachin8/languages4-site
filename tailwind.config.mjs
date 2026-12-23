@@ -23,9 +23,9 @@ export default {
           100: "#fdeae2",
           200: "#fad1c0",
           300: "#f6b094",
-          400: "#f08258",
+          400: "#f18660", // lightened from #f08258 for WCAG AA on primary-900 (4.55:1)
           500: "#e8632e",
-          600: "#c7522a", // L4 Orange (base)
+          600: "#c7512a", // L4 Orange (base) — was #c7522a; nudged for WCAG AA (4.53:1 on white, both ways)
           700: "#b84420",
           800: "#97391d",
           900: "#7c311d",
@@ -79,7 +79,7 @@ export default {
           300: "#dee2e6",
           400: "#ced4da",
           500: "#b1c0c9", // L4 Lt. Gray (base)
-          600: "#8b9ba6",
+          600: "#64737d", // darkened from #8b9ba6 (2.86:1) for WCAG AA text (4.9:1 on white)
           700: "#636466", // L4 Dk Gray (body text) — darkened from #7b7c7f for WCAG AA contrast
           800: "#495057",
           900: "#343a40",
@@ -285,7 +285,7 @@ export default {
             },
             blockquote: {
               backgroundColor: "#f9fafb",
-              borderLeftColor: "#C7522A",
+              borderLeftColor: "#C7512A",
               borderLeftWidth: "4px",
               padding: "1.5rem",
               margin: "2.5rem 0",
@@ -327,7 +327,7 @@ export default {
               borderTopWidth: "2px",
             },
             a: {
-              color: "#C7522A",
+              color: "#C7512A",
               textDecoration: "none",
               fontWeight: "500",
               "&:hover": {
@@ -355,7 +355,7 @@ export default {
               marginBottom: "0.75rem",
             },
             code: {
-              color: "#C7522A",
+              color: "#C7512A",
               fontWeight: "500",
               fontSize: "0.875rem",
             },
