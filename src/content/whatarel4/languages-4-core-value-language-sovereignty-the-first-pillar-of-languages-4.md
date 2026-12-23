@@ -1,6 +1,6 @@
 ---
 title: "Languages 4 Core Value - Language Sovereignty |  The First Pillar of Languages 4"
-description: "Discover the essence of language sovereignty in Indigenous communities. Languages 4™ champions their rights, emphasizing collaboration and respect in revitalization. Dive into our mission and learn..."
+description: "What language sovereignty means for Indigenous communities, and how Languages 4™ supports their rights through collaboration and respect."
 pubDate: 2023-06-15
 updatedDate: 2023-06-15
 heroImage: "/images/whatarel4/coreValues.gif"
@@ -19,7 +19,7 @@ tags:
   - "Property Rights"
   - "Articulation"
   - "Language Sovereignty"
-  - "Tribal Soveriegnty"
+  - "Tribal Sovereignty"
 ---
 
 ![Languages 4 Core Values Word Cloud](/images/whatarel4/coreValues.gif)
@@ -34,7 +34,7 @@ That's why promoting language sovereignty is one of the fundamental principles o
 
 ## Tim O'Hagan - Founder and President, Languages 4
 
-Ready to start? Come see how we bring tradition and new technology together to reimagine Indigenous language learning.
+Ready to get started? Join us as we rethink how Indigenous languages are taught and learned.
 
 [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK)
 

@@ -17,9 +17,10 @@ tags:
   - "traditional forest practices"
   - "Indigenous ecological knowledge"
   - "cultural preservation"
-  - "land-based education,"
+  - "land-based education"
   - "Indigenous representation"
   - "sustainable forestry"
+closingCta: true
 ---
 
 ![Hands planting a seedling in dark soil](/images/whatarel4/forest_revitalization.webp)
@@ -67,7 +68,7 @@ As we look to the future, integrating traditional practices into language and cu
 
 Drawing on these examples of Indigenous ecological knowledge, we can build language education programs that honor and preserve the deep connections between people, land, and language.
 
-## Community Feedback: The Heart of Our Work
+## Community Feedback
 
 Positive feedback from Indigenous communities and organizations tells us our approach is working and strengthens our commitment to being trustworthy partners in language reclamation. We welcome all feedback, so we can keep learning and improving as we pursue our mission.
 
@@ -87,5 +88,3 @@ Positive feedback from Indigenous communities and organizations tells us our app
 
   
 Follow our work, share your thoughts, and join the conversation. Let's keep these languages spoken.
-
-Languages 4™ is a partner in preserving and revitalizing Indigenous languages. Reach out to us to explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and help sustain Indigenous languages.

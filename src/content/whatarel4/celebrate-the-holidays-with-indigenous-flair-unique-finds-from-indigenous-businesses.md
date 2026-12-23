@@ -1,6 +1,6 @@
 ---
 title: "Celebrate the Holidays with Indigenous Flair: Unique Finds from Indigenous Businesses"
-description: "Explore our guide to Indigenous holiday gifts! Find authentic beadwork, vibrant art, eco-friendly fashion, and cultural treasures from Indigenous artisans."
+description: "A guide to Indigenous holiday gifts: beadwork, colorful art, eco-friendly body care, and clothing from Indigenous artists and businesses."
 pubDate: 2023-12-11
 updatedDate: 2023-12-11
 heroImage: "/images/whatarel4/haipazaza_header1.webp"
@@ -59,7 +59,7 @@ galleryImages:
 ![Beautiful Painted Card of Hummingbird from Mackenzie Brown](/images/whatarel4/Cards1.webp)
 
 ##   
-Kamamak (Mackenzie Brown Art): A Tapestry of Indigenous Art and Culture
+Kamamak (Mackenzie Brown Art): Cree Art and Culture
 
   
 
@@ -86,14 +86,14 @@ Beads and Beans (Lakota Bead Maker): Beadwork with a Heart
 
   
 
-**Behind the Brand:**-   100% Indigenous-owned, celebrating Nehiyaw culture with a sense of humor and identity.
+**The Beadsmith:**-   Keely Eagleshield from the Standing Rock Sioux Tribe combines traditional beadwork with environmental mindfulness.
 
-**Trendy Threads:**-   [Women's Clothing Line](https://therezlife.com/collections/womens-tee "Women's Clothing Line")
--   [Men's Clothing Collection](https://therezlife.com/collections/mens-collection "Men's Clothing Collection")
--   [Stylish Hats](https://therezlife.com/collections/snapbacks "Stylish Hats")
+**Beaded Wonders:**-   [Custom Beaded Hat](https://beadsxbeans.com/product/custom-beaded-hat/ "Custom Beaded Hat")
+-   [Forest Green Beaded Hoops](https://beadsxbeans.com/product/forest-green-cikayela-ksupi-changleska-beaded-hoops/ "Forest Green Beaded Hoops")
+-   [Beginner Beading Kits](https://beadsxbeans.com/product/beginner-beading-kits/ "Beginner Beading Kits")
 
-**Why They Rock:**-   Designs for everyone - cousins and allies alike!
--   Clothes that tell stories of pride, humor, and Indigenous identity.
+**Why It's Special:**-   Intricate designs with eco-friendly materials.
+-   A tribute to Indigenous heritage and sustainable art.
 
   
 
@@ -108,19 +108,19 @@ The REZ LIFE: Wear Your Pride
 
   
 
-**The Beadsmith:**-   Keely Eagleshield from the Standing Rock Sioux Tribe combines traditional beadwork with environmental mindfulness.
+**Behind the Brand:**-   100% Indigenous-owned, celebrating Nehiyaw culture with a sense of humor and identity.
 
-**Beaded Wonders:**-   [Custom Beaded Hat](https://beadsxbeans.com/product/custom-beaded-hat/ "Custom Beaded Hat")
--   [Forest Green Beaded Hoops](https://beadsxbeans.com/product/forest-green-cikayela-ksupi-changleska-beaded-hoops/ "Forest Green Beaded Hoops")
--   [Beginner Beading Kits](https://beadsxbeans.com/product/beginner-beading-kits/ "Beginner Beading Kits")
+**Trendy Threads:**-   [Women's Clothing Line](https://therezlife.com/collections/womens-tee "Women's Clothing Line")
+-   [Men's Clothing Collection](https://therezlife.com/collections/mens-collection "Men's Clothing Collection")
+-   [Stylish Hats](https://therezlife.com/collections/snapbacks "Stylish Hats")
 
-**Why It's Special:**-   Intricate designs with eco-friendly materials.
--   A tribute to Indigenous heritage and sustainable art.
+**Why They Rock:**-   Designs for everyone - cousins and allies alike!
+-   Clothes that tell stories of pride, humor, and Indigenous identity.
 
 ## **Wear Your Story:**[The REZ LIFE](https://therezlife.com/ "Shop Now at the Rez Life")
 
 ##   
-Wrapping Up: A Journey of Discovery
+Wrapping Up
 
   
 As we wrap up our festive tour of Indigenous businesses, remember that each purchase is a step towards honoring and supporting Indigenous cultures. This holiday season, let's choose gifts that carry stories and tradition. Happy shopping, and may your holidays be full of joy! 
@@ -129,7 +129,7 @@ As we wrap up our festive tour of Indigenous businesses, remember that each purc
 
 ## Tim O'Hagan - Founder and President, Languages 4
 
-Ready to start? Come see how we bring tradition and new technology together to reimagine Indigenous language learning.
+Ready to get started? Join us as we rethink how Indigenous languages are taught and learned.
 
 [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK)
 

@@ -1,6 +1,6 @@
 ---
 title: "Revitalizing Indigenous Languages Through Storytelling and Ceremonial Practices"
-description: "This article explores how Indigenous storytelling and ceremonial practices play a vital role in language revitalization, preserving cultural identity, and fostering community cohesion."
+description: "How Indigenous storytelling and ceremonial practices support language revitalization, preserve cultural identity, and strengthen community ties."
 pubDate: 2024-04-15
 updatedDate: 2024-04-18
 heroImage: "/images/whatarel4/ladies_haka.webp"
@@ -20,6 +20,7 @@ tags:
   - "Indigenous Identity"
   - "Cultural Representation"
   - "Heritage Continuity"
+closingCta: true
 ---
 
 ![Women with painted faces and chest tattoos performing a haka](/images/whatarel4/ladies_haka.webp)
@@ -92,5 +93,3 @@ Singhwi, A. (2017, May 9). Action and Meaning: Examining the Haka tradition of t
 
   
 Follow our work, share your thoughts, and join the conversation. Let's keep these languages spoken.
-
-Languages 4™ is a partner in preserving and revitalizing Indigenous languages. Reach out to us to explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and help sustain Indigenous languages.

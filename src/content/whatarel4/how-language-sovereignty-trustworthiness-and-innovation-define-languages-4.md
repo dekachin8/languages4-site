@@ -1,6 +1,6 @@
 ---
 title: "How Language Sovereignty, Trustworthiness, and Innovation Define Languages 4"
-description: "Discover Tim O'Hagan's journey with Languages 4, from ESL to Indigenous language revitalization, and his vision for Indigenous language reclamation."
+description: "Tim O'Hagan's path with Languages 4, from ESL to Indigenous language revitalization, and his vision for Indigenous language reclamation."
 pubDate: 2023-06-15
 updatedDate: 2023-06-15
 heroImage: "/images/whatarel4/CoreValues_Trustworthiness.webp"
@@ -36,7 +36,7 @@ In every collaboration, we aim to build strong, lasting, and ultimately trustwor
 
 Whether we’re working on a project or forging a partnership, we're dedicated to ensuring transparency and clarity in all interactions. From our business model to our pricing structure, everything is designed to be straightforward and upfront, eliminating hidden costs and ensuring our partners are always informed and confident in our collaboration.
 
-## Innovation | Embracing Technology in Language Learning
+## Innovation | Using Technology in Language Learning
 
 Language preservation is a traditional endeavor, but it can still rely on modern technology and thrive with it. At Languages 4, we strive to enhance our language curriculum through innovations like Advanced Speech Recognition and Augmented Reality while maximizing access and availability via cross-platform cloud-based delivery systems.
 
@@ -44,14 +44,14 @@ We integrate these technologies into our language learning tools, creating uniqu
 
 And this is just a small part of the innovation behind the platform. There is still much to learn, and more innovations to come. We continue to investigate A.I., machine learning, and other elements to always improve the efficacy and engagement of L4 projects.
 
-## **At Languages 4,** we believe in creating a language learning experience that is authentic, respectful, transparent, and innovative. Our core values (Language Sovereignty, Trustworthiness, and Innovation) are commitments we live by. They shape our work, guide our collaborations, and drive us toward our goal: to help Indigenous communities reclaim, preserve, and revitalize their precious languages. Stay tuned as we look at each of these core values in upcoming articles.Can you talk about a moment when you realized the profound impact of connecting Indigenous peoples to their heritage languages?
+## **At Languages 4,** we believe in creating a language learning experience that is authentic, respectful, transparent, and innovative. Our core values (Language Sovereignty, Trustworthiness, and Innovation) are commitments we live by. They shape our work, guide our collaborations, and drive us toward our goal: to help Indigenous communities reclaim, preserve, and revitalize their precious languages. Stay tuned as we look at each of these core values in upcoming articles.
 
   
   
 
 ## Tim O'Hagan - Founder and President, Languages 4
 
-Ready to start? Come see how we bring tradition and new technology together to reimagine Indigenous language learning.
+Ready to get started? Join us as we rethink how Indigenous languages are taught and learned.
 
 [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK)
 

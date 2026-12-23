@@ -1,6 +1,6 @@
 ---
 title: "Languages 4 - Stories that Shape Us | Narratives in Indigenous Language Revival"
-description: "This article explores the narratives and significance of Indigenous languages, focusing on their impact during World War I and II through the code talkers. It highlights the importance of Indigenous language revitalization, weaving in cultural identity, and the challenges faced by these communities."
+description: "How Indigenous languages shaped history, including the code talkers of World Wars I and II, and why revitalizing these languages matters today."
 pubDate: 2023-08-10
 heroImage: "/images/whatarel4/code_talkers.webp"
 heroImageAlt: "Archival World War II photo of two Navajo Code Talkers with a radio in the jungle"

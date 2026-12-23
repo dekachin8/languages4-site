@@ -1,6 +1,6 @@
 ---
 title: "2024: A Renewed Commitment to Language Sovereignty and Revitalizing Indigenous Languages with Languages 4™"
-description: "Join Languages 4 in embracing Indigenous language sovereignty for 2024. Discover our commitment to revitalizing and preserving ancestral languages and cultures"
+description: "Our 2024 commitment at Languages 4: support Indigenous language sovereignty and help revitalize and preserve ancestral languages and cultures."
 pubDate: 2024-02-28
 updatedDate: 2024-02-28
 heroImage: "/images/whatarel4/Elderly_Indigenous_Man_Tapestry.webp"
@@ -55,7 +55,7 @@ Language learning at Languages 4 covers grammar and vocabulary, and it also imme
   
 As we progress, our focus remains steadfast on expanding our reach, enhancing our methods, and enriching our collaborations. We teach languages, and through them we build connections and work toward a future where Indigenous languages thrive.
 
-## Join Us on This Transformative Journey
+## Join Us
 
   
 We invite you to join us. Whether you're a language learner, a supporter of Indigenous cultures, or someone looking to understand the significance of language sovereignty, your involvement makes a difference.
@@ -86,7 +86,7 @@ Languages 4™ is a partner in preserving and revitalizing Indigenous languages.
 
 ## Tim O'Hagan - Founder and President, Languages 4
 
-Ready to start? Come see how we bring tradition and new technology together to reimagine Indigenous language learning.
+Ready to get started? Join us as we rethink how Indigenous languages are taught and learned.
 
 [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK)
 

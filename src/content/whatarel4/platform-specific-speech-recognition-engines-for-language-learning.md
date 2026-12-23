@@ -20,6 +20,7 @@ tags:
   - "Deep Neural Network"
   - "Indigenous Representation"
   - "Kaldi Speech Recognition Toolkit"
+closingCta: true
 ---
 
 ![Hands holding a glowing cluster of phones, tablets and laptops](/images/whatarel4/mobile_devices_1000-1.webp)  
@@ -54,7 +55,7 @@ On the other hand, VOSK's ability to be customized makes it a powerful tool for 
 
 Speech recognition technology has transformed language learning, making it more interactive and accessible. Apple's and VOSK's engines provide unique strengths, catering to different needs and preferences. Apple offers a smooth, integrated experience for iOS users, while VOSK's flexibility and open-source nature provide useful tools for developers working on Indigenous language projects. As both platforms continue to evolve, they promise even more possibilities for supporting language learners worldwide, especially in preserving and revitalizing Indigenous languages.
 
-## Community Feedback: The Heart of Our Work
+## Community Feedback
 
 Positive feedback from Indigenous communities and organizations tells us our approach is working and strengthens our commitment to being trustworthy partners in language reclamation. We welcome all feedback, so we can keep learning and improving as we pursue our mission.
 
@@ -64,7 +65,7 @@ Positive feedback from Indigenous communities and organizations tells us our app
 
 ## References:
 
-(1)DApple Inc. (2020). "About speech recognition on Apple devices." Retrieved from [Apple Support.](https://support.apple.com/en-us/HT207935)
+(1) Apple Inc. (2020). "About speech recognition on Apple devices." Retrieved from [Apple Support.](https://support.apple.com/en-us/HT207935)
 
 (2) VOSK. (n.d.). "VOSK Speech Recognition Toolkit." Retrieved from [VOSK GitHub.](https://github.com/alphacep/vosk-api)
 
@@ -76,5 +77,3 @@ Positive feedback from Indigenous communities and organizations tells us our app
 
   
 Follow our work, share your thoughts, and join the conversation. Let's keep these languages spoken.
-
-Languages 4™ is a partner in preserving and revitalizing Indigenous languages. Reach out to us to explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and help sustain Indigenous languages.

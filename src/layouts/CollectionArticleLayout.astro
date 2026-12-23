@@ -149,6 +149,7 @@ const formattedDate = new Intl.DateTimeFormat('en-US', {
 
           <div class={proseClass}>
             <Content />
+            <slot name="post-content" />
           </div>
 
           {galleryImages.length > 0 && (

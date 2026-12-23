@@ -27,6 +27,7 @@ galleryImages:
     alt: "Manuelito Wheeler in front of a shelf of Star Wars figures"
   - src: "/images/whatarel4/Navajo_starwars_poster.webp"
     alt: "Poster for the Navajo-language premiere of Star Wars Episode IV in Window Rock, July 2013"
+closingCta: true
 ---
 
 ![Still from the Navajo-language dub of Star Wars: Princess Leia with R2-D2 and the Navajo title on screen](/images/whatarel4/Leah_R2D2_Navajo.webp)
@@ -37,7 +38,7 @@ galleryImages:
 
 One of the most inspiring stories of cultural preservation and creativity comes from Manuelito Wheeler, a longtime Star Wars fan and the director of the Navajo Nation Museum. With his wife Jennifer, Wheeler made it their life's mission to celebrate and protect the Navajo language. Together, they achieved a remarkable feat: they translated and dubbed the entirety of "Star Wars: A New Hope" into the Navajo language, also known as <span lang="nv">Diné Bizaad</span>.
 
-## A Journey of Dedication and Hope
+## Sixteen Years of Persistence
 
 Wheeler's effort began in 1996 with the simple idea of bringing the beloved film into the Navajo language. For years, he reached out to Lucasfilm, determined to make his dream a reality. It took sixteen years of persistence, but in 2012, Lucasfilm finally responded, and the project took off. Wheeler's persistence produced a translation that still matters to the Navajo Nation and to audiences around the world.
 
@@ -91,5 +92,3 @@ Through projects like the Navajo-language "A New Hope," we celebrate the resilie
 
   
 Follow our work, share your thoughts, and join the conversation. Let's keep these languages spoken.
-
-Languages 4™ is a partner in preserving and revitalizing Indigenous languages. Reach out to us to explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and help sustain Indigenous languages.

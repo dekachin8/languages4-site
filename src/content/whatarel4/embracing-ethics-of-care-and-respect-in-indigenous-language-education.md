@@ -1,6 +1,6 @@
 ---
-title: "Embracing Ethics of Care and Respect in Indigenous Language Education"
-description: "This article explores how integrating traditional courtesies and cultural protocols into Indigenous language education fosters ethics of care and respect, enhancing both learning outcomes and community cohesion."
+title: "Ethics of Care and Respect in Indigenous Language Education"
+description: "How traditional courtesies and cultural protocols bring care and respect into Indigenous language education, improving learning and community ties."
 pubDate: 2024-04-15
 updatedDate: 2024-04-18
 heroImage: "/images/whatarel4/Indigenous_Family_Circle-800.400.webp"
@@ -20,6 +20,7 @@ tags:
   - "Indigenous Identity"
   - "Cultural Representation"
   - "Ethics of care"
+closingCta: true
 ---
 
 ![Family sharing a meal by candlelight](/images/whatarel4/family_eating800.400.webp)
@@ -67,5 +68,3 @@ Thoughtful incorporation of Indigenous lifeways, values, and everyday realities 
 
   
 Follow our work, share your thoughts, and join the conversation. Let's keep these languages spoken.
-
-Languages 4™ is a partner in preserving and revitalizing Indigenous languages. Reach out to us to explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and help sustain Indigenous languages.

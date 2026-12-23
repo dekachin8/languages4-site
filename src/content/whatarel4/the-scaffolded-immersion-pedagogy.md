@@ -15,10 +15,10 @@ tags:
   - "Indigenous Languages"
   - "Language Preservation"
   - "Languages 4 Generations"
-  - "Healthy Eating"
+  - "Curriculum"
   - "Reclamation"
-  - "Food Sovereignty"
+  - "Instruction"
   - "Culture"
-  - "Native Foods"
+  - "confident communication"
 ---
 

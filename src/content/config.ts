@@ -17,6 +17,8 @@ const whatarel4Collection = defineCollection({
     tags: z.array(z.string()).default([]),
     featured: z.boolean().default(false),
     draft: z.boolean().default(false),
+    // Render the shared closing paragraph (components/ClosingCta.astro) after the body
+    closingCta: z.boolean().default(false),
     // Optional image gallery at bottom of article
     galleryImages: z
       .array(

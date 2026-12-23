@@ -1,6 +1,6 @@
 ---
 title: "Introducing Languages 4 Generations™ | Cross-generational Communication Must Be a Top Priority"
-description: "Languages 4 Generations™, fostering intergenerational learning and storytelling to revitalize and preserve Indigenous languages for future generations."
+description: "Languages 4 Generations™ supports intergenerational learning and storytelling to revitalize and preserve Indigenous languages for future generations."
 pubDate: 2023-05-08
 updatedDate: 2023-05-08
 heroImage: "/images/platform/03-storytelling.webp"

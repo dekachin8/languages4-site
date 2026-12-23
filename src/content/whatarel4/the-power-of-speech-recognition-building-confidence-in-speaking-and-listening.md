@@ -26,13 +26,14 @@ galleryImages:
     alt: "Woman and young girl doing schoolwork together at a table"
   - src: "/images/whatarel4/karate_duo800x500.webp"
     alt: "Man and small boy in martial arts uniforms bowing to each other"
+closingCta: true
 ---
 
   
 
 This technology captures a fundamental truth of language learning: the power of comfortable, contained spaces where learners can explore language without fear of mistakes. It gives learners a safe place to practice, which builds security and confidence.
 
-## My Personal Journey:
+## My Own Experience:
 
 My own language learning was shaped by two powerful experiences of “immersive” learning. I’ve had the privilege of learning two distinct languages, Spanish and Haitian Creole, both from significant time spent in their home countries. In both experiences, my initial “teachers” were my youngest hosts and siblings, at three years old, first Maria José in Colombia and later Jephte in Haiti. Through their patient and intuitive teaching, both became my playmates and my language guides.
 
@@ -57,5 +58,3 @@ where words can be spoken, repeated, and explored freely. Speech recognition tec
 ## Connect With Us
 
 Follow our work, share your thoughts, and join the conversation. Let's keep these languages spoken.
-
-Languages 4™ is a partner in preserving and revitalizing Indigenous languages. Reach out to us to explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and help sustain Indigenous languages.

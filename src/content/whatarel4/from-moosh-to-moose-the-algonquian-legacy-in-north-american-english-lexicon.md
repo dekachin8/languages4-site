@@ -20,6 +20,7 @@ tags:
   - "Indigenous Identity"
   - "Impact"
   - "Language is Cool"
+closingCta: true
 ---
 
 ![Bull moose in a snowy meadow, with a Languages 4 banner](/images/whatarel4/Moose_Etymology.webp)
@@ -29,7 +30,3 @@ Now, let's tackle a quirky linguistic twist! Ever wondered why the plural of "go
 This tidbit of language history points to a broader truth: Indigenous languages and peoples have shaped North American English and culture in ways we often don't notice but should celebrate. Each word we use carries a story, heritage, and connection far beyond our known boundaries. So next time we mention a "moose," let's remember the Indigenous heritage that still shapes our language today.
 
 * * *
-
-## Languages 4™
-
-is a partner in preserving and revitalizing Indigenous languages. Reach out to us to explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and help sustain Indigenous languages.

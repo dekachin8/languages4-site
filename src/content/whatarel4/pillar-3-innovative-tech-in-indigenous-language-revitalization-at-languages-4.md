@@ -1,6 +1,6 @@
 ---
 title: "Pillar 3 | Innovative Tech in Indigenous Language Revitalization at Languages 4"
-description: "Languages 4 harnesses cutting-edge tech like Advanced Speech Recognition and Augmented Reality to make Indigenous language learning engaging and accessible."
+description: "Languages 4 uses Advanced Speech Recognition and Augmented Reality to make Indigenous language learning engaging and accessible."
 pubDate: 2023-06-15
 updatedDate: 2023-06-15
 heroImage: "/images/whatarel4/Smash_VirtualReality.webp"

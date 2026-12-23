@@ -1,6 +1,6 @@
 ---
-title: "Languages 4 - Embracing Culture in Language | The Role of Indigenous Representation in Language Revitalization"
-description: "This article explores the significance of Indigenous representation in language revitalization. It emphasizes the importance of culturally relevant teaching methods and discusses how Languages 4™ integrates Indigenous culture into language learning to foster positive identity, belonging, and engagement among learners."
+title: "Languages 4 - Culture in Language | The Role of Indigenous Representation in Language Revitalization"
+description: "Why Indigenous representation matters in language revitalization, and how Languages 4™ brings Indigenous culture into lessons to build identity and belonging."
 pubDate: 2024-05-01
 updatedDate: 2024-05-10
 heroImage: "/images/whatarel4/Sheep_MonumentValley800.450.webp"
@@ -47,7 +47,7 @@ Understanding the need for culturally relevant teaching, Languages 4™ adopts a
 
 These tailored projects make a real difference. With familiar elements, learning becomes more engaging and effective. It stops being only an academic exercise and becomes a way to connect with one's roots.
 
-## Safeguarding the Tapestry of Culture and Language
+## Safeguarding Culture and Language
 
 Languages 4™ goes beyond adding local elements. Positive identity is tied to a full understanding of one's culture, so we make sure learners feel connected and represented at every stage. As learners use the Languages 4™ platform, they take up a culture along with a language, rekindling connections that time and modernity have dimmed.
 
