@@ -1,4 +1,5 @@
 ---
+import Icon from '../../components/Icon.astro';
 import { getCollection } from 'astro:content';
 import type { CollectionEntry } from 'astro:content';
 import MainLayout from '../../layouts/MainLayout.astro';
@@ -66,9 +67,7 @@ const shareTitle = `${title} - Languages 4 Newsletter`;
       <!-- Articles Index -->
       <div class="bg-white rounded-lg shadow-brand p-8 mb-8">
         <h2 class="text-2xl font-display font-bold text-primary-900 mb-6 flex items-center gap-3">
-          <svg class="w-6 h-6 text-accent-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path>
-          </svg>
+          <Icon name="list" size={24} class="w-6 h-6 text-accent-600" />
           In This Issue
         </h2>
         
@@ -90,13 +89,9 @@ const shareTitle = `${title} - Languages 4 Newsletter`;
           rel="noopener noreferrer"
           class="inline-flex items-center gap-3 px-8 py-4 bg-accent-600 text-white font-semibold rounded-lg hover:bg-accent-700 transition-all transform hover:scale-105 shadow-lg hover:shadow-xl text-lg"
         >
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
-          </svg>
+          <Icon name="mail" size={24} class="w-6 h-6 [--l4-icon-accent:currentColor]" style="line" />
           Read Full Newsletter
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
-          </svg>
+          <Icon name="external" size={20} class="w-5 h-5 [--l4-icon-accent:currentColor]" style="line" />
         </a>
         <p class="text-sm text-neutral-600 mt-3">Opens in new window</p>
       </div>
@@ -118,9 +113,7 @@ const shareTitle = `${title} - Languages 4 Newsletter`;
               href={`/newsletters/volume-${prevVolume.data.volumeNumber}`}
               class="inline-flex items-center gap-2 text-primary-700 hover:text-accent-600 transition-colors group"
             >
-              <svg class="w-5 h-5 transform group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
-              </svg>
+              <Icon name="chevron-left" size={20} class="w-5 h-5 transform group-hover:-translate-x-1 transition-transform" />
               <span class="hidden sm:inline">Volume {prevVolume.data.volumeNumber}</span>
               <span class="sm:hidden">Prev</span>
             </a>
@@ -135,9 +128,7 @@ const shareTitle = `${title} - Languages 4 Newsletter`;
             href="/newsletters"
             class="inline-flex items-center gap-2 px-4 py-2 bg-primary-50 text-primary-700 rounded-lg hover:bg-primary-100 transition-colors font-semibold"
           >
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 10h16M4 14h16M4 18h16"></path>
-            </svg>
+            <Icon name="list" size={20} class="w-5 h-5" />
             All Volumes
           </a>
         </div>
@@ -151,9 +142,7 @@ const shareTitle = `${title} - Languages 4 Newsletter`;
             >
               <span class="hidden sm:inline">Volume {nextVolume.data.volumeNumber}</span>
               <span class="sm:hidden">Next</span>
-              <svg class="w-5 h-5 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
-              </svg>
+              <Icon name="chevron-right" size={20} class="w-5 h-5 transform group-hover:translate-x-1 transition-transform" />
             </a>
           ) : (
             <div></div>

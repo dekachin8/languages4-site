@@ -1,4 +1,5 @@
 ---
+import Icon from '../components/Icon.astro';
 import MainLayout from '../layouts/MainLayout.astro';
 import ShowcaseLoader from '../components/ShowcaseLoader.astro';
 import FeaturedStoriesCarousel from '../components/FeaturedStoriesCarousel.astro';
@@ -107,13 +108,8 @@ const featuredToShow = featured.length > 0 ? featured : allTestimonials.slice(0,
           aria-label="Pause image slideshow"
           aria-pressed="false"
         >
-          <svg class="hero-pause-icon w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-            <rect x="6" y="5" width="4" height="14" rx="1"/>
-            <rect x="14" y="5" width="4" height="14" rx="1"/>
-          </svg>
-          <svg class="hero-play-icon w-4 h-4 hidden" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M8 5v14l11-7z"/>
-          </svg>
+          <Icon name="pause" size={16} class="hero-pause-icon w-4 h-4" />
+          <Icon name="play" size={16} class="hero-play-icon w-4 h-4 hidden" />
         </button>
       </div>
       
@@ -166,13 +162,9 @@ const featuredToShow = featured.length > 0 ? featured : allTestimonials.slice(0,
           rel="noopener noreferrer"
           class="group flex items-center justify-center gap-2 text-brand-blue font-semibold hover:text-accent-600 transition-colors"
         >
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
-          </svg>
+          <Icon name="mail" size={20} class="w-5 h-5" />
           <span>Subscribe to the newsletter</span>
-          <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
-          </svg>
+          <Icon name="arrow-right" size={16} class="w-4 h-4 transition-transform group-hover:translate-x-1" />
         </a>
       </div>
 

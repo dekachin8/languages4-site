@@ -59,9 +59,7 @@ import Icon from './Icon.astro';
 
             <!-- Center overlap area -->
             <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-20 h-20 sm:w-28 sm:h-28 md:w-32 md:h-32 rounded-full bg-gradient-to-br from-primary-600/30 via-[#74a892]/30 to-accent-600/30 border border-white/50 sm:border-2 flex items-center justify-center backdrop-blur-md z-20">
-            <svg class="w-10 h-10 sm:w-14 sm:h-14 md:w-16 md:h-16 text-primary-900" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clip-rule="evenodd"/>
-            </svg>
+            <Icon name="heart" size={40} class="w-10 h-10 sm:w-14 sm:h-14 md:w-16 md:h-16 text-primary-900" />
             </div>
         </div>
         </div>
@@ -72,9 +70,7 @@ import Icon from './Icon.astro';
         <div class="group relative bg-white rounded-xl p-6 shadow-[0_10px_40px_rgba(0,0,0,0.08)] border-l-4 border-primary-600 transition-all duration-300 hover:shadow-[0_15px_50px_rgba(0,0,0,0.12)] hover:-translate-x-2">
           <div class="flex items-start gap-4">
             <div class="w-12 h-12 bg-primary-600 rounded-xl flex items-center justify-center flex-shrink-0 shadow-brand">
-              <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
-              </svg>
+              <Icon name="shield" size={24} class="w-6 h-6 text-white [--l4-icon-accent:currentColor]" style="line" />
             </div>
             <div class="flex-1">
               <h3 class="font-display text-xl font-bold text-primary-900 mb-2">Language Sovereignty</h3>
@@ -89,9 +85,7 @@ import Icon from './Icon.astro';
         <div class="group relative bg-white rounded-xl p-6 shadow-[0_10px_40px_rgba(0,0,0,0.08)] border-l-4 border-accent-600 transition-all duration-300 hover:shadow-[0_15px_50px_rgba(0,0,0,0.12)] hover:-translate-x-2">
           <div class="flex items-start gap-4">
             <div class="w-12 h-12 bg-accent-600 rounded-xl flex items-center justify-center flex-shrink-0 shadow-brand-orange">
-              <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
-              </svg>
+              <Icon name="idea" size={24} class="w-6 h-6 text-white [--l4-icon-accent:currentColor]" style="line" />
             </div>
             <div class="flex-1">
               <h3 class="font-display text-xl font-bold text-primary-900 mb-2">Innovation</h3>
@@ -106,9 +100,7 @@ import Icon from './Icon.astro';
         <div class="group relative bg-white rounded-xl p-6 shadow-[0_10px_40px_rgba(0,0,0,0.08)] border-l-4 border-[#74a892] transition-all duration-300 hover:shadow-[0_15px_50px_rgba(0,0,0,0.12)] hover:-translate-x-2">
           <div class="flex items-start gap-4">
             <div class="w-12 h-12 bg-[#74a892] rounded-xl flex items-center justify-center flex-shrink-0 shadow-brand">
-              <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
-              </svg>
+              <Icon name="council" size={24} class="w-6 h-6 text-white [--l4-icon-accent:currentColor]" style="line" />
             </div>
             <div class="flex-1">
               <h3 class="font-display text-xl font-bold text-primary-900 mb-2">Trustworthiness</h3>
@@ -142,9 +134,7 @@ import Icon from './Icon.astro';
             id="download-values-btn"
             class="inline-flex items-center gap-3 py-4 px-8 bg-white text-primary-900 rounded-lg font-bold text-lg transition-all duration-300 hover:bg-neutral-100 hover:-translate-y-1 hover:shadow-xl"
           >
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
-            </svg>
+            <Icon name="download" size={24} class="w-6 h-6" />
             Download Our Core Values Guide
           </button>
         </div>
@@ -163,17 +153,13 @@ import Icon from './Icon.astro';
       class="absolute top-4 right-4 text-neutral-400 hover:text-neutral-600 transition-colors"
       aria-label="Close"
     >
-      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-      </svg>
+      <Icon name="close" size={24} class="w-6 h-6" />
     </button>
 
     <!-- Modal content -->
     <div class="text-center mb-6">
       <div class="w-16 h-16 bg-primary-600 rounded-full flex items-center justify-center mx-auto mb-4">
-        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
-        </svg>
+        <Icon name="download" size={32} class="w-8 h-8 text-white [--l4-icon-accent:currentColor]" style="line" />
       </div>
       <h3 class="font-display text-2xl font-bold text-primary-900 mb-2">
         Download Core Values Guide

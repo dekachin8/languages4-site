@@ -1,4 +1,5 @@
 ---
+import Icon from './Icon.astro';
 // TeamMemberModal.astro - Modal overlay for team member bios
 // Opens from a team card click
 interface Props {
@@ -39,9 +40,7 @@ const { id, name, title, bio, initials, colorClass, photoUrl } = Astro.props;
         class="absolute top-4 right-4 z-10 w-10 h-10 flex items-center justify-center rounded-full bg-white/90 hover:bg-white text-primary-900 transition-all duration-200 hover:scale-110 shadow-lg"
         aria-label="Close modal"
       >
-        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-        </svg>
+        <Icon name="close" size={24} class="w-6 h-6" />
       </button>
       
       <!-- Modal Content Grid -->

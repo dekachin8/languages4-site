@@ -1,4 +1,5 @@
 ---
+import Icon from './Icon.astro';
 // TestimonialPullQuote.astro - Large pull quote to break up sections
 // Minimal design, maximum impact
 import type { Testimonial } from '../utils/testimonials.ts';
@@ -32,9 +33,7 @@ const alignmentClasses = {
     
     <!-- Large Quote Mark -->
     <div class={`text-accent-600/20 mb-4 ${alignment === 'center' ? 'flex justify-center' : alignment === 'right' ? 'flex justify-end' : ''}`}>
-      <svg class="w-12 h-12 md:w-16 md:h-16" fill="currentColor" viewBox="0 0 24 24">
-        <path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z"/>
-      </svg>
+      <Icon name="quote" size={48} class="w-12 h-12 md:w-16 md:h-16" />
     </div>
 
     <!-- Quote Text -->

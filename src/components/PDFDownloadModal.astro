@@ -23,17 +23,13 @@ import Icon from './Icon.astro';
       class="modal-close absolute top-4 right-4 text-neutral-400 hover:text-neutral-600 transition-colors"
       aria-label="Close"
     >
-      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-      </svg>
+      <Icon name="close" size={24} class="w-6 h-6" />
     </button>
 
     <!-- Modal content -->
     <div class="text-center mb-6">
       <div class="w-16 h-16 bg-primary-600 rounded-full flex items-center justify-center mx-auto mb-4">
-        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
-        </svg>
+        <Icon name="download" size={32} class="w-8 h-8 text-white [--l4-icon-accent:currentColor]" style="line" />
       </div>
       <h3 class="font-display text-2xl font-bold text-primary-900 mb-2">
         {title}

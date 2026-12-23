@@ -1,4 +1,5 @@
 ---
+import Icon from './Icon.astro';
 interface Crumb {
   name: string;
   url?: string;
@@ -41,9 +42,7 @@ const schema = {
           </li>
           {i < items.length - 1 && (
             <li aria-hidden="true">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
-              </svg>
+              <Icon name="chevron-right" size={16} class="w-4 h-4" />
             </li>
           )}
         </>

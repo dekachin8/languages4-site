@@ -1,4 +1,5 @@
 ---
+import Icon from '../components/Icon.astro';
 // about.astro - About Languages 4 page
 // Mission-driven page showcasing leadership, values, and company story
 import MainLayout from '../layouts/MainLayout.astro';
@@ -154,9 +155,7 @@ const coreValuesArticles = [
           <!-- Read More Button -->
           <button class="inline-flex items-center gap-2 text-primary-600 font-semibold text-sm transition-all duration-300 hover:gap-3 group-hover:text-accent-600">
             Read More
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
-            </svg>
+            <Icon name="chevron-right" size={16} class="w-4 h-4" />
           </button>
         </div>
       </div>
@@ -182,9 +181,7 @@ const coreValuesArticles = [
           <!-- Read More Button -->
           <button class="inline-flex items-center gap-2 text-primary-600 font-semibold text-sm transition-all duration-300 hover:gap-3 group-hover:text-accent-600">
             Read More
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
-            </svg>
+            <Icon name="chevron-right" size={16} class="w-4 h-4" />
           </button>
         </div>
       </div>
@@ -212,9 +209,7 @@ const coreValuesArticles = [
           <!-- Read More Button -->
           <button class="inline-flex items-center gap-2 text-primary-600 font-semibold text-sm transition-all duration-300 hover:gap-3 group-hover:text-accent-600">
             Read More
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
-            </svg>
+            <Icon name="chevron-right" size={16} class="w-4 h-4" />
           </button>
         </div>
       </div>
@@ -242,9 +237,7 @@ const coreValuesArticles = [
           <!-- Read More Button -->
           <button class="inline-flex items-center gap-2 text-primary-600 font-semibold text-sm transition-all duration-300 hover:gap-3 group-hover:text-accent-600">
             Read More
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
-            </svg>
+            <Icon name="chevron-right" size={16} class="w-4 h-4" />
           </button>
         </div>
       </div>
@@ -267,9 +260,7 @@ const coreValuesArticles = [
         <!-- Language Sovereignty -->
         <div class="text-center">
           <div class="w-16 h-16 bg-white/10 rounded-xl flex items-center justify-center mx-auto mb-4 backdrop-blur-sm">
-            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
-            </svg>
+            <Icon name="shield" size={32} class="w-8 h-8 text-white [--l4-icon-accent:currentColor]" style="line" />
           </div>
           <h3 class="font-display text-xl font-bold text-white mb-2">Language Sovereignty</h3>
           <p class="text-white/90 text-sm">Indigenous peoples control their languages, knowledge, and teaching methods.</p>
@@ -278,9 +269,7 @@ const coreValuesArticles = [
         <!-- Trustworthiness -->
         <div class="text-center">
           <div class="w-16 h-16 bg-white/10 rounded-xl flex items-center justify-center mx-auto mb-4 backdrop-blur-sm">
-            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
-            </svg>
+            <Icon name="council" size={32} class="w-8 h-8 text-white [--l4-icon-accent:currentColor]" style="line" />
           </div>
           <h3 class="font-display text-xl font-bold text-white mb-2">Trustworthiness</h3>
           <p class="text-white/90 text-sm">We prioritize transparency, long-term partnerships, and delivering on our promises.</p>
@@ -289,9 +278,7 @@ const coreValuesArticles = [
         <!-- Innovation -->
         <div class="text-center">
           <div class="w-16 h-16 bg-white/10 rounded-xl flex items-center justify-center mx-auto mb-4 backdrop-blur-sm">
-            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
-            </svg>
+            <Icon name="idea" size={32} class="w-8 h-8 text-white [--l4-icon-accent:currentColor]" style="line" />
           </div>
           <h3 class="font-display text-xl font-bold text-white mb-2">Innovation</h3>
           <p class="text-white/90 text-sm">We use advanced speech recognition, augmented reality, and cross-platform learning to support language reclamation.</p>
@@ -303,9 +290,7 @@ const coreValuesArticles = [
           data-modal-trigger="core-values-modal"
           class="inline-flex items-center gap-3 py-4 px-8 bg-white text-primary-900 rounded-lg font-bold text-lg transition-all duration-300 hover:bg-neutral-100 hover:-translate-y-1 hover:shadow-xl cursor-pointer"
         >
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
-          </svg>
+          <Icon name="download" size={24} class="w-6 h-6" />
           Download Our Core Values Guide
         </button>
       </div>
@@ -349,9 +334,7 @@ const coreValuesArticles = [
           class="inline-flex items-center gap-2 text-primary-600 font-semibold text-lg transition-all duration-300 hover:gap-3"
         >
           View All Articles
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
-          </svg>
+          <Icon name="arrow-right" size={20} class="w-5 h-5" />
         </a>
       </div>
     </div>
