@@ -1,6 +1,6 @@
 ---
 title: "Breathing Life into Language: The Heartbeat of Culture in Curriculum"
-description: "This article explores the deep connection between language and culture in Indigenous language revitalization and how culturally integrated curricula foster stronger emotional bonds with language learning."
+description: "How language and culture connect in Indigenous language revitalization, and why lessons that include culture build stronger bonds with the language."
 pubDate: 2024-04-29
 updatedDate: 2024-05-02
 heroImage: "/images/whatarel4/quechua_women.webp"
@@ -20,6 +20,7 @@ tags:
   - "language revitalization"
   - "language education"
   - "Story-Telling"
+closingCta: true
 ---
 
 ![Women in bright woven clothing and hats sitting on a stone wall](/images/whatarel4/quechua_women.webp)
@@ -45,5 +46,3 @@ So, to all the government officials, language leaders, revitalization enthusiast
 
   
 Follow our work, share your thoughts, and join the conversation. Let's keep these languages spoken.
-
-Languages 4™ is a partner in preserving and revitalizing Indigenous languages. Reach out to us to explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and help sustain Indigenous languages.

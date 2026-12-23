@@ -1,6 +1,6 @@
 ---
-title: "Harnessing Indigenous Language Revitalization for Pride, Health, and Cultural Enrichment"
-description: "This article explores the role of Indigenous language revitalization in fostering cultural pride, mental health, and personal happiness, using community-tailored projects to promote connection and well-being."
+title: "How Indigenous Language Revitalization Builds Pride, Health, and Cultural Connection"
+description: "How Indigenous language revitalization builds cultural pride, mental health, and happiness through projects tailored to each community."
 pubDate: 2024-05-02
 updatedDate: 2024-09-18
 heroImage: "/images/whatarel4/jingle_dresses.webp"
@@ -20,6 +20,7 @@ tags:
   - "Curriculum"
   - "Culture"
   - "Story-Telling"
+closingCta: true
 ---
 
 ![Row of colorful jingle dresses with rows of metal cones](/images/whatarel4/jingle_dresses.webp)
@@ -75,5 +76,3 @@ Galloway, V., & Rose, H. (2015). Incorporating culture into language teaching an
 ## Connect With Us
 
 Follow our work, share your thoughts, and join the conversation. Let's keep these languages spoken.
-
-Languages 4™ is a partner in preserving and revitalizing Indigenous languages. Reach out to us to explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and help sustain Indigenous languages.

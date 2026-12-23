@@ -1,6 +1,6 @@
 ---
 title: "Celebrating the Spirit of the Creator’s Game: The Indigenous Roots and Olympic Future of Lacrosse"
-description: "In 2028, lacrosse returns to the Olympics, a momentous event for sports enthusiasts and Indigenous communities. This article explores lacrosse's Indigenous roots, its journey to the modern era, and its cultural significance."
+description: "Lacrosse returns to the Olympics in 2028. This article looks at the game's Indigenous roots, how it reached the modern era, and its cultural significance."
 pubDate: 2024-05-13
 updatedDate: 2024-05-13
 heroImage: "/images/whatarel4/native_lacrosse_game.webp"
@@ -21,6 +21,7 @@ tags:
   - "mental health"
   - "Creator’s game lacrosse"
   - "Spiritual significance of lacrosse"
+closingCta: true
 ---
 
 ![Vintage painting of a large lacrosse game on an open field](/images/whatarel4/native_lacrosse_game.webp)  
@@ -77,5 +78,3 @@ Wolpowitz, Seth and Peng, Marcus. "The Indigenous history of Lacrosse." Showcase
 
   
 Follow our work, share your thoughts, and join the conversation. Let's keep these languages spoken.
-
-Languages 4™ is a partner in preserving and revitalizing Indigenous languages. Reach out to us to explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and help sustain Indigenous languages.

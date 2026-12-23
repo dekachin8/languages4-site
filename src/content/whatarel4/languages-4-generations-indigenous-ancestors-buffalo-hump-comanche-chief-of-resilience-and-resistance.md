@@ -1,6 +1,6 @@
 ---
 title: "Languages 4 Generations | Indigenous Ancestors: Buffalo Hump-Comanche Chief of Resilience and Resistance"
-description: "Discover the legacy of Comanche Chief Buffalo Hump in 'Languages 4 Generations | Indigenous Ancestors.' Explore his resilience and impact on Comanche culture and history, celebrating Indigenous her..."
+description: "The legacy of Comanche Chief Buffalo Hump (Potsanaquahip): his resilience, his leadership, and his impact on Comanche culture and history."
 pubDate: 2024-05-15
 updatedDate: 2024-05-15
 heroImage: "/images/whatarel4/Comanche_loc.webp"
@@ -27,6 +27,7 @@ galleryImages:
     alt: "Painted portrait of Buffalo Hump in a feathered headdress, by George Catlin"
   - src: "/images/whatarel4/Comanche_Camp_c.1873.webp"
     alt: "William S. Soule photograph of a Comanche camp near Fort Sill, about 1873: a tipi with people seated in front"
+closingCta: true
 ---
 
 ![Engraving of Comanche riders on the way to the Great Council on Medicine Lodge Creek, 1867](/images/whatarel4/Comanche_loc.webp)
@@ -47,7 +48,7 @@ Comanche on the way to the Great Council on Medicine Lodge Creek, Monday, Oct. 1
   
 
 ![Painted portrait of Buffalo Hump in a feathered headdress, by George Catlin](/images/whatarel4/buffalo_hump.webp)  
-A Painting of Buffalo Hump - George Carlin - c. 1832  
+A Painting of Buffalo Hump - George Catlin - c. 1832  
 
   
 
@@ -113,5 +114,3 @@ Potsanaquahip's impact on his community and beyond shows the role Indigenous lea
 
   
 Follow our work, share your thoughts, and join the conversation. Let's keep these languages spoken.
-
-Languages 4™ is a partner in preserving and revitalizing Indigenous languages. Reach out to us to explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and help sustain Indigenous languages.

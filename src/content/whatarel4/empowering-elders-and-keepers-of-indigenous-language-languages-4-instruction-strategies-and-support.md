@@ -1,6 +1,6 @@
 ---
-title: "Empowering Elders and Keepers of Indigenous Language: Languages 4™ Instruction Strategies and Support"
-description: "This article highlights the strategies and resources provided by Languages 4™ to support Indigenous Elders and native speakers in transferring their linguistic heritage. It covers structured lesson sequencing, pre-teaching tools, printable resources, gamified learning, and tailored support for empowering these invaluable community members."
+title: "Supporting Elders and Keepers of Indigenous Language: Languages 4™ Instruction Strategies and Resources"
+description: "How Languages 4™ helps Elders and native speakers teach their languages: lesson sequencing, pre-teaching tools, printables, games, and tailored support."
 pubDate: 2023-09-21
 heroImage: "/images/whatarel4/Elder_Nativewoman_Smiling800.450.webp"
 heroImageAlt: "Smiling older woman with gray hair and beaded earrings"
@@ -33,7 +33,7 @@ Languages 4™ offers a carefully designed, research-based sequence of language 
   
 The platform's course management tools make it easy to deliver instruction and coursework that pre-teaches language elements like grammatical structures and vocabulary before classes, setting the stage for more interactive and engaging sessions. This frees Elders to use their language skills in livelier activities like role-playing and other conversation-based practice, which makes class more enjoyable. It also removes the burden of course design.
 
-## Resource-Rich Support:
+## Resources and Support:
 
 ![Woman showing a picture card to a young boy](/images/whatarel4/Woman_Teaching_Boy_Language.webp)
 

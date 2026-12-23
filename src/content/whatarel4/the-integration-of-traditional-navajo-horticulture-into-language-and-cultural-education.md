@@ -1,6 +1,6 @@
 ---
 title: "The Integration of Traditional Navajo Horticulture into Language and Cultural Education"
-description: "This article explores how traditional Navajo horticultural practices, especially peach orchards at Canyon de Chelly, are being revived and integrated into language and cultural education, bridging past and present to nourish future generations."
+description: "How traditional Navajo horticulture, especially the peach orchards at Canyon de Chelly, is being revived and brought into language and cultural education."
 pubDate: 2024-04-16
 updatedDate: 2024-04-20
 heroImage: "/images/whatarel4/canyondechelly1-benjaminsullivan.webp"
@@ -20,6 +20,7 @@ tags:
   - "Indigenous Identity"
   - "Cultural Representation"
   - "Peach Cultivation"
+closingCta: true
 ---
 
 ![Canyon de Chelly at sunset, red cliffs above a green valley floor](/images/whatarel4/canyondechelly1-benjaminsullivan.webp)
@@ -77,5 +78,3 @@ Jett, Stephen C. "Peach Cultivation and Use Among the Canyon de Chelly Navajo." 
 
   
 Follow our work, share your thoughts, and join the conversation. Let's keep these languages spoken.
-
-Languages 4™ is a partner in preserving and revitalizing Indigenous languages. Reach out to us to explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and help sustain Indigenous languages.

@@ -20,6 +20,7 @@ tags:
   - "Indigenous Identity"
   - "Cultural Representation"
   - "Land Management"
+closingCta: true
 ---
 
 ![Painting of a village of thatched huts in a green valley below mountains](/images/whatarel4/Mountainous_Village.webp)
@@ -67,7 +68,7 @@ Indigenous practices like cultural burning showcase sophisticated land managemen
   
 Indigenous languages hold detailed vocabulary for the local environment, plant species, animal behavior, and weather patterns: information people needed to survive and live sustainably. By integrating this vocabulary into language learning curricula, programs like Languages 4 help maintain the linguistic richness of Indigenous languages and ensure that ecological knowledge continues to be passed down through generations.
 
-## Enhancing Cultural Identity Through Ecological Contexts:
+## Building Cultural Identity Through Ecological Contexts:
 
   
 Using local ecosystems as contexts for teaching language allows students to connect more deeply with their heritage. Learning about traditional ecological knowledge and environmental ethics through language lessons builds students' language skills and a strong sense of identity and responsibility toward their land and community.
@@ -89,5 +90,3 @@ Nyman, W. (2023). "How American Indians Adapted to Different Environments." Stud
 
   
 Follow our work, share your thoughts, and join the conversation. Let's keep these languages spoken.
-
-Languages 4™ is a partner in preserving and revitalizing Indigenous languages. Reach out to us to explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and help sustain Indigenous languages.

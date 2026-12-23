@@ -1,6 +1,6 @@
 ---
 title: "Restoring Reciprocity in Hawaiian Fishing Practices"
-description: "This article explores how the traditional fishing practices of native Hawaiian communities in Ha'ena, Kaua'i, are being protected and maintained, bridging past and present to nourish future generations."
+description: "How Native Hawaiian communities in Ha'ena, Kaua'i, are protecting and maintaining traditional fishing practices so they can feed future generations."
 pubDate: 2024-07-23
 updatedDate: 2024-07-23
 heroImage: "/images/whatarel4/sea_turtle-800.webp"
@@ -20,6 +20,7 @@ tags:
   - "Ha'ena Kaua'i"
   - "Indigenous representation"
   - "Restoring Reciprocity"
+closingCta: true
 ---
 
 ![Sea turtle swimming over coral in clear blue water](/images/whatarel4/sea_turtle-800.webp)
@@ -76,7 +77,7 @@ As we look to the future, integrating traditional Hawaiian fishing practices int
 
 Drawing on these examples of Indigenous ecological knowledge, we can build language education programs that honor and preserve the deep connections between people, land, and language.
 
-## Community Feedback: The Heart of Our Work
+## Community Feedback
 
 Positive feedback from Indigenous communities and organizations tells us our approach is working and strengthens our commitment to being trustworthy partners in language reclamation. We welcome all feedback, so we can keep learning and improving as we pursue our mission.
 
@@ -96,5 +97,3 @@ Positive feedback from Indigenous communities and organizations tells us our app
 
   
 Follow our work, share your thoughts, and join the conversation. Let's keep these languages spoken.
-
-Languages 4™ is a partner in preserving and revitalizing Indigenous languages. Reach out to us to explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and help sustain Indigenous languages.

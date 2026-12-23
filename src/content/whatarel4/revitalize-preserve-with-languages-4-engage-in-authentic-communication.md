@@ -1,6 +1,6 @@
 ---
 title: "Revitalize & Preserve with Languages 4™ | Engage In Authentic Communication"
-description: "Empower communities with Languages 4™! Dive into authentic conversations, explore cultural richness, and embrace tech innovations for impactful Indigenous language revitalization. Join the journey!"
+description: "Languages 4™ supports Indigenous language revitalization through authentic conversation practice, cultural content, and new technology."
 pubDate: 2023-08-24
 updatedDate: 2023-08-24
 heroImage: "/images/whatarel4/GroupEducation.webp"

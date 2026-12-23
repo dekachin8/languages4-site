@@ -1,5 +1,5 @@
 ---
-title: "Harnessing Speech Recognition for Language Revitalization: A Key Element in Languages 4 Projects"
+title: "Using Speech Recognition for Language Revitalization in Languages 4 Projects"
 description: "This article discusses how Languages 4 uses speech recognition technology to support Indigenous language revitalization, building confident speakers and preserving cultural heritage."
 pubDate: 2024-08-30
 updatedDate: 2024-09-07
@@ -27,11 +27,12 @@ galleryImages:
     alt: "SMASH Education web page: Immersing people in the beautiful world of languages, beside four team members"
   - src: "/images/whatarel4/Pitch_Line_etc.webp"
     alt: "Image of the pronunciation feedback with pitch and intonation"
+closingCta: true
 ---
 
   
 
-## My Personal Perspective: Embracing Speech Recognition in Language Learning
+## My Perspective: Speech Recognition in Language Learning
 
 My introduction to the value of speech recognition technology began with my early experiences as an English language teacher. Teaching English to mostly Japanese students, I saw the real challenges they faced with pronunciation, particularly with sounds that do not exist in their native language, such as the English "R" and "L." These pronunciation difficulties often led to broader issues in language production, resulting in low communicative success and diminished confidence across ages and proficiency levels.
 
@@ -57,7 +58,7 @@ Scaffolded Immersion, a fundamental part of the educational approach, is designe
 
 The communicative approach further enhances this methodology by placing students in real-world situations and conversations. With speech recognition technology, the platform can actively participate in simulated conversations, providing dynamic feedback and enabling learners to practice speaking in a safe and controlled environment. This combination of Scaffolded Immersion and the Communicative Approach ensures that learners can develop their speaking skills and confidence in a comprehensive and supportive way.
 
-## Activity Examination: Leveraging Speech Recognition for Language Mastery
+## Activity Examination: Using Speech Recognition to Master a Language
 
 We use speech recognition technology across several activities, each designed to build a different skill:
 
@@ -106,5 +107,3 @@ Sun W. The impact of automatic speech recognition technology on second language 
 ## Connect With Us
 
 Follow our work, share your thoughts, and join the conversation. Let's keep these languages spoken.
-
-Languages 4™ is a partner in preserving and revitalizing Indigenous languages. Reach out to us to explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and help sustain Indigenous languages.

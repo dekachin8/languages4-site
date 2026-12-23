@@ -20,6 +20,7 @@ tags:
   - "pitch and intonation"
   - "real-life application"
   - "Natural Fluency"
+closingCta: true
 ---
 
 ![Smiling woman in a striped sweater working on a laptop](/images/whatarel4/indigenous_language_learner_computer.webp)  
@@ -28,8 +29,8 @@ So, what exactly is Scaffolded Immersion™, and why is it so effective? Imagine
 
 ## Step-by-Step Confidence Building
 
--   **Grammar and Structure:** We start by introducing new words and phrases. These are your basic building blocks. By practicing these words in a structured way, you build a strong foundation of essential vocabulary. This step builds confidence as learners get comfortable with the language's core components.
--   **Vocabulary Introduction:** Next, we teach you how to fit these words together. Understanding grammar and sentence structure is like learning how to connect your LEGO pieces. With Scaffolded Immersion™, learners receive clear instructions and practice opportunities that reinforce their understanding and boost their confidence in forming correct sentences.
+-   **Vocabulary Introduction:** We start by introducing new words and phrases. These are your basic building blocks. By practicing these words in a structured way, you build a strong foundation of essential vocabulary. This step builds confidence as learners get comfortable with the language's core components.
+-   **Grammar and Structure:** Next, we teach you how to fit these words together. Understanding grammar and sentence structure is like learning how to connect your LEGO pieces. With Scaffolded Immersion™, learners receive clear instructions and practice opportunities that reinforce their understanding and boost their confidence in forming correct sentences.
 -   **Real-World Contexts:** After grasping the basics, learners are introduced to real-world contexts through videos, audio, and interactive scenarios. This exposure helps them see and hear the language in action and shows how native speakers communicate. Watching and listening builds confidence by demonstrating practical usage, making learners feel more prepared for actual conversations.
 -   **Guided Practice Conversations:** Once learners feel comfortable with vocabulary and structure, we guide them through practice conversations. These are controlled environments where learners can apply what they've learned without fear of judgment. Scaffolded Immersion™ supports these conversations, giving learners the confidence to make mistakes and learn from them.
 -   **Real-Life Application:** Learners are encouraged to use the language in real-life situations. By this stage, they've been equipped with all the necessary tools and have built the confidence to dive into the deep end. The progression from simple vocabulary to real-world conversations means learners aren't thrown into the water without a life vest.
@@ -44,5 +45,3 @@ For example, our "Read Aloud" activity incorporates Indigenous storytelling, all
 ## Connect With Us
 
 Follow our work, share your thoughts, and join the conversation. Let's keep these languages spoken.
-
-Languages 4™ is a partner in preserving and revitalizing Indigenous languages. Reach out to us to explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and help sustain Indigenous languages.

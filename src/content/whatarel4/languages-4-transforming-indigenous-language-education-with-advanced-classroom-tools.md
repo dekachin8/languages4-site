@@ -1,6 +1,6 @@
 ---
 title: "Languages 4™ | Transforming Indigenous Language Education with Advanced Classroom Tools"
-description: "Revitalize Indigenous languages with Languages 4™ - Empowering educators with tailored classroom management and teaching tools."
+description: "Languages 4™ gives educators classroom management and teaching tools tailored to revitalizing Indigenous languages."
 pubDate: 2023-11-27
 updatedDate: 2023-11-27
 heroImage: "/images/whatarel4/High-Tech-Teacher.webp"
@@ -24,12 +24,12 @@ galleryImages:
   - src: "/images/whatarel4/High-Tech-Teacher.webp"
     alt: "Woman in a VR headset reaching toward floating holographic screens"
   - src: "/images/whatarel4/Laptop_Mobile_Mohawk_1000.webp"
-    alt: "Mutli-Platform Computer and Mobile Device"
+    alt: "Multi-Platform Computer and Mobile Device"
 ---
 
 ![Woman in a VR headset reaching toward floating holographic screens](/images/whatarel4/High-Tech-Teacher.webp)
 
-## Empowering Educators with Progress Monitoring and Adaptive Learning
+## Supporting Educators with Progress Monitoring and Adaptive Learning
 
   
 With Languages 4™, tracking student progress in language acquisition is simple. Educators like Camilo D. from College Charlemagne find the platform's detailed linguistic skills reports invaluable for personalizing instruction in Indigenous languages. We're super excited about how technology can transform language learning. With advancements like Advanced Speech Recognition, Augmented Reality, and cross-platform cloud-based delivery systems, we're equipping language learners with tools that make learning more fun, practical, and accessible.
@@ -45,7 +45,7 @@ The platform takes the complexity out of lesson planning. Teachers save valuable
 
 “For my part, it’s easy to see their progress, answer their questions, and give them personalized feedback… I see the other teachers wracking their heads to prepare lessons, photocopies, and material for the students. It was not my case...” - Stephanie S. College Saint Bernard
 
-## Enhancing Communication in Language Education
+## Better Communication in Language Education
 
   
 Communication is at the heart of language learning. Languages 4™ includes tools that make it easy for teachers and students to talk with each other.
@@ -75,7 +75,7 @@ Educators like Cynthia G. from Seminaire Saint-Francois and Andrea B. from Colle
 
 Languages 4™ is a partner in preserving and revitalizing Indigenous languages. Reach out to us to explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and help sustain Indigenous languages.
 
-![Mutli-Platform Computer and Mobile Device](/images/whatarel4/Laptop_Mobile_Mohawk_1000.webp)
+![Multi-Platform Computer and Mobile Device](/images/whatarel4/Laptop_Mobile_Mohawk_1000.webp)
 
   
 

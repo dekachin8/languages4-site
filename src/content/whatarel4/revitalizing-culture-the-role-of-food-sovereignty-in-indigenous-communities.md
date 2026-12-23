@@ -1,6 +1,6 @@
 ---
 title: "Revitalizing Culture: The Role of Food Sovereignty in Indigenous Communities"
-description: "Explore how food sovereignty is leading a cultural resurgence and fostering wellness in North American Indigenous communities. Discover its impact on health, agriculture, and the economy."
+description: "How food sovereignty is driving a cultural resurgence and better wellness in North American Indigenous communities, and its effect on health, farming, and jobs."
 pubDate: 2023-10-23
 updatedDate: 2023-10-23
 heroImage: "/images/whatarel4/Indigenous_Corns_1000.webp"
@@ -50,7 +50,7 @@ Support from educational institutions and government bodies is key to this work.
 
 ## Reference Article:
 
-[_Why Food Sovereignty Matters_](\(https://www.bia.gov/service/indigenous-tourism/why-food-sovereignty-matters) from the U.S. Department of the Interior Indian Affairs.
+[_Why Food Sovereignty Matters_](https://www.bia.gov/service/indigenous-tourism/why-food-sovereignty-matters) from the U.S. Department of the Interior Indian Affairs.
 
 ## Languages 4™'s Contribution
 
@@ -67,8 +67,6 @@ Charting the Path Forward
 
   
 The road to food sovereignty has real challenges, but it leads toward a future built on tradition, health, and community strength. For AI/AN communities, it is a chance to reclaim control, restore health, and revive time-honored practices.
-
-Ready to get started? Join us as we rethink how languages are taught and learned.
 
   
 

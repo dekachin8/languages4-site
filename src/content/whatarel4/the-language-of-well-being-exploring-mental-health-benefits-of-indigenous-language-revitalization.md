@@ -1,6 +1,6 @@
 ---
 title: "The Language of Well-being: Exploring Mental Health Benefits of Indigenous Language Revitalization"
-description: "This article explores how Indigenous language revitalization strengthens cultural identity and improves mental health and well-being, focusing on the transformative power of reclaiming native languages."
+description: "How Indigenous language revitalization strengthens cultural identity and improves mental health and well-being for people reclaiming their languages."
 pubDate: 2024-05-01
 updatedDate: 2024-05-10
 heroImage: "/images/whatarel4/family_outdoors800.450.webp"
@@ -21,6 +21,7 @@ tags:
   - "mental health"
   - "Story-Telling"
   - "Indigenous"
+closingCta: true
 ---
 
 ![Mother, father and toddler smiling together in a pine forest](/images/whatarel4/family_outdoors800.450.webp)
@@ -57,5 +58,3 @@ Sivak L, Westhead S, Richards E, Atkinson S, Richards J, Dare H, Zuckermann G, G
 
   
 Follow our work, share your thoughts, and join the conversation. Let's keep these languages spoken.
-
-Languages 4™ is a partner in preserving and revitalizing Indigenous languages. Reach out to us to explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and help sustain Indigenous languages.

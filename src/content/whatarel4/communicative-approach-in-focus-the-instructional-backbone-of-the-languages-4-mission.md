@@ -1,6 +1,6 @@
 ---
 title: "Communicative Approach In Focus | The Instructional Backbone of the Languages 4™ Mission"
-description: "Dive into Languages 4™, where the Communicative Approach brings language to life! Engage in real-world scenarios, explore cultural relevance, and become a storyteller of Indigenous traditions. Join..."
+description: "How Languages 4™ uses the Communicative Approach: real-world scenarios, cultural relevance, and storytelling in Indigenous language teaching."
 pubDate: 2023-08-24
 updatedDate: 2023-08-24
 heroImage: "/images/whatarel4/Indigenous_Dudes.webp"
@@ -25,16 +25,16 @@ tags:
 
 ![Two smiling older men in knit hats and bead necklaces](/images/whatarel4/Indigenous_Dudes.webp)
 
-## A Deeper Dive into the Communicative Approach
+## More on the Communicative Approach
 
   
 The communicative approach, which took shape in the 1970s and 1980s, aims to turn learners into competent communicators. This approach is learner-centered. It looks at grammatical competence and at how language works as a social tool. It teaches learners what to say, how to say it, where, and when, which makes language a living tool rather than a static set of rules.
 
 The core of the communicative approach lies in its name: communication. Learners immerse in real-life scenarios where accuracy, fluency, and appropriateness are paramount. This method views the teacher as a facilitator, guiding learners through real-world interactions and ensuring the language is studied and lived.
 
-## Bridging Linguistic and Pragmatic Aspects
+## Linguistic and Pragmatic Aspects
 
-## At the heart of the communicative competency are two integral aspects:
+## Communicative competence has two parts:
 
 **Linguistic Aspect:**-   Phonology and grammatical descriptions
 -   Grammar structures
@@ -66,7 +66,7 @@ Revitalizing a language is, in essence, the rekindling of its spirit. With the c
 
 ## Tim O'Hagan - Founder and President, Languages 4
 
-Ready to start? Come see how we bring tradition and new technology together to reimagine Indigenous language learning.
+Ready to get started? Join us as we rethink how Indigenous languages are taught and learned.
 
 [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK)
 

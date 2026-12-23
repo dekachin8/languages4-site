@@ -3,6 +3,7 @@
 import { getCollection } from 'astro:content';
 import type { CollectionEntry } from 'astro:content';
 import CollectionArticleLayout from '../../layouts/CollectionArticleLayout.astro';
+import ClosingCta from '../../components/ClosingCta.astro';
 import { getAllTagsWithCounts } from '../../utils/tagFilter';
 
 export async function getStaticPaths() {
@@ -63,4 +64,6 @@ if (post.data.galleryImages && post.data.galleryImages.length > 0) {
   allTagsWithCounts={allTagsWithCounts}
   galleryImages={allGalleryImages}
   proseClass="prose prose-lg max-w-full"
-/>
+>
+  {post.data.closingCta && <ClosingCta slot="post-content" />}
+</CollectionArticleLayout>

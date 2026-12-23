@@ -1,6 +1,6 @@
 ---
-title: "Voices Heard, Lessons Learned: One Year Into the Languages 4 Journey"
-description: "Reflecting on a year of language reclamation efforts, Languages 4 shares key lessons, challenges, and future directions in their mission to empower Indigenous communities through language revitalization."
+title: "Voices Heard, Lessons Learned: Languages 4 After One Year"
+description: "After a year of language reclamation work, Languages 4 shares lessons learned, challenges, and next steps in supporting Indigenous communities."
 pubDate: 2024-02-29
 updatedDate: 2024-03-02
 heroImage: "/images/whatarel4/reflection800.400.webp"
@@ -29,6 +29,7 @@ galleryImages:
   - src: "/images/whatarel4/indigenous_teachers.webp"
     alt: "Two women in a doorway reading from a notebook together"
     caption: "Irreplaceable and Priceless, the Human Element of Language Revitalization"
+closingCta: true
 ---
 
 ![Person sitting on a rock in a still lake below mountains](/images/whatarel4/reflection800.400.webp)
@@ -104,11 +105,9 @@ We're energized by the possibilities, focusing on grant support, funding diversi
   
 We're grateful for the partnerships we formed, the obstacles we overcame, and the progress we made. Our collaboration with Smash Education and the support from Indigenous communities have been foundational to our success.
 
-## Community Feedback: The Heart of Our Work
+## Community Feedback
 
   
 Positive feedback from Indigenous communities and organizations tells us our approach is working and strengthens our commitment to being trustworthy partners in language reclamation. We couldn't be more excited about this year and the years ahead!
 
 * * *
-
-Languages 4™ is a partner in preserving and revitalizing Indigenous languages. Reach out to us to explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and help sustain Indigenous languages.

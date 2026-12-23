@@ -20,6 +20,7 @@ tags:
   - "Indigenous Identity"
   - "Cultural Representation"
   - "Contemporary Language"
+closingCta: true
 ---
 
 ![Woman picking tomatoes in a leafy garden](/images/whatarel4/Indigenous_Lady_Gardening.webp)
@@ -61,5 +62,3 @@ Courtesies and protocols that showcase the ethics of care and respect for elders
 
   
 Follow our work, share your thoughts, and join the conversation. Let's keep these languages spoken.
-
-Languages 4™ is a partner in preserving and revitalizing Indigenous languages. Reach out to us to explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and help sustain Indigenous languages.
