@@ -43,9 +43,7 @@ Land-based education shows how bringing traditional courtesies and protocols int
 
   
 -   **Offering Gifts:** Such as tobacco or small handmade items, to hosts or elders as a sign of respect and honor.
--   **Soft Spoken Words:** Such as tobacco or small handmade items, to hosts or elders as a sign of respect and honor.
 -   **Physical Gestures:** Avoiding direct eye contact as a sign of respect in some cultures or not walking between people conversing.
--   **Acknowledging Territory:** Avoiding direct eye contact as a sign of respect in some cultures or not walking between people conversing.
 -   **Listening Practices:** Prioritizing listening over speaking and giving full attention to the speaker, reflecting deep respect, and valuing their words.
   
 

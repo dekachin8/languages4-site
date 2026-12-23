@@ -1,6 +1,7 @@
 ---
 title: "The Scaffolded Immersion Pedagogy"
 description: "The Scaffolded Immersion Pedagogy, The Fundamental Methodology Behind SMASH Education, Languages 4's Platform Partner"
+draft: true
 pubDate: 2024-03-20
 updatedDate: 2024-03-20
 heroImage: "/images/whatarel4/Smash_VirtualReality.webp"

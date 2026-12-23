@@ -1,6 +1,6 @@
 ---
 title: "Celebrate the Holidays with Indigenous Flair: Unique Finds from Indigenous Businesses"
-description: "A guide to Indigenous holiday gifts: beadwork, colorful art, eco-friendly body care, and clothing from Indigenous artists and businesses."
+description: "A guide to Indigenous holiday gifts: beadwork, colorful art and eco-friendly body care from Indigenous artists and businesses."
 pubDate: 2023-12-11
 updatedDate: 2023-12-11
 heroImage: "/images/whatarel4/haipazaza_header1.webp"
@@ -29,8 +29,6 @@ galleryImages:
     alt: "Beautiful Painted Card of Hummingbird from Mackenzie Brown"
   - src: "/images/whatarel4/beadsandbeans.webp"
     alt: "Beaded bracelets and a Beads x Beans sticker with a bison skull design"
-  - src: "/images/whatarel4/Shirt_RezLife.webp"
-    alt: "Green T-shirt printed Burn Sage, Sweetgrass & the Indian Act, from The Rez Life"
 ---
 
 ![Haipažaža Pȟežuta soaps and body products on a plate in front of holiday lights](/images/whatarel4/haipazaza_header_frame.webp)
@@ -101,23 +99,6 @@ Beads and Beans (Lakota Bead Maker): Beadwork with a Heart
 
   
   
-![Green T-shirt printed Burn Sage, Sweetgrass & the Indian Act, from The Rez Life](/images/whatarel4/Shirt_RezLife.webp)  
-
-##   
-The REZ LIFE: Wear Your Pride
-
-  
-
-**Behind the Brand:**-   100% Indigenous-owned, celebrating Nehiyaw culture with a sense of humor and identity.
-
-**Trendy Threads:**-   [Women's Clothing Line](https://therezlife.com/collections/womens-tee "Women's Clothing Line")
--   [Men's Clothing Collection](https://therezlife.com/collections/mens-collection "Men's Clothing Collection")
--   [Stylish Hats](https://therezlife.com/collections/snapbacks "Stylish Hats")
-
-**Why They Rock:**-   Designs for everyone - cousins and allies alike!
--   Clothes that tell stories of pride, humor, and Indigenous identity.
-
-## **Wear Your Story:**[The REZ LIFE](https://therezlife.com/ "Shop Now at the Rez Life")
 
 ##   
 Wrapping Up
