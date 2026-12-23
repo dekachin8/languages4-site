@@ -40,8 +40,6 @@ In the islands of Hawaii, native Hawaiian communities have long based their fish
 
 Despite modern challenges such as resource commodification and loss of coastal land access due to rising home prices and development, local fishing communities continue to perpetuate ancestral practices and reciprocity. Community members are now restoring local governance through co-management after formal management authority had shifted to the central government following Hawaii's annexation as a US territory. For nearly 20 years, community members worked to create new state regulations for nearshore areas based on ancestral norms of responsibility, responsible harvest, and reciprocity.
 
-Despite modern challenges such as resource commodification and loss of coastal land access due to rising home prices and development, local fishing communities continue to perpetuate ancestral practices and reciprocity. Community members are now restoring local governance through co-management after formal management authority had shifted to the central government following Hawaii's annexation as a US territory. For nearly 20 years, community members worked to create new state regulations for nearshore areas based on ancestral norms of responsibility, responsible harvest, and reciprocity.
-
 ## The Power of Representation
 
 Their proposed rules included bans on destructive practices such as lay nets and spear guns, a commercial harvest ban, and rests on critical species. They gathered input to draft these rules, adapt them, and build community agreements through meetings, informal gatherings like backyard parties, and outreach to fishermen and other groups. There was significant pushback to overcome from commercial interests, but the regulations were passed into law in 2015.
@@ -52,21 +50,21 @@ Since the law took effect, other communities have worked to develop their own ru
 
 ## Cultural Significance and Language Revitalization
 
-The revival of traditional fishing practices is deeply intertwined with Hawaiian cultural identity and language. The kuleana practice, which encompasses rights and responsibilities, connects to ancestral land and practices. Reintroducing these traditional fishing practices and their Hawaiian names into educational programs provides a profound opportunity to enrich language learning, making it a more immersive experience that respects and perpetuates Hawaiian heritage.
+The revival of traditional fishing practices is deeply intertwined with Hawaiian cultural identity and language. The kuleana practice, which encompasses rights and responsibilities, connects to ancestral land and practices. Bringing these traditional fishing practices and their Hawaiian names into educational programs is a real opportunity to make language learning more immersive while respecting and carrying on Hawaiian heritage.
 
-## Fishing Practices: A Profound Example of Land-Based Education
+## Fishing Practices: A Strong Example of Land-Based Education
 
-Land-based education, often described as "on the land" learning, profoundly resonates with the practices and cultural teachings of the Hawaiian people. This educational approach perfectly exemplifies the Hawaiian community's fishing practices, emphasizing a deep connection to the land and its resources. These practices are about sustainable fishing and nurturing a connection to the land and sea that supports spiritual, cultural, and community well-being.
+Land-based education, often described as "on the land" learning, closely matches the practices and cultural teachings of the Hawaiian people. The Hawaiian community's fishing practices, with their deep connection to the land and its resources, are a clear example of this approach. These practices are about sustainable fishing and nurturing a connection to the land and sea that supports spiritual, cultural, and community well-being.
 
-As land-based education seeks to integrate Indigenous knowledge systems into learning experiences, the Hawaiian community uses these practices to teach younger generations about their history, language, and traditions. The fishing grounds serve as living classrooms where the land and sea become teachers—illustrating lessons on ecology, marine biology, and the ethics of care and respect for the environment.
+As land-based education seeks to integrate Indigenous knowledge systems into learning experiences, the Hawaiian community uses these practices to teach younger generations about their history, language, and traditions. The fishing grounds serve as living classrooms where the land and sea become teachers, illustrating lessons on ecology, marine biology, and the ethics of care and respect for the environment.
 
-By restoring traditional fishing practices, which are culturally and historically significant, educators and community leaders can provide a tangible experience of land-based education. This approach aligns with the broader goals of Language 4 projects, which aim to engage learners with Indigenous thought systems and reconnect them with their ancestral lands. The work done in these fishing grounds embodies the scaffolded immersion pedagogy by breaking down complex ecological and linguistic concepts into manageable, engaging learning activities that progress from essential vocabulary acquisition to more integrated dialogues about cultural and environmental stewardship.
+By restoring traditional fishing practices, which are culturally and historically significant, educators and community leaders can provide a tangible experience of land-based education. This approach aligns with the broader goals of Languages 4 projects, which aim to engage learners with Indigenous thought systems and reconnect them with their ancestral lands. The work done in these fishing grounds embodies the scaffolded immersion pedagogy by breaking down complex ecological and linguistic concepts into manageable, engaging learning activities that progress from essential vocabulary acquisition to more integrated dialogues about cultural and environmental stewardship.
 
 By incorporating these traditional practices into the curriculum, educators ensure that the language and teachings passed down through generations are preserved and adapted to meet modern challenges, reinforcing the community's identity and continuity.
 
 ## Challenges and Opportunities
 
-The challenges facing the restoration of traditional practices are significant, from climate change impacting marine ecosystems to the need for educational resources that accurately represent Indigenous ecological knowledge—however, the work of community leaders and collaborations with various organizations present opportunities to overcome these obstacles. Through many efforts, traditional fishing grounds preserve biodiversity and serve as living classrooms for youth.
+The challenges facing the restoration of traditional practices are significant, from climate change impacting marine ecosystems to the need for educational resources that accurately represent Indigenous ecological knowledge. However, the work of community leaders and collaborations with various organizations present opportunities to overcome these obstacles. Through many efforts, traditional fishing grounds preserve biodiversity and serve as living classrooms for youth.
 
 ## Mission of Languages 4
 
@@ -76,11 +74,11 @@ Languages 4 is dedicated to supporting Indigenous language preservation and revi
 
 As we look to the future, integrating traditional Hawaiian fishing practices into language and cultural education can enrich learning experiences, preserve biodiversity, and strengthen community resilience. The fishing grounds of Ha'ena, Kaua'i, with their deep roots and resilient nature, symbolize the Hawaiian people's enduring connection to their land and culture, offering lessons of the past to nourish future generations.
 
-Drawing on these rich examples of Indigenous ecological wisdom, we can create more holistic and impactful language education programs that honor and preserve the deep connections between people, land, and language.
+Drawing on these examples of Indigenous ecological knowledge, we can build language education programs that honor and preserve the deep connections between people, land, and language.
 
-## Community Feedback: The Heart of Our Journey
+## Community Feedback: The Heart of Our Work
 
-The positive feedback from Indigenous communities and organizations affirms our approach and fuels our commitment to being trustworthy partners in language reclamation. However, any and all feedback is requested to ensure that we are continuously learning and growing to accomplish our mission and goals.
+Positive feedback from Indigenous communities and organizations tells us our approach is working and strengthens our commitment to being trustworthy partners in language reclamation. We welcome all feedback, so we can keep learning and improving as we pursue our mission.
 
 * * *
 
@@ -97,6 +95,6 @@ The positive feedback from Indigenous communities and organizations affirms our 
 ## Connect With Us
 
   
-Follow our journey, share your thoughts, and participate in the conversation. Let's keep languages vibrant together.
+Follow our work, share your thoughts, and join the conversation. Let's keep these languages spoken.
 
-Languages 4™ is more than a tool; it's a partner in the mission of preserving and revitalizing Indigenous languages. We invite reach out to us explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and take a step towards sustaining the rich heritage of Indigenous languages.
+Languages 4™ is a partner in preserving and revitalizing Indigenous languages. Reach out to us to explore how our platform can support your language teaching goals. [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK) and help sustain Indigenous languages.

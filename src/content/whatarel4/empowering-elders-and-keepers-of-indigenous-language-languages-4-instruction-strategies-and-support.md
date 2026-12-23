@@ -26,12 +26,12 @@ tags:
 ## Sequencing Language Lessons:
 
   
-Languages 4™ offers a meticulously designed, research-based sequencing of language lessons, encompassing lexical groups and grammatical structures. This structured approach ensures lessons are taught in an order that facilitates optimal learning, allowing speakers to focus on sharing their knowledge and passion for the language.
+Languages 4™ offers a carefully designed, research-based sequence of language lessons covering vocabulary groups and grammatical structures. This structured approach ensures lessons are taught in an order that facilitates optimal learning, allowing speakers to focus on sharing their knowledge and passion for the language.
 
 ## Pre-Teaching and Engaging Practices:
 
   
-The platform's course management tools make it easy to deliver instruction and coursework that pre-teaches language elements like grammatical structures and vocabulary before classes, setting the stage for more interactive and engaging sessions. This enables the Elders to leverage their language skills for more dynamic and fun activities like role-playing and other conversation-based activities, fostering a vibrant and enjoyable learning environment. It also removes the burden of course design.
+The platform's course management tools make it easy to deliver instruction and coursework that pre-teaches language elements like grammatical structures and vocabulary before classes, setting the stage for more interactive and engaging sessions. This frees Elders to use their language skills in livelier activities like role-playing and other conversation-based practice, which makes class more enjoyable. It also removes the burden of course design.
 
 ## Resource-Rich Support:
 
@@ -48,9 +48,9 @@ By incorporating gamification into the learning process, the platform supports i
 ## Tailored Support and Workshops:
 
   
-Languages 4™ stands out with its commitment to providing tailored support. Those community members and teams looking to upskill their teaching performance can access L4 support personnel for additional strategies and the recorded instructional modules. Attendance to onsite workshops may also be available at an additional cost to further enrich their teaching skills.
+Languages 4™ stands out with its commitment to providing tailored support. Those community members and teams looking to upskill their teaching performance can access L4 support personnel for additional strategies and the recorded instructional modules. Onsite workshops may also be available at an additional cost to build their teaching skills further.
 
 ## Conclusion:
 
   
-Languages 4™ is not just about technology; it's a comprehension platform aiming to revitalize Indigenous languages by empowering those with the golden keys to linguistic heritage. Through structured lessons, engaging practices, resource-rich support, and personalized assistance, Languages 4™ strives to relieve stress and concern from those most precious, paving the way for a brighter linguistic future for Indigenous communities.
+Languages 4™ is a comprehensive platform that aims to revitalize Indigenous languages by supporting those who hold the golden keys to linguistic heritage. Through structured lessons, engaging practices, printable resources, and personal support, Languages 4™ works to take stress off the people who matter most, the Elders and Language Keepers, and to build a brighter future for Indigenous languages.

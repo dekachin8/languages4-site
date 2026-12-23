@@ -30,31 +30,31 @@ It’s more than a list of words. It’s the art of expression, discourse, conve
 
 ## A Proven Track Record: From Commonly Taught to Indigenous Languages
 
-Anchored firmly in the reliable and time-tested platform of partner SMASH Education, the Languages 4 projects stand as a testament to our comprehensive methodology. Initially forged for the K-12 landscape, the platform was designed to immerse students in the nuances of major languages such as English, Spanish, and French. Over the years, its success has spanned classrooms across North America.
+Languages 4 projects are built on the time-tested platform of our partner SMASH Education. Initially created for K-12 schools, the platform was designed to immerse students in major languages such as English, Spanish, and French. Over the years, it has succeeded in classrooms across North America.
 
-Recognizing the urgent need for preserving and nurturing Indigenous languages, we adapted this set of tools. Adapting our core methodologies to Indigenous communities, languages like Mohawk now have an effective and scalable avenue for learning and preservation. With custom lesson plans, culturally relevant content, and tech-driven pedagogy, we’re not just teaching languages but supporting future generations.
+Recognizing the urgent need for preserving and nurturing Indigenous languages, we adapted this set of tools. With our core methods adapted to Indigenous communities, languages like Mohawk now have an effective and scalable avenue for learning and preservation. With custom lesson plans, culturally relevant content, and tech-driven pedagogy, we’re teaching languages and supporting future generations.
 
 ## Marrying Tech Innovations with Cultural Insights
 
-Languages 4™ boasts advanced technological tools married with a reverence for cultural nuances. Whether it’s a documentary on local ceremonies or songs echoing communal traditions, we offer a multimedia-rich learning environment.
+Languages 4™ pairs advanced technology with respect for cultural detail. Whether it’s a documentary on local ceremonies or songs echoing communal traditions, we offer a multimedia-rich learning environment.
 
-A standout feature? Advanced Speech Recognition technology that isn’t merely catching errors but appreciating each language’s distinct phonetic beauty, steering learners towards organic, authentic speech.
+A standout feature? Advanced Speech Recognition technology that catches errors and respects each language’s distinct sounds, guiding learners toward natural, authentic speech.
 
 ![Languages 4 speech recognition activity: a character says akhtsì:'a and the learner records their own voice](/images/whatarel4/speech_recognition.webp)
 
   
-Yet, our strength isn’t just in tech. Every lesson encapsulates cultural richness, immersing learners in a deeper understanding of the community’s heart and soul
+Tech is only part of it. Every lesson carries the community’s culture, so learners come to understand the people behind the language.
 
 ## In Closing...
 
-Language paints the canvas of our past, colors our present, and sketches our future. Through Languages 4™, we’re preserving this vibrant artwork and adding more strokes of understanding and authenticity. Languages 4™ isn’t just a platform—a movement, a cause, a journey to a goal.
+Language holds our past, shapes our present, and points to our future. Through Languages 4™, we’re helping preserve it and deepen understanding of it. For us, Languages 4™ is a cause as much as a platform.
 
   
   
 
 ## Tim O'Hagan - Founder and President, Languages 4
 
-Ready to embark on this transformative linguistic journey? Dive in and experience the confluence of tradition and innovation as we reimagine the future of Indigenous language learning.
+Ready to get started? Join us as we rethink how Indigenous languages are taught and learned.
 
 [Join the Conversation: Subscribe to our Newsletter](https://lp.constantcontactpages.com/su/mXGZMZK)
 
