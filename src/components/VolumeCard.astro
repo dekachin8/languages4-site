@@ -1,4 +1,5 @@
 ---
+import Icon from './Icon.astro';
 // VolumeCard.astro - Newsletter volume card for archive page
 interface Props {
   volumeNumber: number;
@@ -91,9 +92,7 @@ const formattedDate = pubDate.toLocaleDateString('en-US', {
       class="inline-flex items-center gap-2 text-primary-900 font-semibold hover:text-accent-600 transition-colors duration-brand"
     >
       Read This Issue
-      <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform duration-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
-      </svg>
+      <Icon name="chevron-right" size={16} class="w-4 h-4 group-hover:translate-x-1 transition-transform duration-brand" />
     </a>
   </div>
 </article>

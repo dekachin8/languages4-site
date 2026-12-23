@@ -1,4 +1,5 @@
 ---
+import Icon from './Icon.astro';
 // PlatformShowcase.astro - Animated film strip of platform activities
 // Desktop: Cinematic horizontal film strip with sprocket holes
 // Mobile: Stacked comic-style panels
@@ -108,9 +109,7 @@ const activities = SHOWCASE_CONFIG.randomize ? getRandomizedActivities() : getAl
           class="w-12 h-12 rounded-full bg-neutral-900 text-white flex items-center justify-center transition-all duration-300 hover:bg-neutral-800 hover:scale-110 shadow-lg"
           aria-label="Previous frame"
         >
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
-          </svg>
+          <Icon name="chevron-left" size={24} class="w-6 h-6" />
         </button>
 
         <div class="text-center">
@@ -125,9 +124,7 @@ const activities = SHOWCASE_CONFIG.randomize ? getRandomizedActivities() : getAl
           class="w-12 h-12 rounded-full bg-neutral-900 text-white flex items-center justify-center transition-all duration-300 hover:bg-neutral-800 hover:scale-110 shadow-lg"
           aria-label="Next frame"
         >
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
-          </svg>
+          <Icon name="chevron-right" size={24} class="w-6 h-6" />
         </button>
       </div>
     </div>

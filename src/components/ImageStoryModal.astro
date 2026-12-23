@@ -1,4 +1,5 @@
 ---
+import Icon from './Icon.astro';
 /**
  * ImageStoryModal Component
  * 
@@ -40,9 +41,7 @@ const ctaUrl = link || "/contact";
       class="modal-close-btn absolute top-4 right-4 z-10 w-10 h-10 bg-white/90 hover:bg-white rounded-full flex items-center justify-center text-neutral-600 hover:text-primary-900 transition-all duration-300 shadow-lg hover:shadow-xl"
       aria-label="Close modal"
     >
-      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
-      </svg>
+      <Icon name="close" size={20} class="w-5 h-5" />
     </button>
 
     <!-- Image (Full Bleed at Top) -->
@@ -82,9 +81,7 @@ const ctaUrl = link || "/contact";
         class="inline-flex items-center gap-2 py-4 px-8 bg-accent-600 text-white rounded-lg font-bold text-lg transition-all duration-300 hover:bg-accent-700 hover:-translate-y-1 hover:shadow-brand-orange group"
       >
         {ctaText}
-        <svg class="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
-        </svg>
+        <Icon name="arrow-right" size={20} class="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" />
       </a>
     </div>
 

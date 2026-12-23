@@ -1,4 +1,5 @@
 ---
+import Icon from './Icon.astro';
 // TagFilter.astro - Tag filtering UI for collection pages
 interface Props {
   tags: Array<{ tag: string; count: number }>;
@@ -25,9 +26,7 @@ const baseUrl = `/${collection}`;
         href={baseUrl}
         class="text-sm font-semibold text-accent-600 hover:text-accent-700 transition-colors flex items-center gap-1"
       >
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-        </svg>
+        <Icon name="close" size={16} class="w-4 h-4" />
         Clear Filter
       </a>
     )}
@@ -38,9 +37,7 @@ const baseUrl = `/${collection}`;
     <div class="mb-4 pb-4 border-b border-neutral-200">
       <p class="text-sm text-neutral-600 mb-2">Showing articles tagged:</p>
       <span class="inline-flex items-center gap-2 px-4 py-2 bg-accent-600 text-white rounded-md font-semibold text-sm uppercase">
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z"/>
-        </svg>
+        <Icon name="tag" size={16} class="w-4 h-4 [--l4-icon-accent:currentColor]" style="line" />
         {currentTag}
       </span>
     </div>

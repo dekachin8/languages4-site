@@ -1,4 +1,5 @@
 ---
+import Icon from './Icon.astro';
 // GenerationsShowcase.astro - Languages 4 Generations interactive showcase
 // Auto-cycles through parallel learning paths
 import { generationsExamples } from '../utils/generationsExamples';
@@ -72,9 +73,7 @@ const iconHtml = Object.fromEntries(iconNames.map((n) => [n, { s28: iconSvg(n, {
             <div class="relative z-10">
               <!-- Age Label -->
               <div class="inline-flex items-center gap-2 px-4 py-2 bg-white/90 backdrop-blur-sm rounded-full shadow-sm mb-6">
-                <svg class="w-5 h-5 text-accent-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                </svg>
+                <Icon name="smile" size={20} class="w-5 h-5 text-accent-600" />
                 <span class="font-display font-bold text-primary-900">Children (Ages 5-12)</span>
               </div>
 
@@ -130,9 +129,7 @@ const iconHtml = Object.fromEntries(iconNames.map((n) => [n, { s28: iconSvg(n, {
             <div class="relative z-10">
               <!-- Age Label -->
               <div class="inline-flex items-center gap-2 px-4 py-2 bg-white/10 backdrop-blur-sm rounded-full shadow-sm mb-6 border border-white/20">
-                <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/>
-                </svg>
+                <Icon name="person" size={20} class="w-5 h-5 text-white [--l4-icon-accent:currentColor]" style="line" />
                 <span class="font-display font-bold text-white">Adults (Ages 13+)</span>
               </div>
 
@@ -173,9 +170,7 @@ const iconHtml = Object.fromEntries(iconNames.map((n) => [n, { s28: iconSvg(n, {
           class="p-3 rounded-full bg-white shadow-brand hover:shadow-brand-lg transition-all duration-300 hover:bg-primary-50 group"
           aria-label="Previous example"
         >
-          <svg class="w-6 h-6 text-primary-900 group-hover:text-primary-600 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
-          </svg>
+          <Icon name="chevron-left" size={24} class="w-6 h-6 text-primary-900 group-hover:text-primary-600 transition-colors" />
         </button>
 
         <div class="text-center">
@@ -189,9 +184,7 @@ const iconHtml = Object.fromEntries(iconNames.map((n) => [n, { s28: iconSvg(n, {
           class="p-3 rounded-full bg-white shadow-brand hover:shadow-brand-lg transition-all duration-300 hover:bg-primary-50 group"
           aria-label="Next example"
         >
-          <svg class="w-6 h-6 text-primary-900 group-hover:text-primary-600 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
-          </svg>
+          <Icon name="chevron-right" size={24} class="w-6 h-6 text-primary-900 group-hover:text-primary-600 transition-colors" />
         </button>
       </div>
     </div>
@@ -206,9 +199,7 @@ const iconHtml = Object.fromEntries(iconNames.map((n) => [n, { s28: iconSvg(n, {
           <div class="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full blur-2xl"></div>
           <div class="relative z-10">
             <div class="flex items-center gap-3 mb-3">
-              <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10l-2 1m0 0l-2-1m2 1v2.5M20 7l-2 1m2-1l-2-1m2 1v2.5M14 4l-2-1-2 1M4 7l2-1M4 7l2 1M4 7v2.5M12 21l-2-1m2 1l2-1m-2 1v-2.5M6 18l-2-1v-2.5M18 18l2-1v-2.5"/>
-              </svg>
+              <Icon name="play" size={32} class="w-8 h-8" />
               <span class="font-display text-2xl font-bold">Start Your Free Trial</span>
             </div>
             <p class="text-white/90 text-lg mb-4">
@@ -216,9 +207,7 @@ const iconHtml = Object.fromEntries(iconNames.map((n) => [n, { s28: iconSvg(n, {
             </p>
             <div class="flex items-center gap-2 text-white font-semibold group-hover:gap-3 transition-all">
               Get Started Free
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
-              </svg>
+              <Icon name="arrow-right" size={20} class="w-5 h-5" />
             </div>
           </div>
         </a>
@@ -231,9 +220,7 @@ const iconHtml = Object.fromEntries(iconNames.map((n) => [n, { s28: iconSvg(n, {
           <div class="absolute top-0 left-0 w-32 h-32 bg-primary-600/5 rounded-full blur-2xl"></div>
           <div class="relative z-10">
             <div class="flex items-center gap-3 mb-3">
-              <svg class="w-8 h-8 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
-              </svg>
+              <Icon name="download" size={32} class="w-8 h-8 text-primary-600" />
               <span class="font-display text-2xl font-bold">Download Guide</span>
             </div>
             <p class="text-neutral-700 text-lg mb-4">
@@ -241,9 +228,7 @@ const iconHtml = Object.fromEntries(iconNames.map((n) => [n, { s28: iconSvg(n, {
             </p>
             <div class="flex items-center gap-2 text-primary-600 font-semibold group-hover:gap-3 transition-all">
               Download Now
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
-              </svg>
+              <Icon name="arrow-right" size={20} class="w-5 h-5" />
             </div>
           </div>
         </button>
@@ -261,17 +246,13 @@ const iconHtml = Object.fromEntries(iconNames.map((n) => [n, { s28: iconSvg(n, {
       class="absolute top-4 right-4 text-neutral-400 hover:text-neutral-600 transition-colors"
       aria-label="Close"
     >
-      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-      </svg>
+      <Icon name="close" size={24} class="w-6 h-6" />
     </button>
 
     <!-- Modal content -->
     <div class="text-center mb-6">
       <div class="w-16 h-16 bg-primary-600 rounded-full flex items-center justify-center mx-auto mb-4">
-        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
-        </svg>
+        <Icon name="download" size={32} class="w-8 h-8 text-white [--l4-icon-accent:currentColor]" style="line" />
       </div>
       <h3 class="font-display text-2xl font-bold text-primary-900 mb-2">
         Download Generations Guide

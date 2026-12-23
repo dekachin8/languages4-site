@@ -1,4 +1,5 @@
 ---
+import Icon from './Icon.astro';
 // FeaturedStoriesCarousel.astro - Weighted recent (70%) + legacy (30%) article showcase
 import { getCollection } from 'astro:content';
 
@@ -167,9 +168,7 @@ function getImagePath(post: any) {
                     class="inline-flex items-center gap-2 text-accent-600 font-semibold text-lg transition-all duration-300 hover:gap-3 hover:text-accent-700 group"
                   >
                     Continue Reading
-                    <svg class="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
-                    </svg>
+                    <Icon name="arrow-right" size={20} class="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" />
                   </a>
                 </div>
 
@@ -191,9 +190,7 @@ function getImagePath(post: any) {
           class="w-12 h-12 rounded-full bg-primary-900 text-white flex items-center justify-center transition-all duration-300 hover:bg-primary-800 hover:scale-110 shadow-brand disabled:opacity-30 disabled:cursor-not-allowed"
           aria-label="Previous story"
         >
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
-          </svg>
+          <Icon name="chevron-left" size={24} class="w-6 h-6" />
         </button>
 
         <!-- Dot Navigation -->
@@ -213,9 +210,7 @@ function getImagePath(post: any) {
           class="w-12 h-12 rounded-full bg-primary-900 text-white flex items-center justify-center transition-all duration-300 hover:bg-primary-800 hover:scale-110 shadow-brand disabled:opacity-30 disabled:cursor-not-allowed"
           aria-label="Next story"
         >
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
-          </svg>
+          <Icon name="chevron-right" size={24} class="w-6 h-6" />
         </button>
       </div>
 

@@ -37,6 +37,12 @@ jobs:
       - name: Build (astro + pagefind)
         run: npm run build
 
+      # Report only: both scripts always exit 0, and continue-on-error keeps
+      # any crash from failing the job. Read the log; see docs/CONTENT.md.
+      - name: Content checks (report only)
+        continue-on-error: true
+        run: npm run check:content
+
 # ---------------------------------------------------------------------------
 # Notes for future workflows (not implemented here to keep CI fast and
 # decoupled from external services)

@@ -1,0 +1,16 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "files": ["src/content/**/*.md"],
+  "dictionaryDefinitions": [
+    { "name": "l4-words", "path": "./cspell-words.txt", "addWords": true }
+  ],
+  "dictionaries": ["l4-words"],
+  "ignoreRegExpList": [
+    "/^---\\r?\\n[\\s\\S]*?\\r?\\n---/",
+    "/<[^>\\n]+>/g",
+    "/\\]\\([^)\\s]*\\)/g",
+    "/\\bhttps?:\\/\\/\\S+/g",
+    "/\\{[#:][^}]*\\}/g"
+  ]
+}

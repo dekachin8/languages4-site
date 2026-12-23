@@ -9,7 +9,8 @@
 //   "mixed" (default, Tim 12/22: "mostly outlines, but with some soft fills")
 //           outlines, with the pale teal fill only on the icons marked mixed
 //           (the closed "container" shapes: mail, backpack, briefcase, book,
-//           lodge, pot, heart). Chat, kite, leaf, roots and fire stay outlines
+//           lodge, pot, heart; and from the interface set: tag, shield,
+//           download, mobile, cloud, lock, image, film). Chat, kite, leaf, roots and fire stay outlines
 //           (Tim named them as looking great).
 //   "line"  outlines only, orange accent
 //   "soft"  every icon's outlines over a pale teal fill (#dbeef2, primary-100)
@@ -97,6 +98,124 @@ export const ICONS: Record<string, { label: string; body: string; mixed?: boolea
     label: 'Cultural continuity',
     mixed: true,
     body: `<path d="M12 20s-7.75-4.6-7.75-10.25A4.25 4.25 0 0 1 12 7.4a4.25 4.25 0 0 1 7.75 2.35C19.75 15.4 12 20 12 20z" ${B}/><path d="M8.25 10.25a1.75 1.75 0 0 1 1.75-1.75" ${AS}/>`,
+  },
+
+  // Interface set (v1, 2026-12-22): drawn for the site's buttons, links and labels, to
+  // replace the last stock library icons (Heroicons, Material, iconmonstr). Same grid,
+  // stroke and joins as the set above. Plain-ink ones (chevrons, arrows, close, list)
+  // follow the text color only, so they work on any background.
+  'chevron-right': {
+    label: 'Next',
+    body: `<path d="M9.25 5.25l5.9 5.9a1.2 1.2 0 0 1 0 1.7l-5.9 5.9"/>`,
+  },
+  'chevron-left': {
+    label: 'Previous',
+    body: `<path d="M14.75 5.25l-5.9 5.9a1.2 1.2 0 0 0 0 1.7l5.9 5.9"/>`,
+  },
+  'arrow-right': {
+    label: 'Go',
+    body: `<path d="M4.5 12h14.25M13.25 6.75L18.5 12l-5.25 5.25"/>`,
+  },
+  close: {
+    label: 'Close',
+    body: `<path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/>`,
+  },
+  list: {
+    label: 'List',
+    body: `<path d="M9 6.5h11M9 12h11M9 17.5h11"/><circle cx="4.75" cy="6.5" r="1.15" ${AF} stroke="none"/><circle cx="4.75" cy="12" r="1.15" ${AF} stroke="none"/><circle cx="4.75" cy="17.5" r="1.15" ${AF} stroke="none"/>`,
+  },
+  play: {
+    label: 'Play',
+    body: `<path d="M8 5.6v12.8a1 1 0 0 0 1.5.86l10.3-6.4a1 1 0 0 0 0-1.72L9.5 4.74A1 1 0 0 0 8 5.6z" ${B}/>`,
+  },
+  pause: {
+    label: 'Pause',
+    body: `<rect x="6.25" y="5" width="3.75" height="14" rx="1.25" ${B}/><rect x="14" y="5" width="3.75" height="14" rx="1.25" ${B}/>`,
+  },
+  search: {
+    label: 'Search',
+    body: `<circle cx="10.5" cy="10.5" r="6.25" ${B}/><path d="M15.25 15.25l5 5" stroke-width="2.1"/><path d="M7.75 9.25a3 3 0 0 1 2.5-2" ${AS}/>`,
+  },
+  info: {
+    label: 'About',
+    body: `<circle cx="12" cy="12" r="9" ${B}/><path d="M12 11v5.5"/><circle cx="12" cy="7.75" r="1.15" ${AF} stroke="none"/>`,
+  },
+  clock: {
+    label: 'Reading time',
+    body: `<circle cx="12" cy="12" r="9" ${B}/><path d="M12 7v5l3.25 2" ${AS}/>`,
+  },
+  tag: {
+    label: 'Topic',
+    mixed: true,
+    body: `<path d="M3.5 4.75v6.1a1.5 1.5 0 0 0 .44 1.06l8.15 8.15a1.5 1.5 0 0 0 2.12 0l6.1-6.1a1.5 1.5 0 0 0 0-2.12L12.16 3.69a1.5 1.5 0 0 0-1.06-.44H5a1.5 1.5 0 0 0-1.5 1.5z" ${B}/><circle cx="8" cy="8" r="1.5" ${AF} stroke="none"/>`,
+  },
+  person: {
+    label: 'Person',
+    body: `<circle cx="12" cy="7.75" r="3.75" ${B}/><path d="M4.75 20.75c.6-4 3.5-6.5 7.25-6.5s6.65 2.5 7.25 6.5z" ${B}/>`,
+  },
+  smile: {
+    label: 'Children',
+    body: `<circle cx="12" cy="12" r="9" ${B}/><path d="M8.25 14c.9 1.6 2.2 2.4 3.75 2.4s2.85-.8 3.75-2.4" ${AS}/><circle cx="9" cy="9.75" r="1.1" fill="currentColor" stroke="none"/><circle cx="15" cy="9.75" r="1.1" fill="currentColor" stroke="none"/>`,
+  },
+  idea: {
+    label: 'Innovation',
+    body: `<path d="M9 17.25c0-2-3.25-3.6-3.25-7.5a6.25 6.25 0 0 1 12.5 0c0 3.9-3.25 5.5-3.25 7.5z" ${B}/><path d="M9.5 20h5M10.5 22.25h3"/><path d="M10.25 13.5l1.75-2.25 1.75 2.25" ${AS}/>`,
+  },
+  shield: {
+    label: 'Language sovereignty',
+    mixed: true,
+    body: `<path d="M12 2.75l7.5 3v5.5c0 4.9-3.2 8.6-7.5 10-4.3-1.4-7.5-5.1-7.5-10v-5.5z" ${B}/><path d="M8.75 12.25l2.25 2.25 4.25-4.5" ${AS} stroke-width="2"/>`,
+  },
+  download: {
+    label: 'Download',
+    mixed: true,
+    body: `<path d="M6.5 3h7.25l4.75 4.75V19.5a1.5 1.5 0 0 1-1.5 1.5h-10.5A1.5 1.5 0 0 1 5 19.5v-15A1.5 1.5 0 0 1 6.5 3z" ${B}/><path d="M13.5 3.25V8h4.75"/><path d="M11.75 10.5v6.25M9 14.25l2.75 2.75 2.75-2.75" ${AS}/>`,
+  },
+  external: {
+    label: 'Opens in a new window',
+    body: `<path d="M18.5 13.5v5a2 2 0 0 1-2 2h-11a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2h5"/><path d="M14.5 3.5h6v6M20.5 3.5l-9 9" ${AS}/>`,
+  },
+  link: {
+    label: 'Copy link',
+    body: `<path d="M10.25 13.75a3.75 3.75 0 0 0 5.3 0l3.2-3.2a3.75 3.75 0 0 0-5.3-5.3l-1.2 1.2"/><path d="M13.75 10.25a3.75 3.75 0 0 0-5.3 0l-3.2 3.2a3.75 3.75 0 0 0 5.3 5.3l1.2-1.2" ${AS}/>`,
+  },
+  quote: {
+    // One ink only: it is usually a faint decorative mark behind testimonial text.
+    label: 'Quote',
+    body: `<circle cx="7.25" cy="9.75" r="2.75" fill="currentColor" stroke="none"/><path d="M10 9.75c0 3.6-1.75 6.25-5 7.5"/><circle cx="16.75" cy="9.75" r="2.75" fill="currentColor" stroke="none"/><path d="M19.5 9.75c0 3.6-1.75 6.25-5 7.5"/>`,
+  },
+  phone: {
+    label: 'Phone',
+    body: `<path d="M6.5 3.5h2.75l1.5 4-2 1.25a10 10 0 0 0 6.5 6.5l1.25-2 4 1.5v2.75a2 2 0 0 1-2 2C10.5 19.5 4.5 13.5 4.5 5.5a2 2 0 0 1 2-2z" ${B}/><path d="M14.5 3.75a6 6 0 0 1 5.75 5.75" ${AS}/>`,
+  },
+  mobile: {
+    label: 'Multi-platform',
+    mixed: true,
+    body: `<rect x="6.5" y="2.75" width="11" height="18.5" rx="2.25" ${B}/><path d="M10.5 5.5h3"/><circle cx="12" cy="17.75" r="1.1" ${AF} stroke="none"/>`,
+  },
+  cloud: {
+    label: 'Cloud based',
+    mixed: true,
+    body: `<path d="M7 18.5a4.25 4.25 0 0 1-.6-8.46 5.75 5.75 0 0 1 10.9-1.44 4.95 4.95 0 0 1-.3 9.9z" ${B}/><path d="M9.75 14.25a2.75 2.75 0 0 1 2.75-2.75" ${AS}/>`,
+  },
+  lock: {
+    label: 'Data security',
+    mixed: true,
+    body: `<path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><rect x="4.5" y="10.5" width="15" height="10.5" rx="2" ${B}/><path d="M12 14.25v3" ${AS} stroke-width="2.1"/>`,
+  },
+  image: {
+    label: 'Photos',
+    mixed: true,
+    body: `<rect x="3" y="4.5" width="18" height="15" rx="2" ${B}/><path d="M3.5 17l5-5.25 4 4 2.5-2.5 5.25 5"/><circle cx="16" cy="9" r="1.6" ${AF} stroke="none"/>`,
+  },
+  film: {
+    label: 'Authentic media',
+    mixed: true,
+    body: `<rect x="3" y="4.5" width="18" height="15" rx="2" ${B}/><path d="M7 4.5v15M17 4.5v15"/><path d="M3 8.25h4M3 12h4M3 15.75h4M17 8.25h4M17 12h4M17 15.75h4" stroke-width="1.5"/><path d="M10.5 9.5v5l4-2.5z" ${AF}/>`,
+  },
+  globe: {
+    label: 'When and where',
+    body: `<circle cx="12" cy="12" r="9" ${B}/><path d="M3 12h18"/><path d="M12 3c2.5 2.4 3.75 5.4 3.75 9s-1.25 6.6-3.75 9c-2.5-2.4-3.75-5.4-3.75-9S9.5 5.4 12 3z" ${AS}/>`,
   },
 };
 

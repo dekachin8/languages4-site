@@ -15,13 +15,25 @@
 //      Netlify's Linux servers).
 //   6. Emoji anywhere in page text (scripts and styles skipped). Use the drawn
 //      set in src/utils/l4Icons.ts (<Icon name="...">) instead.
-//   7. The stock checkmark path (Heroicons "M5 13l4 4L19 7"); use <Icon name="check">.
+//   7. Stock library icon paths (Heroicons, Material, iconmonstr) that were
+//      replaced by the drawn set on 2026-12-21/22: the checkmark and every
+//      signature in STOCK_ICONS below. Use <Icon name="..."> from l4Icons.ts.
+//      Brand logos in the social links are not stock icons and are not listed.
 //   8. Hidden characters in page text: zero-width spaces and joiners, word
 //      joiners, soft hyphens, stray byte-order marks, direction controls and
 //      Unicode tag characters. AI tools and copy-paste leave these behind, and
 //      some tools use them as invisible watermarks. Delete them in the source.
 //      Narrow and regular no-break spaces typed as characters are counted as a
 //      note only (French punctuation uses them on purpose).
+//   9. Stock wording on article pages (What Are L4 articles, Signature
+//      Collections, Indigenous Ancestors, newsletter articles): words and
+//      constructions that AI tools lean on (journey, foster, delve, tapestry,
+//      "not just ... but", em dashes and so on). Counted in the article title
+//      and body only, not in the nav, cards or footer. Per page and in total.
+//  10. Repeated paragraphs: a paragraph of 25+ words that appears on two or
+//      more article pages. Blocks a shared component renders on purpose go in
+//      SHARED_BLOCKS so they are not counted.
+// Sections 6-10 must read 0 for a new article before it publishes (CLAUDE.md).
 import { readdir, readFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { join, relative, extname, dirname, posix } from "node:path";
@@ -137,14 +149,65 @@ function checkTextEmoji(htmlByFile) {
   for (const [f, n] of [...pages].sort((a, b) => b[1] - a[1]).slice(0, 10)) line(`     - ${f}: ${n}`);
 }
 
+// Path signatures of the stock icons removed from src/ (one distinctive piece
+// of each path). If one comes back, swap it for the drawn icon named here.
+const STOCK_ICONS = [
+  ["M5 13l4 4L19 7", "Heroicons check", "check"],
+  ["M10 18a8 8 0 100-16 8 8 0 000 16zm3.707", "Heroicons solid check-circle", "check"],
+  ["M9 5l7 7-7 7", "Heroicons chevron-right", "chevron-right"],
+  ["M15 19l-7-7 7-7", "Heroicons chevron-left", "chevron-left"],
+  ["M6 18L18 6M6 6l12 12", "Heroicons x", "close"],
+  ["M13 7l5 5m0 0l-5 5m5-5H6", "Heroicons arrow-right", "arrow-right"],
+  ["M17 8l4 4m0 0l-4 4m4-4H3", "Heroicons arrow-long-right", "arrow-right"],
+  ["M12 10v6m0 0l-3-3m3 3l3-3m2 8H7", "Heroicons document-download", "download"],
+  ["M13 10V3L4 14h7v7l9-11h-7z", "Heroicons bolt", "idea"],
+  ["M9.663 17h4.673", "Heroicons light-bulb", "idea"],
+  ["M9 12l2 2 4-4m5.618-4.016", "Heroicons shield-check", "shield"],
+  ["M17 20h5v-2a3 3 0 00-5.356-1.857", "Heroicons user-group", "council"],
+  ["M16 7a4 4 0 11-8 0 4 4 0 018 0z", "Heroicons user", "person"],
+  ["M12 6.253v13", "Heroicons book-open", "book"],
+  ["M14.828 14.828a4 4 0 01-5.656 0", "Heroicons emoji-happy", "smile"],
+  ["M9.172 16.172a4 4 0 015.656 0", "Heroicons emoji-sad", "search"],
+  ["M3 8l7.89 5.26", "Heroicons mail", "mail"],
+  ["M3 5a2 2 0 012-2h3.28", "Heroicons phone", "phone"],
+  ["M3 12l2-2m0 0l7-7 7 7", "Heroicons home", "lodge"],
+  ["M21 21l-6-6m2-5a7 7 0 11-14 0", "Heroicons search", "search"],
+  ["M13 16h-1v-4h-1m1-4h.01", "Heroicons information-circle", "info"],
+  ["M5 3v4M3 5h4M6 17v4", "Heroicons sparkles", "roots"],
+  ["M19 20H5a2 2 0 01-2-2V6", "Heroicons newspaper", "mail"],
+  ["M7 7h.01M7 3h5", "Heroicons tag", "tag"],
+  ["M12 8v4l3 3m6-3a9 9 0 11-18 0", "Heroicons clock", "clock"],
+  ["M7 4v16M17 4v16", "Heroicons film", "film"],
+  ["M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9", "Heroicons globe", "globe"],
+  ["M12 18h.01M8 21h8", "Heroicons device-mobile", "mobile"],
+  ["M3 15a4 4 0 004 4h9", "Heroicons cloud", "cloud"],
+  ["M12 15v2m-6 4h12", "Heroicons lock-closed", "lock"],
+  ["M4 16l4.586-4.586", "Heroicons photograph", "image"],
+  ["M3.172 5.172a4 4 0 015.656 0L10 6.343", "Heroicons solid heart", "heart"],
+  ["M14 10l-2 1m0 0l-2-1", "Heroicons cube", "play"],
+  ["M9 5H7a2 2 0 00-2 2v12", "Heroicons clipboard", "list"],
+  ["M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6", "Heroicons external-link", "external"],
+  ["M4 6h16M4 10h16M4 14h16M4 18h16", "Heroicons menu", "list"],
+  ["M8 5v14l11-7z", "Material play", "play"],
+  ['x="6" y="5" width="4" height="14" rx="1"', "Material pause bars", "pause"],
+  ["M6 17h3l2-4V7H5v6h3z", "Material format-quote", "quote"],
+  ["M0 3v18h24v-18h-24z", "iconmonstr email", "mail"],
+  ["M6.188 8.719", "iconmonstr link", "link"],
+];
+
 function checkStockIcons(htmlByFile) {
-  const hits = [];
-  for (const [f, html] of htmlByFile) {
-    const n = (html.match(/d="M5 13l4 4L19 7"/g) || []).length;
-    if (n) hits.push(`${rel(f)}: ${n}`);
+  const found = [];
+  const pages = new Set();
+  for (const [sig, label, swap] of STOCK_ICONS) {
+    const on = [];
+    for (const [f, html] of htmlByFile) {
+      const n = html.split(sig).length - 1;
+      if (n) { on.push(`${rel(f)} (${n})`); pages.add(rel(f)); }
+    }
+    if (on.length) found.push(`${label} -> <Icon name="${swap}">: ${on.slice(0, 3).join(", ")}${on.length > 3 ? ` (+${on.length - 3} more)` : ""}`);
   }
-  line(`7. Stock checkmark path: on ${hits.length} pages`);
-  for (const h of hits.slice(0, 10)) line(`     - ${h}`);
+  line(`7. Stock icon paths: ${found.length} of ${STOCK_ICONS.length} known signatures, on ${pages.size} pages`);
+  for (const h of found) line(`     - ${h}`);
 }
 
 async function checkFonts(files, htmlByFile) {
@@ -259,6 +322,122 @@ function checkHiddenChars(htmlByFile) {
   line(`   Note: ${odd} no-break spaces typed as characters on ${oddPages.size} pages (usually harmless).`);
 }
 
+// ---- Article pages (sections 9 and 10) ----------------------------------
+// Article routes in dist/: /whatarel4/<slug>/, /signature-collections/<slug>/,
+// /ancestors/<slug>/ and /newsletters/<volume>/<slug>/. Listing pages
+// (numbered pages, archive/) are left out.
+const ARTICLE_ROUTE = /^(?:(?:whatarel4|signature-collections|ancestors)\/(?!archive\/)[^/]*[a-z][^/]*|newsletters\/(?!archive\/)[^/]+\/[^/]+)\/index\.html$/;
+
+const ENTITIES = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", mdash: "\u2014", ndash: "\u2013",
+  rsquo: "\u2019", lsquo: "\u2018", rdquo: "\u201D", ldquo: "\u201C", hellip: "\u2026", copy: "\u00A9" };
+const decode = (t) => t
+  .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+  .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(+d))
+  .replace(/&([a-z]+);/gi, (m, n) => ENTITIES[n.toLowerCase()] ?? m);
+const textOf = (html) => decode(html.replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, " ").replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
+
+// The article itself: the <h1> plus the first "prose" block (balanced <div>s).
+function articleHtml(html) {
+  const h1 = (html.match(/<h1\b[^>]*>[\s\S]*?<\/h1>/i) || [""])[0];
+  const open = html.match(/<div\b[^>]*class="[^"]*\bprose\b[^"]*"[^>]*>/i);
+  if (!open) {
+    const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i);
+    return h1 + (main ? main[1] : "");
+  }
+  const tag = /<\/?div\b[^>]*>/gi;
+  tag.lastIndex = open.index + open[0].length;
+  let depth = 1;
+  let m;
+  while (depth > 0 && (m = tag.exec(html))) depth += m[0][1] === "/" ? -1 : 1;
+  return h1 + html.slice(open.index, m ? m.index : html.length);
+}
+
+const articles = (htmlByFile) => [...htmlByFile]
+  .filter(([f]) => ARTICLE_ROUTE.test(rel(f).split("\\").join("/")))
+  .map(([f, html]) => [rel(f).replace(/index\.html$/, ""), articleHtml(html)]);
+
+const STOCK_WORDS = [
+  ["journey", /\bjourneys?\b/gi],
+  ["foster", /\bfoster(?:s|ed|ing)?\b/gi],
+  ["vibrant", /\bvibrant(?:ly)?\b/gi],
+  ["profound", /\bprofound(?:ly)?\b/gi],
+  ["crucial", /\bcrucial(?:ly)?\b/gi],
+  ["embark", /\bembark(?:s|ed|ing)?\b/gi],
+  ["delve", /\bdelv(?:e|es|ed|ing)\b/gi],
+  ["tapestry", /\btapestr(?:y|ies)\b/gi],
+  ["testament to", /\btestament to\b/gi],
+  ["pivotal", /\bpivotal\b/gi],
+  ["seamless", /\bseamless(?:ly)?\b/gi],
+  ["unlock", /\bunlock(?:s|ed|ing)?\b/gi],
+  ["navigate", /\bnavigat(?:e|es|ed|ing)\b/gi],
+  ["landscape", /\blandscapes?\b/gi],
+  ["moreover", /\bmoreover\b/gi],
+  ["furthermore", /\bfurthermore\b/gi],
+  ["not just/only/merely ... but", /\bnot (?:just|only|merely)\b[^.!?;:]{0,120}?\bbut\b/gi],
+  ["more than a tool", /\bmore than (?:just )?a tool\b/gi],
+  ["em dash", /\u2014/g],
+];
+
+function checkStockWording(htmlByFile) {
+  const list = articles(htmlByFile);
+  const totals = new Map();
+  const perPage = [];
+  for (const [page, html] of list) {
+    const text = textOf(html);
+    const counts = [];
+    for (const [label, re] of STOCK_WORDS) {
+      const n = (text.match(re) || []).length;
+      if (n) {
+        counts.push([label, n]);
+        totals.set(label, (totals.get(label) || 0) + n);
+      }
+    }
+    const sum = counts.reduce((a, [, n]) => a + n, 0);
+    if (sum) perPage.push([page, sum, counts.sort((a, b) => b[1] - a[1])]);
+  }
+  const total = [...totals.values()].reduce((a, b) => a + b, 0);
+  line(`9. Stock wording on article pages: ${total} on ${perPage.length} of ${list.length} articles`);
+  if (totals.size) line(`   Totals: ${[...totals].sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} ${n}`).join(", ")}`);
+  for (const [page, sum, counts] of perPage.sort((a, b) => b[1] - a[1]).slice(0, 15)) {
+    line(`     - ${page}: ${sum} (${counts.slice(0, 5).map(([k, n]) => `${k} ${n}`).join(", ")})`);
+  }
+  if (perPage.length > 15) line(`     ... and ${perPage.length - 15} more pages`);
+}
+
+// Blocks that a shared component (or a standard closing) prints on purpose.
+// Matched against the normalized paragraph (lowercase, single spaces).
+const SHARED_BLOCKS = [
+  "reach out to us to explore how our platform can support your language teaching goals",
+];
+const normPara = (t) => t.toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/[\u201C\u201D]/g, '"').replace(/\s+/g, " ").trim();
+
+function checkRepeatedParagraphs(htmlByFile) {
+  const list = articles(htmlByFile);
+  const seen = new Map(); // normalized paragraph -> { text, pages: Set }
+  for (const [page, html] of list) {
+    for (const m of html.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)) {
+      const text = textOf(m[1]);
+      if (text.split(" ").length < 25) continue;
+      const key = normPara(text);
+      if (!seen.has(key)) seen.set(key, { text, pages: new Set() });
+      seen.get(key).pages.add(page);
+    }
+  }
+  let ignored = 0;
+  const repeats = [];
+  for (const [key, { text, pages }] of seen) {
+    if (pages.size < 2) continue;
+    if (SHARED_BLOCKS.some((b) => key.includes(b))) { ignored++; continue; }
+    repeats.push([text, [...pages].sort()]);
+  }
+  line(`10. Repeated paragraphs (25+ words on 2+ article pages): ${repeats.length}` +
+    ` (${ignored} known shared block${ignored === 1 ? "" : "s"} skipped)`);
+  for (const [text, pages] of repeats.sort((a, b) => b[1].length - a[1].length).slice(0, 15)) {
+    line(`     - "${text.slice(0, 90)}..." on ${pages.length} pages: ${pages.slice(0, 4).join(", ")}${pages.length > 4 ? ` (+${pages.length - 4} more)` : ""}`);
+  }
+  if (repeats.length > 15) line(`     ... and ${repeats.length - 15} more`);
+}
+
 async function main() {
   line("slop-check (report only; never blocks the build)");
   line("");
@@ -284,6 +463,10 @@ async function main() {
   checkStockIcons(htmlByFile);
   line("");
   checkHiddenChars(htmlByFile);
+  line("");
+  checkStockWording(htmlByFile);
+  line("");
+  checkRepeatedParagraphs(htmlByFile);
 }
 
 main().catch((err) => {
