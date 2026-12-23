@@ -22,7 +22,7 @@ Official design language for www.languages4.com - Last updated: February 4, 2026
 
 **Accent Orange**
 
-- Hex: `#C7522A`
+- Hex: `#C7512A` (was `#C7522A` until 2026-12-22; nudged one step so orange text on white and white text on orange both pass WCAG AA at 4.53:1; the old value was 4.49:1)
 - Usage: CTAs, highlights, active states, buttons
 - Tailwind: `accent-600`, `accent-700`
 
@@ -203,7 +203,11 @@ Following Tailwind defaults:
 
 - All text meets WCAG AA standards (4.5:1 minimum)
 - Primary teal on white: ✅ 9.2:1
-- Orange accent on white: ✅ 4.8:1
+- Orange accent `#C7512A` on white (and white on orange): ✅ 4.53:1
+- Orange text on tinted orange backgrounds (e.g. `accent-600/20`): use `accent-700` or `accent-800`, not `accent-600`
+- Light orange `accent-400` `#F18660` on primary teal `#183E4B`: ✅ 4.55:1 (was `#F08258`, 4.39:1)
+- Gray `neutral-600` `#64737D` on white: ✅ 4.9:1 (was `#8B9BA6`, 2.86:1); passes on `neutral-50` too
+- Do not fade small text with `opacity-*`; use a solid color that passes
 - White text on primary teal: ✅ 9.2:1
 
 ### Interactive Elements
@@ -245,7 +249,7 @@ Following Tailwind defaults:
 ✅ Icon colors
 ✅ Borders and dividers
 
-### When to Use Accent Orange (`#C7522A`)
+### When to Use Accent Orange (`#C7512A`)
 
 ✅ Primary CTAs
 ✅ Active/selected states

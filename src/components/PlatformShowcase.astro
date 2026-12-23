@@ -91,10 +91,10 @@ const activities = SHOWCASE_CONFIG.randomize ? getRandomizedActivities() : getAl
         </div>
 
         <!-- Navigation dots -->
-        <div class="flex items-center justify-center gap-3 mt-6">
+        <div class="flex items-center justify-center gap-1 mt-6">
           {activities.map((_, index) => (
             <button
-              class="film-dot w-2.5 h-2.5 rounded-full bg-neutral-500 hover:bg-neutral-300 transition-all duration-300"
+              class="film-dot w-6 h-6 p-[7px] bg-clip-content rounded-full bg-neutral-500 hover:bg-neutral-300 transition-all duration-300"
               data-index={index}
               aria-label={`Go to frame ${index + 1}`}
             ></button>
